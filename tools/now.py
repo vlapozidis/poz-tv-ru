@@ -14,11 +14,16 @@ import sys
 import time
 
 AHEAD = 4 * 3600  # seconds of schedule to look at
+LINE = 35  # characters that fit on one line of a tile
 
 
 def clean(title):
     title = re.sub(r'^\s*\[K\d*\]\s*', '', html.unescape(title)).replace('┊', '·')
     return re.sub(r'\s+', ' ', title).strip()
+
+
+def short(text):
+    return text if len(text) <= LINE else text[:LINE - 1].rstrip(' .,:;-(') + '…'
 
 
 def read_guide(path, wanted, now):
@@ -63,9 +68,9 @@ def main(menu_in, table, guide_dir, menu_out):
             item['progress'] = 0
             item['live'] = {
                 'type': 'schedule', 'from': int(start * 1000), 'to': int(stop * 1000),
-                'running': {'titleFooter': title},
+                'running': {'titleFooter': short(title)},
                 # once the programme is over, show the next one until the hourly refresh
-                'over': {'titleFooter': after[2] if after else item['titleFooter'], 'progress': -1},
+                'over': {'titleFooter': short(after[2]) if after else item['titleFooter'], 'progress': -1},
             }
             done += 1
     if not any(guides.values()):

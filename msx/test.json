@@ -9,7 +9,7 @@
     "headline": "Новости · 32",
     "template": {
      "type": "default",
-     "layout": "0,0,4,1",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
      "imageFiller": "cover",
      "imageWidth": 1.6
@@ -207,7 +207,7 @@
        "from": 1798234200000,
        "to": 1798236000000,
        "running": {
-        "titleFooter": "Путь к успеху. Успешное завершение большого дела. Танец феникса · 1"
+        "titleFooter": "Путь к успеху. Успешное завершение…"
        },
        "over": {
         "titleFooter": "д/с Распустившиеся цветы · 3",
@@ -288,10 +288,10 @@
        "from": 1798232400000,
        "to": 1798236000000,
        "running": {
-        "titleFooter": "Зимний вечер с весной (Гости: Сергей Воробьев, Александр Чадин, Евгений Борисов)"
+        "titleFooter": "Зимний вечер с весной (Гости: Серг…"
        },
        "over": {
-        "titleFooter": "Компании и люди (Гость: Александр Каримов, основатель бренда Matsesta)",
+        "titleFooter": "Компании и люди (Гость: Александр…",
         "progress": -1
        }
       }
@@ -348,7 +348,7 @@
        "from": 1798233300000,
        "to": 1798236000000,
        "running": {
-        "titleFooter": "д/ф Животные модели в биогеронтологии"
+        "titleFooter": "д/ф Животные модели в биогеронтоло…"
        },
        "over": {
         "titleFooter": "Новости 24. Симферополь",
@@ -506,7 +506,7 @@
         "titleFooter": "х/ф Снежный человек"
        },
        "over": {
-        "titleFooter": "д/ф Георгий Данелия. Джентльмен удачи",
+        "titleFooter": "д/ф Георгий Данелия. Джентльмен уд…",
         "progress": -1
        }
       }
@@ -519,7 +519,7 @@
       "action": "video:http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8"
      },
      {
-      "title": "Obshchestvennoe Nezavisimoe Televidenie",
+      "title": "Obshchestvennoe Nezavi…",
       "titleFooter": "Новости",
       "image": "https://vlapozidis.github.io/msx/logo/89d7fc64fa.jpg",
       "playerLabel": "Obshchestvennoe Nezavisimoe Televidenie",
@@ -536,7 +536,7 @@
     "headline": "Основные · 27",
     "template": {
      "type": "default",
-     "layout": "0,0,4,1",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
      "imageFiller": "cover",
      "imageWidth": 1.6
@@ -737,7 +737,7 @@
         "titleFooter": "х/ф Зитa и Гитa"
        },
        "over": {
-        "titleFooter": "д/с Наше кино. История большой любви",
+        "titleFooter": "д/с Наше кино. История большой люб…",
         "progress": -1
        }
       }
@@ -774,7 +774,7 @@
        "from": 1798235100000,
        "to": 1798237800000,
        "running": {
-        "titleFooter": "х/ф Адвокатъ Ардашевъ. Маскарадъ со смертью · 2"
+        "titleFooter": "х/ф Адвокатъ Ардашевъ. Маскарадъ с…"
        },
        "over": {
         "titleFooter": "Новости дня",
@@ -951,7 +951,7 @@
         "titleFooter": "Дискотека 80-х"
        },
        "over": {
-        "titleFooter": "Фильмы VHS Самолетом, поездом, машиной",
+        "titleFooter": "Фильмы VHS Самолетом, поездом, маш…",
         "progress": -1
        }
       }
@@ -968,10 +968,10 @@
        "from": 1798234200000,
        "to": 1798236600000,
        "running": {
-        "titleFooter": "д/с Щит и меч: легенды госбезопасности (Решающая радиоигра)"
+        "titleFooter": "д/с Щит и меч: легенды госбезопасн…"
        },
        "over": {
-        "titleFooter": "д/с Щит и меч: легенды госбезопасности (Жертвы пантеры: неизвестный концлагерь)",
+        "titleFooter": "д/с Щит и меч: легенды госбезопасн…",
         "progress": -1
        }
       }
@@ -1067,7 +1067,7 @@
     "headline": "Кино и сериалы · 40",
     "template": {
      "type": "default",
-     "layout": "0,0,4,1",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
      "imageFiller": "cover",
      "imageWidth": 1.6
@@ -1175,7 +1175,7 @@
         "titleFooter": "т/с Дуэт по праву · 20"
        },
        "over": {
-        "titleFooter": "т/с Ментовские войны 5 · 3 – Другая река. 3 часть",
+        "titleFooter": "т/с Ментовские войны 5 · 3 – Друга…",
         "progress": -1
        }
       }
@@ -1192,10 +1192,10 @@
        "from": 1798232700000,
        "to": 1798236000000,
        "running": {
-        "titleFooter": "х/ф Агент национальной безопасности 4 · 9"
+        "titleFooter": "х/ф Агент национальной безопасност…"
        },
        "over": {
-        "titleFooter": "х/ф Агент национальной безопасности 4 · 10",
+        "titleFooter": "х/ф Агент национальной безопасност…",
         "progress": -1
        }
       }
@@ -1285,7 +1285,7 @@
       "action": "video:https://live.antenna-tv.com/amoral/index.m3u8"
      },
      {
-      "title": "ANTENNA China & Hong Kong",
+      "title": "ANTENNA China & Hong K…",
       "titleFooter": "Китайское кино",
       "image": "https://vlapozidis.github.io/msx/logo/f801d311f5.jpg",
       "playerLabel": "ANTENNA China & Hong Kong",
@@ -1348,7 +1348,7 @@
       "action": "video:https://live.antenna-tv.com/koreyskoe/index.m3u8"
      },
      {
-      "title": "ANTENNA Monsters & Zombies",
+      "title": "ANTENNA Monsters & Zom…",
       "titleFooter": "Ужасы",
       "image": "https://vlapozidis.github.io/msx/logo/eea8ceb5dd.jpg",
       "playerLabel": "ANTENNA Monsters & Zombies",
@@ -1383,7 +1383,7 @@
       "action": "video:https://tv.patefona.com/tv/live.m3u8"
      },
      {
-      "title": "ANTENNA Mafia & Gangsters",
+      "title": "ANTENNA Mafia & Gangst…",
       "titleFooter": "Криминал",
       "image": "https://vlapozidis.github.io/msx/logo/938cd119b9.jpg",
       "playerLabel": "ANTENNA Mafia & Gangsters",
@@ -1411,7 +1411,7 @@
       "action": "video:https://cityeden.catcast.tv/content/41333/index.m3u8"
      },
      {
-      "title": "Smotrim Chestnyy Detektiv",
+      "title": "Smotrim Chestnyy Detek…",
       "titleFooter": "Криминал",
       "image": "https://vlapozidis.github.io/msx/logo/13b28e8b3c.jpg",
       "playerLabel": "Smotrim Chestnyy Detektiv",
@@ -1422,10 +1422,10 @@
        "from": 1798234500000,
        "to": 1798237200000,
        "running": {
-        "titleFooter": "Расследование Эдуарда Петрова. Агрегаторы смерти"
+        "titleFooter": "Расследование Эдуарда Петрова. Агр…"
        },
        "over": {
-        "titleFooter": "Расследование Эдуарда Петрова. Стрелочник ответит за все",
+        "titleFooter": "Расследование Эдуарда Петрова. Стр…",
         "progress": -1
        }
       }
@@ -1481,7 +1481,7 @@
     "headline": "Детские · 10",
     "template": {
      "type": "default",
-     "layout": "0,0,4,1",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
      "imageFiller": "cover",
      "imageWidth": 1.6
@@ -1519,7 +1519,7 @@
        "from": 1798230300000,
        "to": 1798237500000,
        "running": {
-        "titleFooter": "Всё, что вы хотели знать, но боялись спросить…"
+        "titleFooter": "Всё, что вы хотели знать, но бояли…"
        },
        "over": {
         "titleFooter": "В мире животных",
@@ -1594,10 +1594,10 @@
        "from": 1798235040000,
        "to": 1798235640000,
        "running": {
-        "titleFooter": "м/ф Дэнжер Маус Классика (Новый ледниковый период начнется в полночь)"
+        "titleFooter": "м/ф Дэнжер Маус Классика (Новый ле…"
        },
        "over": {
-        "titleFooter": "м/ф Камень сновидений (Остров Урпгора)",
+        "titleFooter": "м/ф Камень сновидений (Остров Урпг…",
         "progress": -1
        }
       }
@@ -1633,7 +1633,7 @@
     "headline": "Музыка · 14",
     "template": {
      "type": "default",
-     "layout": "0,0,4,1",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
      "imageFiller": "cover",
      "imageWidth": 1.6
@@ -1779,10 +1779,10 @@
        "from": 1798234200000,
        "to": 1798235820000,
        "running": {
-        "titleFooter": "Мировой шансон (Мир поет о рождестве)"
+        "titleFooter": "Мировой шансон (Мир поет о рождест…"
        },
        "over": {
-        "titleFooter": "Мировой шансон (Мир поет о рождестве)",
+        "titleFooter": "Мировой шансон (Мир поет о рождест…",
         "progress": -1
        }
       }
@@ -1822,7 +1822,7 @@
       "action": "video:http://rtmp.one.by:1300"
      },
      {
-      "title": "First Music Channel Russia",
+      "title": "First Music Channel Ru…",
       "titleFooter": "Музыка",
       "image": "https://vlapozidis.github.io/msx/logo/97d13f55d1.jpg",
       "playerLabel": "First Music Channel Russia",
@@ -1839,7 +1839,7 @@
     "headline": "Спорт · 23",
     "template": {
      "type": "default",
-     "layout": "0,0,4,1",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
      "imageFiller": "cover",
      "imageWidth": 1.6
@@ -1860,7 +1860,7 @@
         "titleFooter": "MMA Series Classic"
        },
        "over": {
-        "titleFooter": "MMA Series. Топ бойцов полусреднего веса. Д.Гонсалвес, Е.Табаровский, А.Сантос",
+        "titleFooter": "MMA Series. Топ бойцов полусреднег…",
         "progress": -1
        }
       }
@@ -2043,7 +2043,7 @@
     "headline": "Развлечения · 8",
     "template": {
      "type": "default",
-     "layout": "0,0,4,1",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
      "imageFiller": "cover",
      "imageWidth": 1.6
@@ -2064,7 +2064,7 @@
         "titleFooter": "Мода"
        },
        "over": {
-        "titleFooter": "Репортаж. Estet Fashion Week. Третий день",
+        "titleFooter": "Репортаж. Estet Fashion Week. Трет…",
         "progress": -1
        }
       }
@@ -2135,10 +2135,10 @@
        "from": 1798234500000,
        "to": 1798238400000,
        "running": {
-        "titleFooter": "Малахов. 24 выпуск. Я похоронила не своего ребенка: громкое дело в Ставрополе"
+        "titleFooter": "Малахов. 24 выпуск. Я похоронила н…"
        },
        "over": {
-        "titleFooter": "Андрей Малахов. Пpямoй эфиp. 67 выпуск. 70-летний актер Борис Галкин покажет новорожденную дочь",
+        "titleFooter": "Андрей Малахов. Пpямoй эфиp. 67 вы…",
         "progress": -1
        }
       }
@@ -2181,7 +2181,7 @@
     "headline": "Познавательные · 7",
     "template": {
      "type": "default",
-     "layout": "0,0,4,1",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
      "imageFiller": "cover",
      "imageWidth": 1.6
@@ -2312,7 +2312,7 @@
     "headline": "Греческие · 50",
     "template": {
      "type": "default",
-     "layout": "0,0,4,1",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
      "imageFiller": "cover",
      "imageWidth": 1.6
@@ -2614,7 +2614,7 @@
       "action": "video:https://liveopen.siliconweb.com/openTvLive/openEcclessia/playlist.m3u8"
      },
      {
-      "title": "Star Channel International",
+      "title": "Star Channel Internati…",
       "titleFooter": "Шоу и новости",
       "image": "https://vlapozidis.github.io/msx/logo/69e4261ce8.jpg",
       "playerLabel": "Star Channel International",
@@ -2965,7 +2965,7 @@
     "headline": "Украинские · 23",
     "template": {
      "type": "default",
-     "layout": "0,0,4,1",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
      "imageFiller": "cover",
      "imageWidth": 1.6
@@ -3299,7 +3299,7 @@
     "headline": "Региональные · 88",
     "template": {
      "type": "default",
-     "layout": "0,0,4,1",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
      "imageFiller": "cover",
      "imageWidth": 1.6
@@ -3502,7 +3502,7 @@
         "titleFooter": "Интервью Ставрополь"
        },
        "over": {
-        "titleFooter": "Герои нашего времени. Истории, которые нас объединяют",
+        "titleFooter": "Герои нашего времени. Истории, кот…",
         "progress": -1
        }
       }
@@ -3623,7 +3623,7 @@
         "titleFooter": "Клипотека ПИ ФМ"
        },
        "over": {
-        "titleFooter": "Студия ПИРС представляет (Не по плану: Гарик Богомазов: ч. 2)",
+        "titleFooter": "Студия ПИРС представляет (Не по пл…",
         "progress": -1
        }
       }
@@ -3788,7 +3788,7 @@
        "from": 1798234200000,
        "to": 1798235400000,
        "running": {
-        "titleFooter": "Доккино сегодня Жизнь насекомых. Евгений Павловский"
+        "titleFooter": "Доккино сегодня Жизнь насекомых. Е…"
        },
        "over": {
         "titleFooter": "Вести. Томск",
@@ -3852,7 +3852,7 @@
         "titleFooter": "Татары"
        },
        "over": {
-        "titleFooter": "От сердца – к сердцу (Айдар Хафизов)",
+        "titleFooter": "От сердца – к сердцу (Айдар Хафизо…",
         "progress": -1
        }
       }
@@ -3869,7 +3869,7 @@
        "from": 1798234500000,
        "to": 1798236000000,
        "running": {
-        "titleFooter": "Семь дней + (Благотворительность – это не хобби, а смысл моей жизни… Интервью с Мариной Власовой )"
+        "titleFooter": "Семь дней + (Благотворительность –…"
        },
        "over": {
         "titleFooter": "т/с Рәхәт яшибез!",
@@ -4179,7 +4179,7 @@
        "from": 1798232400000,
        "to": 1798235700000,
        "running": {
-        "titleFooter": "Нонна Мордюкова. Право на одиночество"
+        "titleFooter": "Нонна Мордюкова. Право на одиночес…"
        },
        "over": {
         "titleFooter": "Мировые новости",
@@ -4256,7 +4256,7 @@
       "action": "video:http://91.224.16.9:7779/Oplot_2/index.m3u8"
      },
      {
-      "title": "Pervyy gorodskoy. Odessa",
+      "title": "Pervyy gorodskoy. Odes…",
       "titleFooter": "Местный канал",
       "image": "https://vlapozidis.github.io/msx/logo/fba99a6ee7.jpg",
       "playerLabel": "Pervyy gorodskoy. Odessa",
@@ -4504,7 +4504,7 @@
     "headline": "Другое время · 14",
     "template": {
      "type": "default",
-     "layout": "0,0,4,1",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
      "imageFiller": "cover",
      "imageWidth": 1.6
@@ -4801,7 +4801,7 @@
     "headline": "Фильмы на английском · 50",
     "template": {
      "type": "default",
-     "layout": "0,0,4,1",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
      "imageFiller": "cover",
      "imageWidth": 1.6
@@ -4857,7 +4857,7 @@
       "action": "video:https://jmp2.uk/plu-62ea3d24b8e02600071fa296.m3u8"
      },
      {
-      "title": "Pluto TV Fantasy & Horror",
+      "title": "Pluto TV Fantasy & Hor…",
       "titleFooter": "Ужасы",
       "image": "https://vlapozidis.github.io/msx/logo/4c5961cf9d.jpg",
       "playerLabel": "Pluto TV Fantasy & Horror",
@@ -5060,7 +5060,7 @@
       "action": "video:https://d3o593mz1glx8d.cloudfront.net/OuterSphere_US.m3u8"
      },
      {
-      "title": "Pluto TV Family Movie Club",
+      "title": "Pluto TV Family Movie…",
       "titleFooter": "Фильмы",
       "image": "https://vlapozidis.github.io/msx/logo/b7740219c9.jpg",
       "playerLabel": "Pluto TV Family Movie Club",
@@ -5074,7 +5074,7 @@
       "action": "video:https://jmp2.uk/plu-68c01bed508ba507f0d0dd60.m3u8"
      },
      {
-      "title": "Pluto TV Retro Action Movies",
+      "title": "Pluto TV Retro Action…",
       "titleFooter": "Боевики",
       "image": "https://vlapozidis.github.io/msx/logo/4d07014cea.jpg",
       "playerLabel": "Pluto TV Retro Action Movies",
@@ -5109,7 +5109,7 @@
       "action": "video:https://jmp2.uk/plu-5c6dc88fcd232425a6e0f06e.m3u8"
      },
      {
-      "title": "Star Trek: Deep Space Nine",
+      "title": "Star Trek: Deep Space…",
       "titleFooter": "Фантастика",
       "image": "https://vlapozidis.github.io/msx/logo/df3ecca696.jpg",
       "playerLabel": "Star Trek: Deep Space Nine",
@@ -5130,14 +5130,14 @@
       "action": "video:https://jmp2.uk/plu-5f4d8594eb979c0007706de7.m3u8"
      },
      {
-      "title": "Star Trek: The Next Generation",
+      "title": "Star Trek: The Next Ge…",
       "titleFooter": "Фантастика",
       "image": "https://vlapozidis.github.io/msx/logo/1a4112bed8.jpg",
       "playerLabel": "Star Trek: The Next Generation",
       "action": "video:https://jmp2.uk/plu-695c32e61ca20bb8ca802eb9.m3u8"
      },
      {
-      "title": "Pluto TV Franchise Favorites",
+      "title": "Pluto TV Franchise Fav…",
       "titleFooter": "Фильмы",
       "image": "https://vlapozidis.github.io/msx/logo/c75894ce18.jpg",
       "playerLabel": "Pluto TV Franchise Favorites",
@@ -5168,7 +5168,7 @@
     "headline": "Сериалы и шоу на английском · 32",
     "template": {
      "type": "default",
-     "layout": "0,0,4,1",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
      "imageFiller": "cover",
      "imageWidth": 1.6
@@ -5217,7 +5217,7 @@
       "action": "video:https://jmp2.uk/plu-60fb2f47c133270007327375.m3u8"
      },
      {
-      "title": "Beyond Belief: Fact or Fiction",
+      "title": "Beyond Belief: Fact or…",
       "titleFooter": "Сериалы и шоу",
       "image": "https://vlapozidis.github.io/msx/logo/36a91622c2.jpg",
       "playerLabel": "Beyond Belief: Fact or Fiction",
@@ -5245,7 +5245,7 @@
       "action": "video:https://jmp2.uk/plu-5f15e3cccf49290007053c67.m3u8"
      },
      {
-      "title": "Britain's Next Top Model",
+      "title": "Britain's Next Top Mod…",
       "titleFooter": "Сериалы и шоу",
       "image": "https://vlapozidis.github.io/msx/logo/4d38964657.jpg",
       "playerLabel": "Britain's Next Top Model",
@@ -5343,7 +5343,7 @@
       "action": "video:https://uptv-aspiretvlife-klowdtv.amagi.tv/playlist.m3u8"
      },
      {
-      "title": "Absolute Reality by WE TV",
+      "title": "Absolute Reality by WE…",
       "titleFooter": "Сериалы и шоу",
       "image": "https://vlapozidis.github.io/msx/logo/6663ace5a0.jpg",
       "playerLabel": "Absolute Reality by WE TV",
@@ -5409,7 +5409,7 @@
     "headline": "Документальные · 18",
     "template": {
      "type": "default",
-     "layout": "0,0,4,1",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
      "imageFiller": "cover",
      "imageWidth": 1.6
@@ -5528,7 +5528,7 @@
       "action": "video:https://wurldangertv.global.transmit.live/hls/6862ae41cebca70ae8b8c068/v1/dangertv/vizio_us/latest/main/hls/playlist.m3u8"
      },
      {
-      "title": "Smithsonian Channel Selects",
+      "title": "Smithsonian Channel Se…",
       "titleFooter": "Документальные",
       "image": "https://vlapozidis.github.io/msx/logo/c2847467a9.jpg",
       "playerLabel": "Smithsonian Channel Selects",
@@ -5552,7 +5552,7 @@
     "headline": "Детские на английском · 19",
     "template": {
      "type": "default",
-     "layout": "0,0,4,1",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
      "imageFiller": "cover",
      "imageWidth": 1.6
@@ -5702,7 +5702,7 @@
     "headline": "Музыка мира · 30",
     "template": {
      "type": "default",
-     "layout": "0,0,4,1",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
      "imageFiller": "cover",
      "imageWidth": 1.6
@@ -5807,7 +5807,7 @@
       "action": "video:https://tmf-nl-nl.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-yourchannels-10-restreaming/bitok/eyJzdGlkIjoiMzUzNGNiZTAtNWY4MS00ZmU4LWE1NGYtYjgyMjJmMTM3ZmZjIiwibWt0IjoibmwiLCJjaCI6IjEwIiwicHRmIjo1fQ%3D%3D/mpgmedia/TMF/TMF_NL/TMF_NL.m3u8"
      },
      {
-      "title": "California Music Channel",
+      "title": "California Music Chann…",
       "titleFooter": "Музыка",
       "image": "https://vlapozidis.github.io/msx/logo/93381b8b6c.jpg",
       "playerLabel": "California Music Channel",
@@ -5929,7 +5929,7 @@
     "headline": "Новости мира · 23",
     "template": {
      "type": "default",
-     "layout": "0,0,4,1",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
      "imageFiller": "cover",
      "imageWidth": 1.6
@@ -6107,7 +6107,7 @@
     "headline": "Путешествия и кухня · 14",
     "template": {
      "type": "default",
-     "layout": "0,0,4,1",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
      "imageFiller": "cover",
      "imageWidth": 1.6
@@ -6156,7 +6156,7 @@
       "action": "video:https://airvuz-dronetv-1-us.ohlscdn.wurl.tv/playlist.m3u8"
      },
      {
-      "title": "Space Live powered by sen",
+      "title": "Space Live powered by…",
       "titleFooter": "Земля из космоса",
       "image": "https://vlapozidis.github.io/msx/logo/7bbe494372.jpg",
       "playerLabel": "Space Live powered by sen",
@@ -6205,7 +6205,7 @@
       "action": "video:https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=978"
      },
      {
-      "title": "Pocono Television Network",
+      "title": "Pocono Television Netw…",
       "titleFooter": "Путешествия и природа",
       "image": "https://vlapozidis.github.io/msx/logo/f2a80b05e0.jpg",
       "playerLabel": "Pocono Television Network",
@@ -6222,7 +6222,7 @@
     "headline": "Религия · 12",
     "template": {
      "type": "default",
-     "layout": "0,0,4,1",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
      "imageFiller": "cover",
      "imageWidth": 1.6
@@ -6362,7 +6362,7 @@
     "headline": "Магазины · 6",
     "template": {
      "type": "default",
-     "layout": "0,0,4,1",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
      "imageFiller": "cover",
      "imageWidth": 1.6
