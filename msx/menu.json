@@ -1,5 +1,5 @@
 {
- "headline": "ТВ",
+ "headline": "POZ-ТВ",
  "menu": [
   {
    "icon": "fiber-new",
@@ -8,10 +8,11 @@
     "type": "list",
     "headline": "Новости · 32",
     "template": {
-     "type": "separate",
-     "layout": "0,0,2,2",
+     "type": "default",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
-     "imageFiller": "cover"
+     "imageFiller": "cover",
+     "imageWidth": 1.6
     },
     "items": [
      {
@@ -232,7 +233,7 @@
       "action": "video:http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8"
      },
      {
-      "title": "Obshchestvennoe Nezavisimoe Televidenie",
+      "title": "Obshchestvennoe Nezavi…",
       "titleFooter": "Новости",
       "image": "https://vlapozidis.github.io/msx/logo/89d7fc64fa.jpg",
       "playerLabel": "Obshchestvennoe Nezavisimoe Televidenie",
@@ -248,10 +249,11 @@
     "type": "list",
     "headline": "Основные · 27",
     "template": {
-     "type": "separate",
-     "layout": "0,0,2,2",
+     "type": "default",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
-     "imageFiller": "cover"
+     "imageFiller": "cover",
+     "imageWidth": 1.6
     },
     "items": [
      {
@@ -451,12 +453,13 @@
    "label": "Кино и сериалы",
    "data": {
     "type": "list",
-    "headline": "Кино и сериалы · 41",
+    "headline": "Кино и сериалы · 40",
     "template": {
-     "type": "separate",
-     "layout": "0,0,2,2",
+     "type": "default",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
-     "imageFiller": "cover"
+     "imageFiller": "cover",
+     "imageWidth": 1.6
     },
     "items": [
      {
@@ -593,7 +596,7 @@
       "action": "video:https://live.antenna-tv.com/amoral/index.m3u8"
      },
      {
-      "title": "ANTENNA China & Hong Kong",
+      "title": "ANTENNA China & Hong K…",
       "titleFooter": "Китайское кино",
       "image": "https://vlapozidis.github.io/msx/logo/f801d311f5.jpg",
       "playerLabel": "ANTENNA China & Hong Kong",
@@ -656,7 +659,7 @@
       "action": "video:https://live.antenna-tv.com/koreyskoe/index.m3u8"
      },
      {
-      "title": "ANTENNA Monsters & Zombies",
+      "title": "ANTENNA Monsters & Zom…",
       "titleFooter": "Ужасы",
       "image": "https://vlapozidis.github.io/msx/logo/eea8ceb5dd.jpg",
       "playerLabel": "ANTENNA Monsters & Zombies",
@@ -691,7 +694,7 @@
       "action": "video:https://tv.patefona.com/tv/live.m3u8"
      },
      {
-      "title": "ANTENNA Mafia & Gangsters",
+      "title": "ANTENNA Mafia & Gangst…",
       "titleFooter": "Криминал",
       "image": "https://vlapozidis.github.io/msx/logo/938cd119b9.jpg",
       "playerLabel": "ANTENNA Mafia & Gangsters",
@@ -719,18 +722,11 @@
       "action": "video:https://cityeden.catcast.tv/content/41333/index.m3u8"
      },
      {
-      "title": "Smotrim Chestnyy Detektiv",
+      "title": "Smotrim Chestnyy Detek…",
       "titleFooter": "Криминал",
       "image": "https://vlapozidis.github.io/msx/logo/13b28e8b3c.jpg",
       "playerLabel": "Smotrim Chestnyy Detektiv",
       "action": "video:https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8"
-     },
-     {
-      "title": "A2",
-      "titleFooter": "Фильмы",
-      "image": "https://vlapozidis.github.io/msx/logo/cff66f460c.jpg",
-      "playerLabel": "A2",
-      "action": "video:http://58.147.140.106:8000/play/a0jj/index.m3u8"
      },
      {
       "title": "Kino 1",
@@ -756,10 +752,11 @@
     "type": "list",
     "headline": "Детские · 10",
     "template": {
-     "type": "separate",
-     "layout": "0,0,2,2",
+     "type": "default",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
-     "imageFiller": "cover"
+     "imageFiller": "cover",
+     "imageWidth": 1.6
     },
     "items": [
      {
@@ -840,12 +837,13 @@
    "label": "Музыка",
    "data": {
     "type": "list",
-    "headline": "Музыка · 15",
+    "headline": "Музыка · 14",
     "template": {
-     "type": "separate",
-     "layout": "0,0,2,2",
+     "type": "default",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
-     "imageFiller": "cover"
+     "imageFiller": "cover",
+     "imageWidth": 1.6
     },
     "items": [
      {
@@ -889,13 +887,6 @@
       "image": "https://vlapozidis.github.io/msx/logo/38f5531e4c.jpg",
       "playerLabel": "Muzyka 1",
       "action": "video:https://kino-1.catcast.tv/content/37745/index.m3u8"
-     },
-     {
-      "title": "A1",
-      "titleFooter": "Музыка",
-      "image": "https://vlapozidis.github.io/msx/logo/b600d5e9dc.jpg",
-      "playerLabel": "A1",
-      "action": "video:http://58.147.140.106:8000/play/a0ji/index.m3u8"
      },
      {
       "title": "BRIDGE",
@@ -947,7 +938,7 @@
       "action": "video:http://rtmp.one.by:1300"
      },
      {
-      "title": "First Music Channel Russia",
+      "title": "First Music Channel Ru…",
       "titleFooter": "Музыка",
       "image": "https://vlapozidis.github.io/msx/logo/97d13f55d1.jpg",
       "playerLabel": "First Music Channel Russia",
@@ -963,10 +954,11 @@
     "type": "list",
     "headline": "Спорт · 23",
     "template": {
-     "type": "separate",
-     "layout": "0,0,2,2",
+     "type": "default",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
-     "imageFiller": "cover"
+     "imageFiller": "cover",
+     "imageWidth": 1.6
     },
     "items": [
      {
@@ -1138,12 +1130,13 @@
    "label": "Развлечения",
    "data": {
     "type": "list",
-    "headline": "Развлечения · 9",
+    "headline": "Развлечения · 8",
     "template": {
-     "type": "separate",
-     "layout": "0,0,2,2",
+     "type": "default",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
-     "imageFiller": "cover"
+     "imageFiller": "cover",
+     "imageWidth": 1.6
     },
     "items": [
      {
@@ -1196,13 +1189,6 @@
       "action": "video:https://stream.smotrim.ru/hls2/fasttv08/playlist_2.m3u8"
      },
      {
-      "title": ".red HD",
-      "titleFooter": "Развлечения",
-      "image": "https://vlapozidis.github.io/msx/logo/c338e59e82.jpg",
-      "playerLabel": ".red HD",
-      "action": "video:http://178.134.1.158:8081/red/index.m3u8"
-     },
-     {
       "title": "OTV (Estonia)",
       "titleFooter": "Развлечения",
       "image": "https://vlapozidis.github.io/msx/logo/0c396dafce.jpg",
@@ -1219,10 +1205,11 @@
     "type": "list",
     "headline": "Познавательные · 7",
     "template": {
-     "type": "separate",
-     "layout": "0,0,2,2",
+     "type": "default",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
-     "imageFiller": "cover"
+     "imageFiller": "cover",
+     "imageWidth": 1.6
     },
     "items": [
      {
@@ -1284,10 +1271,11 @@
     "type": "list",
     "headline": "Греческие · 50",
     "template": {
-     "type": "separate",
-     "layout": "0,0,2,2",
+     "type": "default",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
-     "imageFiller": "cover"
+     "imageFiller": "cover",
+     "imageWidth": 1.6
     },
     "items": [
      {
@@ -1417,7 +1405,7 @@
       "action": "video:https://liveopen.siliconweb.com/openTvLive/openEcclessia/playlist.m3u8"
      },
      {
-      "title": "Star Channel International",
+      "title": "Star Channel Internati…",
       "titleFooter": "Шоу и новости",
       "image": "https://vlapozidis.github.io/msx/logo/69e4261ce8.jpg",
       "playerLabel": "Star Channel International",
@@ -1650,10 +1638,11 @@
     "type": "list",
     "headline": "Украинские · 23",
     "template": {
-     "type": "separate",
-     "layout": "0,0,2,2",
+     "type": "default",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
-     "imageFiller": "cover"
+     "imageFiller": "cover",
+     "imageWidth": 1.6
     },
     "items": [
      {
@@ -1827,10 +1816,11 @@
     "type": "list",
     "headline": "Региональные · 88",
     "template": {
-     "type": "separate",
-     "layout": "0,0,2,2",
+     "type": "default",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
-     "imageFiller": "cover"
+     "imageFiller": "cover",
+     "imageWidth": 1.6
     },
     "items": [
      {
@@ -2303,7 +2293,7 @@
       "action": "video:http://91.224.16.9:7779/Oplot_2/index.m3u8"
      },
      {
-      "title": "Pervyy gorodskoy. Odessa",
+      "title": "Pervyy gorodskoy. Odes…",
       "titleFooter": "Местный канал",
       "image": "https://vlapozidis.github.io/msx/logo/fba99a6ee7.jpg",
       "playerLabel": "Pervyy gorodskoy. Odessa",
@@ -2459,10 +2449,11 @@
     "type": "list",
     "headline": "Другое время · 14",
     "template": {
-     "type": "separate",
-     "layout": "0,0,2,2",
+     "type": "default",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
-     "imageFiller": "cover"
+     "imageFiller": "cover",
+     "imageWidth": 1.6
     },
     "items": [
      {
@@ -2573,10 +2564,11 @@
     "type": "list",
     "headline": "Фильмы на английском · 50",
     "template": {
-     "type": "separate",
-     "layout": "0,0,2,2",
+     "type": "default",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
-     "imageFiller": "cover"
+     "imageFiller": "cover",
+     "imageWidth": 1.6
     },
     "items": [
      {
@@ -2629,7 +2621,7 @@
       "action": "video:https://jmp2.uk/plu-62ea3d24b8e02600071fa296.m3u8"
      },
      {
-      "title": "Pluto TV Fantasy & Horror",
+      "title": "Pluto TV Fantasy & Hor…",
       "titleFooter": "Ужасы",
       "image": "https://vlapozidis.github.io/msx/logo/4c5961cf9d.jpg",
       "playerLabel": "Pluto TV Fantasy & Horror",
@@ -2832,7 +2824,7 @@
       "action": "video:https://d3o593mz1glx8d.cloudfront.net/OuterSphere_US.m3u8"
      },
      {
-      "title": "Pluto TV Family Movie Club",
+      "title": "Pluto TV Family Movie…",
       "titleFooter": "Фильмы",
       "image": "https://vlapozidis.github.io/msx/logo/b7740219c9.jpg",
       "playerLabel": "Pluto TV Family Movie Club",
@@ -2846,7 +2838,7 @@
       "action": "video:https://jmp2.uk/plu-68c01bed508ba507f0d0dd60.m3u8"
      },
      {
-      "title": "Pluto TV Retro Action Movies",
+      "title": "Pluto TV Retro Action…",
       "titleFooter": "Боевики",
       "image": "https://vlapozidis.github.io/msx/logo/4d07014cea.jpg",
       "playerLabel": "Pluto TV Retro Action Movies",
@@ -2881,7 +2873,7 @@
       "action": "video:https://jmp2.uk/plu-5c6dc88fcd232425a6e0f06e.m3u8"
      },
      {
-      "title": "Star Trek: Deep Space Nine",
+      "title": "Star Trek: Deep Space…",
       "titleFooter": "Фантастика",
       "image": "https://vlapozidis.github.io/msx/logo/df3ecca696.jpg",
       "playerLabel": "Star Trek: Deep Space Nine",
@@ -2902,14 +2894,14 @@
       "action": "video:https://jmp2.uk/plu-5f4d8594eb979c0007706de7.m3u8"
      },
      {
-      "title": "Star Trek: The Next Generation",
+      "title": "Star Trek: The Next Ge…",
       "titleFooter": "Фантастика",
       "image": "https://vlapozidis.github.io/msx/logo/1a4112bed8.jpg",
       "playerLabel": "Star Trek: The Next Generation",
       "action": "video:https://jmp2.uk/plu-695c32e61ca20bb8ca802eb9.m3u8"
      },
      {
-      "title": "Pluto TV Franchise Favorites",
+      "title": "Pluto TV Franchise Fav…",
       "titleFooter": "Фильмы",
       "image": "https://vlapozidis.github.io/msx/logo/c75894ce18.jpg",
       "playerLabel": "Pluto TV Franchise Favorites",
@@ -2939,10 +2931,11 @@
     "type": "list",
     "headline": "Сериалы и шоу на английском · 32",
     "template": {
-     "type": "separate",
-     "layout": "0,0,2,2",
+     "type": "default",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
-     "imageFiller": "cover"
+     "imageFiller": "cover",
+     "imageWidth": 1.6
     },
     "items": [
      {
@@ -2988,7 +2981,7 @@
       "action": "video:https://jmp2.uk/plu-60fb2f47c133270007327375.m3u8"
      },
      {
-      "title": "Beyond Belief: Fact or Fiction",
+      "title": "Beyond Belief: Fact or…",
       "titleFooter": "Сериалы и шоу",
       "image": "https://vlapozidis.github.io/msx/logo/36a91622c2.jpg",
       "playerLabel": "Beyond Belief: Fact or Fiction",
@@ -3016,7 +3009,7 @@
       "action": "video:https://jmp2.uk/plu-5f15e3cccf49290007053c67.m3u8"
      },
      {
-      "title": "Britain's Next Top Model",
+      "title": "Britain's Next Top Mod…",
       "titleFooter": "Сериалы и шоу",
       "image": "https://vlapozidis.github.io/msx/logo/4d38964657.jpg",
       "playerLabel": "Britain's Next Top Model",
@@ -3114,7 +3107,7 @@
       "action": "video:https://uptv-aspiretvlife-klowdtv.amagi.tv/playlist.m3u8"
      },
      {
-      "title": "Absolute Reality by WE TV",
+      "title": "Absolute Reality by WE…",
       "titleFooter": "Сериалы и шоу",
       "image": "https://vlapozidis.github.io/msx/logo/6663ace5a0.jpg",
       "playerLabel": "Absolute Reality by WE TV",
@@ -3179,10 +3172,11 @@
     "type": "list",
     "headline": "Документальные · 18",
     "template": {
-     "type": "separate",
-     "layout": "0,0,2,2",
+     "type": "default",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
-     "imageFiller": "cover"
+     "imageFiller": "cover",
+     "imageWidth": 1.6
     },
     "items": [
      {
@@ -3298,7 +3292,7 @@
       "action": "video:https://wurldangertv.global.transmit.live/hls/6862ae41cebca70ae8b8c068/v1/dangertv/vizio_us/latest/main/hls/playlist.m3u8"
      },
      {
-      "title": "Smithsonian Channel Selects",
+      "title": "Smithsonian Channel Se…",
       "titleFooter": "Документальные",
       "image": "https://vlapozidis.github.io/msx/logo/c2847467a9.jpg",
       "playerLabel": "Smithsonian Channel Selects",
@@ -3321,10 +3315,11 @@
     "type": "list",
     "headline": "Детские на английском · 19",
     "template": {
-     "type": "separate",
-     "layout": "0,0,2,2",
+     "type": "default",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
-     "imageFiller": "cover"
+     "imageFiller": "cover",
+     "imageWidth": 1.6
     },
     "items": [
      {
@@ -3470,10 +3465,11 @@
     "type": "list",
     "headline": "Музыка мира · 30",
     "template": {
-     "type": "separate",
-     "layout": "0,0,2,2",
+     "type": "default",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
-     "imageFiller": "cover"
+     "imageFiller": "cover",
+     "imageWidth": 1.6
     },
     "items": [
      {
@@ -3575,7 +3571,7 @@
       "action": "video:https://tmf-nl-nl.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-yourchannels-10-restreaming/bitok/eyJzdGlkIjoiMzUzNGNiZTAtNWY4MS00ZmU4LWE1NGYtYjgyMjJmMTM3ZmZjIiwibWt0IjoibmwiLCJjaCI6IjEwIiwicHRmIjo1fQ%3D%3D/mpgmedia/TMF/TMF_NL/TMF_NL.m3u8"
      },
      {
-      "title": "California Music Channel",
+      "title": "California Music Chann…",
       "titleFooter": "Музыка",
       "image": "https://vlapozidis.github.io/msx/logo/93381b8b6c.jpg",
       "playerLabel": "California Music Channel",
@@ -3696,10 +3692,11 @@
     "type": "list",
     "headline": "Новости мира · 23",
     "template": {
-     "type": "separate",
-     "layout": "0,0,2,2",
+     "type": "default",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
-     "imageFiller": "cover"
+     "imageFiller": "cover",
+     "imageWidth": 1.6
     },
     "items": [
      {
@@ -3873,10 +3870,11 @@
     "type": "list",
     "headline": "Путешествия и кухня · 14",
     "template": {
-     "type": "separate",
-     "layout": "0,0,2,2",
+     "type": "default",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
-     "imageFiller": "cover"
+     "imageFiller": "cover",
+     "imageWidth": 1.6
     },
     "items": [
      {
@@ -3922,7 +3920,7 @@
       "action": "video:https://airvuz-dronetv-1-us.ohlscdn.wurl.tv/playlist.m3u8"
      },
      {
-      "title": "Space Live powered by sen",
+      "title": "Space Live powered by…",
       "titleFooter": "Земля из космоса",
       "image": "https://vlapozidis.github.io/msx/logo/7bbe494372.jpg",
       "playerLabel": "Space Live powered by sen",
@@ -3971,7 +3969,7 @@
       "action": "video:https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=978"
      },
      {
-      "title": "Pocono Television Network",
+      "title": "Pocono Television Netw…",
       "titleFooter": "Путешествия и природа",
       "image": "https://vlapozidis.github.io/msx/logo/f2a80b05e0.jpg",
       "playerLabel": "Pocono Television Network",
@@ -3987,10 +3985,11 @@
     "type": "list",
     "headline": "Религия · 12",
     "template": {
-     "type": "separate",
-     "layout": "0,0,2,2",
+     "type": "default",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
-     "imageFiller": "cover"
+     "imageFiller": "cover",
+     "imageWidth": 1.6
     },
     "items": [
      {
@@ -4087,10 +4086,11 @@
     "type": "list",
     "headline": "Магазины · 6",
     "template": {
-     "type": "separate",
-     "layout": "0,0,2,2",
+     "type": "default",
+     "layout": "0,0,6,1",
      "color": "msx-glass",
-     "imageFiller": "cover"
+     "imageFiller": "cover",
+     "imageWidth": 1.6
     },
     "items": [
      {

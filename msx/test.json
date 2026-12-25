@@ -21,17 +21,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/2afb88de4e.jpg",
       "playerLabel": "Euronews",
       "action": "video:https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798235100000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798237800000,
+       "coming": {
         "titleFooter": "Сделано в Европе"
        },
+       "running": {
+        "titleFooter": "Европейский отчет"
+       },
        "over": {
-        "titleFooter": "Европейский отчет",
-        "progress": -1
+        "titleFooter": "Мировые новости"
        }
       }
      },
@@ -41,17 +42,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/4476d6da98.jpg",
       "playerLabel": "Москва 24",
       "action": "video:https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798233000000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798237800000,
+       "coming": {
         "titleFooter": "Мослекторий"
        },
+       "running": {
+        "titleFooter": "Новости"
+       },
        "over": {
-        "titleFooter": "Новости",
-        "progress": -1
+        "titleFooter": "Новости Москвы"
        }
       }
      },
@@ -61,17 +63,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/c71b1d53eb.jpg",
       "playerLabel": "Дождь",
       "action": "video:https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234200000,
-       "to": 1798239600000,
+       "from": 1798239600000,
+       "to": 1798240200000,
+       "coming": {
+        "titleFooter": "Ток-шоу Что делать?. Итоги 202…"
+       },
        "running": {
-        "titleFooter": "Ток-шоу Что делать?. Итоги 2026-го"
+        "titleFooter": "Настроение на Дожде"
        },
        "over": {
-        "titleFooter": "Настроение на Дожде",
-        "progress": -1
+        "titleFooter": "Независимые новости"
        }
       }
      },
@@ -81,17 +84,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/3e98b60fb1.jpg",
       "playerLabel": "Настоящее Время",
       "action": "video:https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/master.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234200000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798237800000,
+       "coming": {
         "titleFooter": "Главное"
        },
+       "running": {
+        "titleFooter": "Лицом к событию"
+       },
        "over": {
-        "titleFooter": "Лицом к событию",
-        "progress": -1
+        "titleFooter": "Новости и документальное кино"
        }
       }
      },
@@ -101,17 +105,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/3a673c6894.jpg",
       "playerLabel": "360° Новости",
       "action": "video:https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234200000,
-       "to": 1798235700000,
-       "running": {
+       "from": 1798235700000,
+       "to": 1798237500000,
+       "coming": {
         "titleFooter": "Публицистическая программа"
        },
+       "running": {
+        "titleFooter": "Музей на диване"
+       },
        "over": {
-        "titleFooter": "Музей на диване",
-        "progress": -1
+        "titleFooter": "Новости Подмосковья"
        }
       }
      },
@@ -121,17 +126,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/9d0060d356.jpg",
       "playerLabel": "RTVi",
       "action": "video:https://amg17233-amg17233c1-wisptv-us-6409.playouts.now.amagi.tv/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234200000,
-       "to": 1798237800000,
-       "running": {
+       "from": 1798237800000,
+       "to": 1798241400000,
+       "coming": {
         "titleFooter": "т/с Дайте шоу · 3"
        },
+       "running": {
+        "titleFooter": "т/с Дайте шоу · 4"
+       },
        "over": {
-        "titleFooter": "т/с Дайте шоу · 4",
-        "progress": -1
+        "titleFooter": "Новости и фильмы"
        }
       }
      },
@@ -141,17 +147,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/c6bd7f8ea2.jpg",
       "playerLabel": "Известия",
       "action": "video:http://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234800000,
-       "to": 1798235880000,
-       "running": {
+       "from": 1798235880000,
+       "to": 1798235940000,
+       "coming": {
         "titleFooter": "Новости"
        },
+       "running": {
+        "titleFooter": "Курсы дня"
+       },
        "over": {
-        "titleFooter": "Курсы дня",
-        "progress": -1
+        "titleFooter": "Новости круглосуточно"
        }
       }
      },
@@ -161,17 +168,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/a43ba0a3e9.jpg",
       "playerLabel": "Мир 24",
       "action": "video:http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798235100000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798236900000,
+       "coming": {
         "titleFooter": "Евразия. Дословно"
        },
+       "running": {
+        "titleFooter": "Вместе каждый день"
+       },
        "over": {
-        "titleFooter": "Вместе каждый день",
-        "progress": -1
+        "titleFooter": "Новости стран СНГ"
        }
       }
      },
@@ -181,17 +189,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/ed969f474e.jpg",
       "playerLabel": "РБК",
       "action": "video:http://online-video.rbc.ru/online2/rbctv.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798233900000,
-       "to": 1798237500000,
-       "running": {
+       "from": 1798237500000,
+       "to": 1798237800000,
+       "coming": {
         "titleFooter": "ЧЭЗ"
        },
+       "running": {
+        "titleFooter": "Главные новости"
+       },
        "over": {
-        "titleFooter": "Главные новости",
-        "progress": -1
+        "titleFooter": "Деловые новости"
        }
       }
      },
@@ -201,17 +210,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/a79174af5a.jpg",
       "playerLabel": "CGTN",
       "action": "video:https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234200000,
-       "to": 1798236000000,
+       "from": 1798236000000,
+       "to": 1798237800000,
+       "coming": {
+        "titleFooter": "Путь к успеху. Успешное заверш…"
+       },
        "running": {
-        "titleFooter": "Путь к успеху. Успешное завершение…"
+        "titleFooter": "д/с Распустившиеся цветы · 3"
        },
        "over": {
-        "titleFooter": "д/с Распустившиеся цветы · 3",
-        "progress": -1
+        "titleFooter": "Новости из Китая"
        }
       }
      },
@@ -221,17 +231,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/5ae2b822cd.jpg",
       "playerLabel": "360°",
       "action": "video:https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798232700000,
-       "to": 1798236300000,
-       "running": {
+       "from": 1798236300000,
+       "to": 1798239900000,
+       "coming": {
         "titleFooter": "Исторический подкаст"
        },
+       "running": {
+        "titleFooter": "Подкаст. Что-то не так"
+       },
        "over": {
-        "titleFooter": "Подкаст. Что-то не так",
-        "progress": -1
+        "titleFooter": "Новости и передачи"
        }
       }
      },
@@ -248,17 +259,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/fa00d22262.jpg",
       "playerLabel": "Channel 9 (Israel)",
       "action": "video:https://contact.gostreaming.tv/Con-11/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798232100000,
-       "to": 1798238400000,
-       "running": {
+       "from": 1798238400000,
+       "to": 1798241400000,
+       "coming": {
         "titleFooter": "х/ф Если бы да кабы"
        },
+       "running": {
+        "titleFooter": "т/с Пятая стража. Ревность"
+       },
        "over": {
-        "titleFooter": "т/с Пятая стража. Ревность",
-        "progress": -1
+        "titleFooter": "Израиль на русском"
        }
       }
      },
@@ -282,17 +294,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/b05c2abae3.jpg",
       "playerLabel": "Pro Business",
       "action": "video:https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798232400000,
-       "to": 1798236000000,
+       "from": 1798236000000,
+       "to": 1798237800000,
+       "coming": {
+        "titleFooter": "Зимний вечер с весной (Гости…"
+       },
        "running": {
-        "titleFooter": "Зимний вечер с весной (Гости: Серг…"
+        "titleFooter": "Компании и люди (Гость: Алекса…"
        },
        "over": {
-        "titleFooter": "Компании и люди (Гость: Александр…",
-        "progress": -1
+        "titleFooter": "Новости"
        }
       }
      },
@@ -302,17 +315,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/ac19f3bd31.jpg",
       "playerLabel": "Rada TV",
       "action": "video:https://cdn15.live-tv.cloud/ua_infinitas_tv/rada-abr/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798232400000,
-       "to": 1798237200000,
-       "running": {
+       "from": 1798237200000,
+       "to": 1798242000000,
+       "coming": {
         "titleFooter": "Музична платформа України"
        },
+       "running": {
+        "titleFooter": "Єдині. Головне. Підсумкові нов…"
+       },
        "over": {
-        "titleFooter": "Єдині. Головне. Підсумкові новини",
-        "progress": -1
+        "titleFooter": "Парламент Украины"
        }
       }
      },
@@ -322,7 +336,6 @@
       "image": "https://vlapozidis.github.io/msx/logo/06ea169770.jpg",
       "playerLabel": "Vesti FM",
       "action": "video:https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
        "from": 1798228800000,
@@ -331,8 +344,7 @@
         "titleFooter": "Научный факт"
        },
        "over": {
-        "titleFooter": "Новости",
-        "progress": -1
+        "titleFooter": "Новости"
        }
       }
      },
@@ -342,17 +354,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/9a4212d87e.jpg",
       "playerLabel": "Crimea 24",
       "action": "video:https://streaming.televizor-24-tochka.ru/live/28.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798233300000,
-       "to": 1798236000000,
+       "from": 1798236000000,
+       "to": 1798236900000,
+       "coming": {
+        "titleFooter": "д/ф Животные модели в биогерон…"
+       },
        "running": {
-        "titleFooter": "д/ф Животные модели в биогеронтоло…"
+        "titleFooter": "Новости 24. Симферополь"
        },
        "over": {
-        "titleFooter": "Новости 24. Симферополь",
-        "progress": -1
+        "titleFooter": "Новости"
        }
       }
      },
@@ -362,17 +375,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/c5d896192f.jpg",
       "playerLabel": "DW Russian",
       "action": "video:https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234200000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798237800000,
+       "coming": {
         "titleFooter": "В отличной форме"
        },
+       "running": {
+        "titleFooter": "Геофактор"
+       },
        "over": {
-        "titleFooter": "Геофактор",
-        "progress": -1
+        "titleFooter": "Новости из Германии"
        }
       }
      },
@@ -382,7 +396,6 @@
       "image": "https://vlapozidis.github.io/msx/logo/26fd9617c1.jpg",
       "playerLabel": "Belarus-24",
       "action": "video:http://ott-7.sevstar.net/belarus24/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
        "from": 1798231500000,
@@ -391,8 +404,7 @@
         "titleFooter": "Актуальный микрофон"
        },
        "over": {
-        "titleFooter": "Беларусь",
-        "progress": -1
+        "titleFooter": "Беларусь"
        }
       }
      },
@@ -409,17 +421,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/6dd3c3ecb1.jpg",
       "playerLabel": "Krik-TV",
       "action": "video:http://cdn-01.bonus-tv.ru/kriktv_edge/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798235100000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798237200000,
+       "coming": {
         "titleFooter": "Вне зоны"
        },
+       "running": {
+        "titleFooter": "Правда жизни"
+       },
        "over": {
-        "titleFooter": "Правда жизни",
-        "progress": -1
+        "titleFooter": "Новости"
        }
       }
      },
@@ -450,17 +463,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/50795408c0.jpg",
       "playerLabel": "Sochi24",
       "action": "video:http://serv30.vintera.tv:8081/sochi/sochi24_tv/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234200000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798239600000,
+       "coming": {
         "titleFooter": "Недетские вопросы о природе · 4"
        },
+       "running": {
+        "titleFooter": "т/с Маргарита Назарова · 11"
+       },
        "over": {
-        "titleFooter": "т/с Маргарита Назарова · 11",
-        "progress": -1
+        "titleFooter": "Новости"
        }
       }
      },
@@ -470,17 +484,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/9ba0efbac3.jpg",
       "playerLabel": "Tolk",
       "action": "video:http://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798233900000,
-       "to": 1798236900000,
-       "running": {
+       "from": 1798236900000,
+       "to": 1798246800000,
+       "coming": {
         "titleFooter": "т/с Обручальное кольцо · 575"
        },
+       "running": {
+        "titleFooter": "т/с Обручальное кольцо · 576"
+       },
        "over": {
-        "titleFooter": "т/с Обручальное кольцо · 576",
-        "progress": -1
+        "titleFooter": "Новости"
        }
       }
      },
@@ -497,17 +512,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/00dae80a6f.jpg",
       "playerLabel": "RTVi 2",
       "action": "video:https://shift03.isp.bg/RTVi/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798228800000,
-       "to": 1798235700000,
-       "running": {
+       "from": 1798235700000,
+       "to": 1798238700000,
+       "coming": {
         "titleFooter": "х/ф Снежный человек"
        },
+       "running": {
+        "titleFooter": "д/ф Георгий Данелия. Джентльме…"
+       },
        "over": {
-        "titleFooter": "д/ф Георгий Данелия. Джентльмен уд…",
-        "progress": -1
+        "titleFooter": "Новости"
        }
       }
      },
@@ -548,17 +564,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/f795a400c3.jpg",
       "playerLabel": "Первый канал",
       "action": "video:https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0_v5.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798235100000,
-       "to": 1798240500000,
-       "running": {
+       "from": 1798240500000,
+       "to": 1798242600000,
+       "coming": {
         "titleFooter": "х/ф Успех"
        },
+       "running": {
+        "titleFooter": "Подкаст. Лаб. Свидетели Эйзенш…"
+       },
        "over": {
-        "titleFooter": "Подкаст. Лаб. Свидетели Эйзенштейна",
-        "progress": -1
+        "titleFooter": "Новости, шоу, сериалы"
        }
       }
      },
@@ -568,17 +585,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/c2620ff590.jpg",
       "playerLabel": "Россия 1",
       "action": "video:https://stream.smotrim.ru/hls2/russia1_plus1/playlist_5.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798229400000,
-       "to": 1798242240000,
-       "running": {
+       "from": 1798242240000,
+       "to": 1798246800000,
+       "coming": {
         "titleFooter": "х/ф Галина"
        },
+       "running": {
+        "titleFooter": "Перерыв"
+       },
        "over": {
-        "titleFooter": "Перерыв",
-        "progress": -1
+        "titleFooter": "Новости, шоу, сериалы"
        }
       }
      },
@@ -588,17 +606,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/99def25f25.jpg",
       "playerLabel": "НТВ",
       "action": "video:https://cdn.ntv.ru/ntv1/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798230000000,
-       "to": 1798236600000,
-       "running": {
+       "from": 1798236600000,
+       "to": 1798239600000,
+       "coming": {
         "titleFooter": "Своя правда"
        },
+       "running": {
+        "titleFooter": "Квартирный вопрос"
+       },
        "over": {
-        "titleFooter": "Квартирный вопрос",
-        "progress": -1
+        "titleFooter": "Новости и детективы"
        }
       }
      },
@@ -608,17 +627,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/521fec02db.jpg",
       "playerLabel": "ТВ Центр",
       "action": "video:https://fs.uplink.kz/tvc/mono.m3u8?token=onlinetv",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234500000,
-       "to": 1798239600000,
-       "running": {
+       "from": 1798239600000,
+       "to": 1798240500000,
+       "coming": {
         "titleFooter": "х/ф Не хочу жениться!"
        },
+       "running": {
+        "titleFooter": "Петровка, 38 (26/12/2026)"
+       },
        "over": {
-        "titleFooter": "Петровка, 38 (26/12/2026)",
-        "progress": -1
+        "titleFooter": "Новости, кино, сериалы"
        }
       }
      },
@@ -628,17 +648,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/3e1e1eda4a.jpg",
       "playerLabel": "Звезда",
       "action": "video:https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798230600000,
-       "to": 1798237200000,
-       "running": {
+       "from": 1798237200000,
+       "to": 1798242600000,
+       "coming": {
         "titleFooter": "х/ф Гараж"
        },
+       "running": {
+        "titleFooter": "х/ф Мы с вами где-то встречали…"
+       },
        "over": {
-        "titleFooter": "х/ф Мы с вами где-то встречались",
-        "progress": -1
+        "titleFooter": "Военное кино и история"
        }
       }
      },
@@ -648,17 +669,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/86fa92a2d0.jpg",
       "playerLabel": "Пятница",
       "action": "video:https://vod.tuva.ru/friday/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798215600000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798237200000,
+       "coming": {
         "titleFooter": "Ставка на любовь · 12"
        },
+       "running": {
+        "titleFooter": "Пятницa News · 235"
+       },
        "over": {
-        "titleFooter": "Пятницa News · 235",
-        "progress": -1
+        "titleFooter": "Путешествия и шоу"
        }
       }
      },
@@ -668,17 +690,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/9b2da97263.jpg",
       "playerLabel": "Суббота",
       "action": "video:https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=2066519758&s=dmUf6BUQzDBTwtQOseAfog&scheme=https",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234800000,
-       "to": 1798235400000,
-       "running": {
+       "from": 1798235400000,
+       "to": 1798237200000,
+       "coming": {
         "titleFooter": "Суббота News-2026 · 209"
        },
+       "running": {
+        "titleFooter": "т/с Элен и ребята · 105"
+       },
        "over": {
-        "titleFooter": "т/с Элен и ребята · 105",
-        "progress": -1
+        "titleFooter": "Развлекательные шоу"
        }
       }
      },
@@ -688,17 +711,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/f1f4bc6287.jpg",
       "playerLabel": "Ю",
       "action": "video:https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=2066519758&s=9cPc1rCGu6M932eqrifRhQ&scheme=https",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798232400000,
-       "to": 1798239000000,
-       "running": {
+       "from": 1798239000000,
+       "to": 1798241700000,
+       "coming": {
         "titleFooter": "Измены"
        },
+       "running": {
+        "titleFooter": "За кадром. Дорогая, я забил"
+       },
        "over": {
-        "titleFooter": "За кадром. Дорогая, я забил",
-        "progress": -1
+        "titleFooter": "Шоу для женщин"
        }
       }
      },
@@ -708,17 +732,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/a2fd4d6863.jpg",
       "playerLabel": "РТР-Планета",
       "action": "video:https://stream.smotrim.ru/hls/planeta_rtr_euro/playlist.m3u8?entity=channel&id=510&sign=5c0ac65d75140fac2fd938d77c92138d",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798232100000,
-       "to": 1798244400000,
-       "running": {
+       "from": 1798244400000,
+       "to": 1798254000000,
+       "coming": {
         "titleFooter": "х/ф Галина"
        },
+       "running": {
+        "titleFooter": "х/ф Поверь, всё будет хорошо…"
+       },
        "over": {
-        "titleFooter": "х/ф Поверь, всё будет хорошо…",
-        "progress": -1
+        "titleFooter": "Россия 1 за рубежом"
        }
       }
      },
@@ -728,17 +753,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/3d9025b851.jpg",
       "playerLabel": "Мир",
       "action": "video:http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798226400000,
-       "to": 1798235700000,
-       "running": {
+       "from": 1798235700000,
+       "to": 1798240200000,
+       "coming": {
         "titleFooter": "х/ф Зитa и Гитa"
        },
+       "running": {
+        "titleFooter": "д/с Наше кино. История большой…"
+       },
        "over": {
-        "titleFooter": "д/с Наше кино. История большой люб…",
-        "progress": -1
+        "titleFooter": "Сериалы и передачи СНГ"
        }
       }
      },
@@ -748,17 +774,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/8d8bb68fe7.jpg",
       "playerLabel": "Прима",
       "action": "video:https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Prima/hls/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234800000,
-       "to": 1798236000000,
+       "from": 1798236000000,
+       "to": 1798237500000,
+       "coming": {
+        "titleFooter": "Новости Прима"
+       },
        "running": {
         "titleFooter": "Новости Прима"
        },
        "over": {
-        "titleFooter": "Новости Прима",
-        "progress": -1
+        "titleFooter": "Красноярск"
        }
       }
      },
@@ -768,17 +795,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/3a8d2bface.jpg",
       "playerLabel": "Доверие",
       "action": "video:https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798235100000,
-       "to": 1798237800000,
+       "from": 1798237800000,
+       "to": 1798238100000,
+       "coming": {
+        "titleFooter": "х/ф Адвокатъ Ардашевъ. Маскара…"
+       },
        "running": {
-        "titleFooter": "х/ф Адвокатъ Ардашевъ. Маскарадъ с…"
+        "titleFooter": "Новости дня"
        },
        "over": {
-        "titleFooter": "Новости дня",
-        "progress": -1
+        "titleFooter": "Канал для старшего поколения"
        }
       }
      },
@@ -788,17 +816,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/f2e443df74.jpg",
       "playerLabel": "Moldova 1",
       "action": "video:https://v0.trm.md/static/streaming-playlists/hls/9b79338b-1870-4cd7-91d4-0f6ce5cac7ca/master.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798228800000,
-       "to": 1798235700000,
-       "running": {
+       "from": 1798235700000,
+       "to": 1798237560000,
+       "coming": {
         "titleFooter": "х/ф Viața lui Toby"
        },
+       "running": {
+        "titleFooter": "Busola memoriei (Alexei Solove…"
+       },
        "over": {
-        "titleFooter": "Busola memoriei (Alexei Solovei)",
-        "progress": -1
+        "titleFooter": "Молдова"
        }
       }
      },
@@ -808,17 +837,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/f5404a3323.jpg",
       "playerLabel": "Moldova 2",
       "action": "video:https://v0.trm.md/static/streaming-playlists/hls/d5fafab0-9c37-4746-9e7a-b2d6c0427015/master.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798232400000,
-       "to": 1798241700000,
-       "running": {
+       "from": 1798241700000,
+       "to": 1798242000000,
+       "coming": {
         "titleFooter": "Expresul de noapte (F.A Brazil)"
        },
+       "running": {
+        "titleFooter": "Aurel Chirtoacă. Minune de Cră…"
+       },
        "over": {
-        "titleFooter": "Aurel Chirtoacă. Minune de Crăciun",
-        "progress": -1
+        "titleFooter": "Молдова"
        }
       }
      },
@@ -828,17 +858,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/1ba6074cbd.jpg",
       "playerLabel": "NTV Vitrina",
       "action": "video:https://cdn.ntv.ru/vitrina/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798233600000,
-       "to": 1798240200000,
-       "running": {
+       "from": 1798240200000,
+       "to": 1798243200000,
+       "coming": {
         "titleFooter": "Своя правда"
        },
+       "running": {
+        "titleFooter": "Квартирный вопрос"
+       },
        "over": {
-        "titleFooter": "Квартирный вопрос",
-        "progress": -1
+        "titleFooter": "Общий канал"
        }
       }
      },
@@ -855,17 +886,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/4481746359.jpg",
       "playerLabel": "STV (Belarus) HD",
       "action": "video:https://ctv.dc.beltelecom.by/ctv/ctv.stream/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798229700000,
-       "to": 1798238400000,
-       "running": {
+       "from": 1798238400000,
+       "to": 1798254300000,
+       "coming": {
         "titleFooter": "т/с Стажеры"
        },
+       "running": {
+        "titleFooter": "д/с Назад В СССР"
+       },
        "over": {
-        "titleFooter": "д/с Назад В СССР",
-        "progress": -1
+        "titleFooter": "Общий канал"
        }
       }
      },
@@ -875,17 +907,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/38d447b4a6.jpg",
       "playerLabel": "Vmeste-RF",
       "action": "video:https://qcpdqumitwf.a.trbcdn.net/livemastersrt/pr4mw_lvie-vmesterf-srt.smil/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234800000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798237800000,
+       "coming": {
         "titleFooter": "Деревни России"
        },
+       "running": {
+        "titleFooter": "ПроАрт"
+       },
        "over": {
-        "titleFooter": "ПроАрт",
-        "progress": -1
+        "titleFooter": "Общий канал"
        }
       }
      },
@@ -902,7 +935,6 @@
       "image": "https://vlapozidis.github.io/msx/logo/c2620ff590.jpg",
       "playerLabel": "Russia-1",
       "action": "video:http://edge02.cdn.omxx.net/live/ru/ru/unit/rossiya_1_hd/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
        "from": 1798233000000,
@@ -911,8 +943,7 @@
         "titleFooter": "х/ф Галина"
        },
        "over": {
-        "titleFooter": "Общий канал",
-        "progress": -1
+        "titleFooter": "Общий канал"
        }
       }
      },
@@ -922,17 +953,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/4481746359.jpg",
       "playerLabel": "STV (Belarus)",
       "action": "video:http://86.57.147.236/HLS/ctvby/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798229700000,
-       "to": 1798238400000,
-       "running": {
+       "from": 1798238400000,
+       "to": 1798254300000,
+       "coming": {
         "titleFooter": "т/с Стажеры"
        },
+       "running": {
+        "titleFooter": "д/с Назад В СССР"
+       },
        "over": {
-        "titleFooter": "д/с Назад В СССР",
-        "progress": -1
+        "titleFooter": "Общий канал"
        }
       }
      },
@@ -942,17 +974,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/a891a65ae6.jpg",
       "playerLabel": "Tvoe TV",
       "action": "video:http://tvoetv.space:8080/tvoetv/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798228800000,
-       "to": 1798237800000,
-       "running": {
+       "from": 1798237800000,
+       "to": 1798243200000,
+       "coming": {
         "titleFooter": "Дискотека 80-х"
        },
+       "running": {
+        "titleFooter": "Фильмы VHS Самолетом, поездом…"
+       },
        "over": {
-        "titleFooter": "Фильмы VHS Самолетом, поездом, маш…",
-        "progress": -1
+        "titleFooter": "Общий канал"
        }
       }
      },
@@ -962,17 +995,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/25b0384552.jpg",
       "playerLabel": "Zvezda Plus HD",
       "action": "video:http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234200000,
-       "to": 1798236600000,
+       "from": 1798236600000,
+       "to": 1798238700000,
+       "coming": {
+        "titleFooter": "д/с Щит и меч: легенды госбезо…"
+       },
        "running": {
-        "titleFooter": "д/с Щит и меч: легенды госбезопасн…"
+        "titleFooter": "д/с Щит и меч: легенды госбезо…"
        },
        "over": {
-        "titleFooter": "д/с Щит и меч: легенды госбезопасн…",
-        "progress": -1
+        "titleFooter": "Общий канал"
        }
       }
      },
@@ -982,17 +1016,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/74f516d826.jpg",
       "playerLabel": "Channel 5 International",
       "action": "video:https://cdn4.skygo.mn/live/disk1/Channel_5/HLSv3-FTA/Channel_5.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798233000000,
-       "to": 1798235700000,
-       "running": {
+       "from": 1798235700000,
+       "to": 1798238100000,
+       "coming": {
         "titleFooter": "т/с Изгой-3. Пролог · 3"
        },
+       "running": {
+        "titleFooter": "т/с Изгой-3. Пролог · 4"
+       },
        "over": {
-        "titleFooter": "т/с Изгой-3. Пролог · 4",
-        "progress": -1
+        "titleFooter": "Общий канал"
        }
       }
      },
@@ -1002,17 +1037,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/1c0fcf32f5.jpg",
       "playerLabel": "Domashniy",
       "action": "video:https://streaming.televizor-24-tochka.ru/live/17.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798233840000,
-       "to": 1798236300000,
-       "running": {
+       "from": 1798236300000,
+       "to": 1798237800000,
+       "coming": {
         "titleFooter": "т/с Прости меня… (Смена курса)"
        },
+       "running": {
+        "titleFooter": "т/с Беду отведу (Наваждение)"
+       },
        "over": {
-        "titleFooter": "т/с Беду отведу (Наваждение)",
-        "progress": -1
+        "titleFooter": "Мелодрамы и сериалы"
        }
       }
      },
@@ -1022,17 +1058,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/f42b15ed30.jpg",
       "playerLabel": "Inter+ HD",
       "action": "video:https://op-flashcon-digdayahd-1.dens.tv/h/h305/stream.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234500000,
-       "to": 1798236000000,
+       "from": 1798236000000,
+       "to": 1798238400000,
+       "coming": {
+        "titleFooter": "Речовий доказ"
+       },
        "running": {
         "titleFooter": "Речовий доказ"
        },
        "over": {
-        "titleFooter": "Речовий доказ",
-        "progress": -1
+        "titleFooter": "Общий канал"
        }
       }
      },
@@ -1042,17 +1079,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/99def25f25.jpg",
       "playerLabel": "NTV (Russia) HD",
       "action": "video:https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?e=2077050299&s=HSWg81JrQ3OqmwuWkEIDAQ&scheme=https",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798233600000,
-       "to": 1798240200000,
-       "running": {
+       "from": 1798240200000,
+       "to": 1798243200000,
+       "coming": {
         "titleFooter": "Своя правда"
        },
+       "running": {
+        "titleFooter": "Квартирный вопрос"
+       },
        "over": {
-        "titleFooter": "Квартирный вопрос",
-        "progress": -1
+        "titleFooter": "Общий канал"
        }
       }
      }
@@ -1079,17 +1117,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/61e837ac7e.jpg",
       "playerLabel": "НТВ Сериал",
       "action": "video:https://cdn.ntv.ru/th_serial/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234500000,
-       "to": 1798237500000,
+       "from": 1798237500000,
+       "to": 1798240200000,
+       "coming": {
+        "titleFooter": "т/с Учитель в законе. Схватка…"
+       },
        "running": {
-        "titleFooter": "т/с Учитель в законе. Схватка · 3"
+        "titleFooter": "т/с Учитель в законе. Схватка…"
        },
        "over": {
-        "titleFooter": "т/с Учитель в законе. Схватка · 4",
-        "progress": -1
+        "titleFooter": "Сериалы НТВ"
        }
       }
      },
@@ -1106,17 +1145,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/2c19bf529a.jpg",
       "playerLabel": "Классика",
       "action": "video:https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798233300000,
-       "to": 1798238100000,
-       "running": {
+       "from": 1798238100000,
+       "to": 1798250100000,
+       "coming": {
         "titleFooter": "Эти невероятные музыканты"
        },
+       "running": {
+        "titleFooter": "Пиковая дама"
+       },
        "over": {
-        "titleFooter": "Пиковая дама",
-        "progress": -1
+        "titleFooter": "Советская классика"
        }
       }
      },
@@ -1126,17 +1166,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/02193c6018.jpg",
       "playerLabel": "Киностудия Горького",
       "action": "video:https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234800000,
-       "to": 1798239600000,
-       "running": {
+       "from": 1798239600000,
+       "to": 1798244400000,
+       "coming": {
         "titleFooter": "х/ф Усатый нянь"
        },
+       "running": {
+        "titleFooter": "х/ф По данным уголовного розыс…"
+       },
        "over": {
-        "titleFooter": "х/ф По данным уголовного розыска",
-        "progress": -1
+        "titleFooter": "Советское кино"
        }
       }
      },
@@ -1146,17 +1187,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/c1be3f6538.jpg",
       "playerLabel": "Про любовь",
       "action": "video:https://stream.smotrim.ru/hls2/fasttv01/playlist_2.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798230300000,
-       "to": 1798237200000,
-       "running": {
+       "from": 1798237200000,
+       "to": 1798250700000,
+       "coming": {
         "titleFooter": "т/с Екатерина. Фавориты"
        },
+       "running": {
+        "titleFooter": "х/ф Мальчик мой"
+       },
        "over": {
-        "titleFooter": "х/ф Мальчик мой",
-        "progress": -1
+        "titleFooter": "Мелодрамы"
        }
       }
      },
@@ -1166,17 +1208,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/e7f26e4b5c.jpg",
       "playerLabel": "Мужское",
       "action": "video:https://stream.smotrim.ru/hls2/fasttv02/playlist_3.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798233900000,
-       "to": 1798240200000,
-       "running": {
+       "from": 1798240200000,
+       "to": 1798243500000,
+       "coming": {
         "titleFooter": "т/с Дуэт по праву · 20"
        },
+       "running": {
+        "titleFooter": "т/с Ментовские войны 5 · 3 – Д…"
+       },
        "over": {
-        "titleFooter": "т/с Ментовские войны 5 · 3 – Друга…",
-        "progress": -1
+        "titleFooter": "Боевики и сериалы"
        }
       }
      },
@@ -1186,17 +1229,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/e839c09432.jpg",
       "playerLabel": "Сериалы",
       "action": "video:https://stream.smotrim.ru/hls3/fasttv10/playlist_1.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798232700000,
-       "to": 1798236000000,
+       "from": 1798236000000,
+       "to": 1798239300000,
+       "coming": {
+        "titleFooter": "х/ф Агент национальной безопас…"
+       },
        "running": {
-        "titleFooter": "х/ф Агент национальной безопасност…"
+        "titleFooter": "х/ф Агент национальной безопас…"
        },
        "over": {
-        "titleFooter": "х/ф Агент национальной безопасност…",
-        "progress": -1
+        "titleFooter": "Сериалы круглосуточно"
        }
       }
      },
@@ -1416,17 +1460,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/13b28e8b3c.jpg",
       "playerLabel": "Smotrim Chestnyy Detektiv",
       "action": "video:https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234500000,
-       "to": 1798237200000,
+       "from": 1798237200000,
+       "to": 1798239900000,
+       "coming": {
+        "titleFooter": "Расследование Эдуарда Петрова…"
+       },
        "running": {
-        "titleFooter": "Расследование Эдуарда Петрова. Агр…"
+        "titleFooter": "Расследование Эдуарда Петрова…"
        },
        "over": {
-        "titleFooter": "Расследование Эдуарда Петрова. Стр…",
-        "progress": -1
+        "titleFooter": "Криминал"
        }
       }
      },
@@ -1436,17 +1481,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/7bd80e04d1.jpg",
       "playerLabel": "Kino 1",
       "action": "video:http://kino-1.catcast.tv/content/38617/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798233300000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798238700000,
+       "coming": {
         "titleFooter": "т/с Река страстей · 43"
        },
+       "running": {
+        "titleFooter": "т/с Река страстей · 44"
+       },
        "over": {
-        "titleFooter": "т/с Река страстей · 44",
-        "progress": -1
+        "titleFooter": "Фильмы"
        }
       }
      },
@@ -1456,17 +1502,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/d082084205.jpg",
       "playerLabel": "Tvoye TV Yumor",
       "action": "video:http://tvoetv.space:8080/tvoetv_humor/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798233900000,
-       "to": 1798236660000,
-       "running": {
+       "from": 1798236660000,
+       "to": 1798240920000,
+       "coming": {
         "titleFooter": "Женский стендап"
        },
+       "running": {
+        "titleFooter": "Уральские пельмени"
+       },
        "over": {
-        "titleFooter": "Уральские пельмени",
-        "progress": -1
+        "titleFooter": "Комедии"
        }
       }
      }
@@ -1493,17 +1540,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/cdc43b03cc.jpg",
       "playerLabel": "Карусель",
       "action": "video:https://stream.russian-tv.com/stream?channel=karusel",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798230900000,
-       "to": 1798241700000,
+       "from": 1798241700000,
+       "to": 1798250400000,
+       "coming": {
+        "titleFooter": "м/ф Ну, погоди! Каникулы"
+       },
        "running": {
         "titleFooter": "м/ф Ну, погоди! Каникулы"
        },
        "over": {
-        "titleFooter": "м/ф Ну, погоди! Каникулы",
-        "progress": -1
+        "titleFooter": "Мультфильмы и передачи"
        }
       }
      },
@@ -1513,17 +1561,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/d107840e8a.jpg",
       "playerLabel": "Детское",
       "action": "video:https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798230300000,
-       "to": 1798237500000,
+       "from": 1798237500000,
+       "to": 1798241100000,
+       "coming": {
+        "titleFooter": "Всё, что вы хотели знать, но б…"
+       },
        "running": {
-        "titleFooter": "Всё, что вы хотели знать, но бояли…"
+        "titleFooter": "В мире животных"
        },
        "over": {
-        "titleFooter": "В мире животных",
-        "progress": -1
+        "titleFooter": "Детские передачи"
        }
       }
      },
@@ -1533,17 +1582,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/9a3152adf0.jpg",
       "playerLabel": "Смайлик",
       "action": "video:https://5d23269b3ec0c.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234800000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798239000000,
+       "coming": {
         "titleFooter": "Песочные сказки"
        },
+       "running": {
+        "titleFooter": "Твой рецепт"
+       },
        "over": {
-        "titleFooter": "Твой рецепт",
-        "progress": -1
+        "titleFooter": "Мультфильмы"
        }
       }
      },
@@ -1588,17 +1638,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/66318f5328.jpg",
       "playerLabel": "Cartoon Classics",
       "action": "video:http://88.218.242.237:8001/Cartoon_Classics",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798235040000,
-       "to": 1798235640000,
+       "from": 1798235640000,
+       "to": 1798236960000,
+       "coming": {
+        "titleFooter": "м/ф Дэнжер Маус Классика (Новы…"
+       },
        "running": {
-        "titleFooter": "м/ф Дэнжер Маус Классика (Новый ле…"
+        "titleFooter": "м/ф Камень сновидений (Остров…"
        },
        "over": {
-        "titleFooter": "м/ф Камень сновидений (Остров Урпг…",
-        "progress": -1
+        "titleFooter": "Для детей"
        }
       }
      },
@@ -1608,17 +1659,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/c2f3d19469.jpg",
       "playerLabel": "Tooku",
       "action": "video:http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798232400000,
-       "to": 1798237800000,
-       "running": {
+       "from": 1798237800000,
+       "to": 1798239600000,
+       "coming": {
         "titleFooter": "м/с Малышарики"
        },
+       "running": {
+        "titleFooter": "м/с Дракошия"
+       },
        "over": {
-        "titleFooter": "м/с Дракошия",
-        "progress": -1
+        "titleFooter": "Для детей"
        }
       }
      }
@@ -1645,7 +1697,6 @@
       "image": "https://vlapozidis.github.io/msx/logo/561da911a6.jpg",
       "playerLabel": "Страна FM",
       "action": "video:https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
        "from": 1798232400000,
@@ -1654,8 +1705,7 @@
         "titleFooter": "Музыка non-stop"
        },
        "over": {
-        "titleFooter": "Музыка",
-        "progress": -1
+        "titleFooter": "Музыка"
        }
       }
      },
@@ -1679,7 +1729,6 @@
       "image": "https://vlapozidis.github.io/msx/logo/233b665089.jpg",
       "playerLabel": "VIVA",
       "action": "video:https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
        "from": 1798234200000,
@@ -1688,8 +1737,7 @@
         "titleFooter": "NON STOP"
        },
        "over": {
-        "titleFooter": "Музыка",
-        "progress": -1
+        "titleFooter": "Музыка"
        }
       }
      },
@@ -1713,17 +1761,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/2ea2dc8bfd.jpg",
       "playerLabel": "BRIDGE",
       "action": "video:http://178.134.1.158:8081/BRIDGE/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798232400000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798254000000,
+       "coming": {
         "titleFooter": "BRIDGE TO NIGHTLIFE"
        },
+       "running": {
+        "titleFooter": "BRIDGE"
+       },
        "over": {
-        "titleFooter": "BRIDGE",
-        "progress": -1
+        "titleFooter": "Клипы"
        }
       }
      },
@@ -1733,7 +1782,6 @@
       "image": "https://vlapozidis.github.io/msx/logo/8f4ccd8291.jpg",
       "playerLabel": "BRIDGE Rock",
       "action": "video:http://178.134.1.158:8081/BRIDGEROCK/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
        "from": 1798232400000,
@@ -1742,8 +1790,7 @@
         "titleFooter": "РОК МИКСЕР"
        },
        "over": {
-        "titleFooter": "Рок-клипы",
-        "progress": -1
+        "titleFooter": "Рок-клипы"
        }
       }
      },
@@ -1753,17 +1800,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/aee4541016.jpg",
       "playerLabel": "FON Music",
       "action": "video:http://185.121.1.163:8083/THTMusic/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798232700000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798236300000,
+       "coming": {
         "titleFooter": "Плей-лист"
        },
+       "running": {
+        "titleFooter": "Big news sport"
+       },
        "over": {
-        "titleFooter": "Big news sport",
-        "progress": -1
+        "titleFooter": "Музыка"
        }
       }
      },
@@ -1773,17 +1821,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/69a3ad83bd.jpg",
       "playerLabel": "Shanson TV SD",
       "action": "video:http://catchup.videoline.ru/shanson/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234200000,
-       "to": 1798235820000,
+       "from": 1798235820000,
+       "to": 1798237500000,
+       "coming": {
+        "titleFooter": "Мировой шансон (Мир поет о рож…"
+       },
        "running": {
-        "titleFooter": "Мировой шансон (Мир поет о рождест…"
+        "titleFooter": "Мировой шансон (Мир поет о рож…"
        },
        "over": {
-        "titleFooter": "Мировой шансон (Мир поет о рождест…",
-        "progress": -1
+        "titleFooter": "Шансон"
        }
       }
      },
@@ -1793,7 +1842,6 @@
       "image": "https://vlapozidis.github.io/msx/logo/1999bdfeb1.jpg",
       "playerLabel": "RU.TV",
       "action": "video:https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https",
-      "progress": 0,
       "live": {
        "type": "schedule",
        "from": 1798225200000,
@@ -1802,8 +1850,7 @@
         "titleFooter": "Хит за хитом"
        },
        "over": {
-        "titleFooter": "Русские клипы",
-        "progress": -1
+        "titleFooter": "Русские клипы"
        }
       }
      },
@@ -1851,17 +1898,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/43e1780e2c.jpg",
       "playerLabel": "MMA-TV",
       "action": "video:https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798232400000,
-       "to": 1798246500000,
-       "running": {
+       "from": 1798246500000,
+       "to": 1798261200000,
+       "coming": {
         "titleFooter": "MMA Series Classic"
        },
+       "running": {
+        "titleFooter": "MMA Series. Топ бойцов полусре…"
+       },
        "over": {
-        "titleFooter": "MMA Series. Топ бойцов полусреднег…",
-        "progress": -1
+        "titleFooter": "Бои без правил"
        }
       }
      },
@@ -1997,17 +2045,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/02190012d9.jpg",
       "playerLabel": "Trace Sport Stars",
       "action": "video:https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234200000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798237800000,
+       "coming": {
         "titleFooter": "50+ Years of Sport. 1974"
        },
+       "running": {
+        "titleFooter": "50+ Years of Sport. 1970"
+       },
        "over": {
-        "titleFooter": "50+ Years of Sport. 1970",
-        "progress": -1
+        "titleFooter": "Спорт"
        }
       }
      },
@@ -2055,17 +2104,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/f7ba9e150d.jpg",
       "playerLabel": "Klukva TV",
       "action": "video:https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234980000,
-       "to": 1798235940000,
-       "running": {
+       "from": 1798235940000,
+       "to": 1798236180000,
+       "coming": {
         "titleFooter": "Мода"
        },
+       "running": {
+        "titleFooter": "Репортаж. Estet Fashion Week…"
+       },
        "over": {
-        "titleFooter": "Репортаж. Estet Fashion Week. Трет…",
-        "progress": -1
+        "titleFooter": "Развлечения"
        }
       }
      },
@@ -2075,17 +2125,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/92d4b73d3e.jpg",
       "playerLabel": "NTV Style",
       "action": "video:https://cdn.ntv.ru/th_style/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798235100000,
-       "to": 1798237800000,
-       "running": {
+       "from": 1798237800000,
+       "to": 1798240200000,
+       "coming": {
         "titleFooter": "Поедем, поедим! (Малайзия)"
        },
+       "running": {
+        "titleFooter": "Поедем, поедим! (Бахрейн)"
+       },
        "over": {
-        "titleFooter": "Поедем, поедим! (Бахрейн)",
-        "progress": -1
+        "titleFooter": "Развлечения"
        }
       }
      },
@@ -2109,17 +2160,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/85529f5be9.jpg",
       "playerLabel": "Smotrim 100% Prazdnik",
       "action": "video:https://stream.smotrim.ru/hls2/fasttv04/playlist_3.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798233300000,
-       "to": 1798240200000,
-       "running": {
+       "from": 1798240200000,
+       "to": 1798246800000,
+       "coming": {
         "titleFooter": "Аншлаг"
        },
+       "running": {
+        "titleFooter": "Петросян-шоу"
+       },
        "over": {
-        "titleFooter": "Петросян-шоу",
-        "progress": -1
+        "titleFooter": "Развлечения"
        }
       }
      },
@@ -2129,17 +2181,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/ba4a665e05.jpg",
       "playerLabel": "Smotrim 100% Talk-show",
       "action": "video:https://stream.smotrim.ru/hls2/fasttv09/playlist_3.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234500000,
-       "to": 1798238400000,
+       "from": 1798238400000,
+       "to": 1798242000000,
+       "coming": {
+        "titleFooter": "Малахов. 24 выпуск. Я похорони…"
+       },
        "running": {
-        "titleFooter": "Малахов. 24 выпуск. Я похоронила н…"
+        "titleFooter": "Андрей Малахов. Пpямoй эфиp. 6…"
        },
        "over": {
-        "titleFooter": "Андрей Малахов. Пpямoй эфиp. 67 вы…",
-        "progress": -1
+        "titleFooter": "Развлечения"
        }
       }
      },
@@ -2149,17 +2202,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/2ae30e9220.jpg",
       "playerLabel": "Smotrim 100% k 1",
       "action": "video:https://stream.smotrim.ru/hls2/fasttv08/playlist_2.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798235100000,
-       "to": 1798237800000,
-       "running": {
+       "from": 1798237800000,
+       "to": 1798240500000,
+       "coming": {
         "titleFooter": "«Сто к одному» 2024 38 выпуск"
        },
+       "running": {
+        "titleFooter": "«Сто к одному» 2020 80 выпуск"
+       },
        "over": {
-        "titleFooter": "«Сто к одному» 2020 80 выпуск",
-        "progress": -1
+        "titleFooter": "Развлечения"
        }
       }
      },
@@ -2200,17 +2254,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/fe45e01881.jpg",
       "playerLabel": "Ministerstvo idey",
       "action": "video:https://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234200000,
-       "to": 1798235820000,
-       "running": {
+       "from": 1798235820000,
+       "to": 1798236000000,
+       "coming": {
         "titleFooter": "Бодрость. Женская самооборона"
        },
+       "running": {
+        "titleFooter": "Реклама"
+       },
        "over": {
-        "titleFooter": "Реклама",
-        "progress": -1
+        "titleFooter": "Познавательный канал"
        }
       }
      },
@@ -2227,17 +2282,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/d990a6628b.jpg",
       "playerLabel": "Smotrim 100% Fakty",
       "action": "video:https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798228200000,
-       "to": 1798237200000,
-       "running": {
+       "from": 1798237200000,
+       "to": 1798239900000,
+       "coming": {
         "titleFooter": "Письма из провинции"
        },
+       "running": {
+        "titleFooter": "Абсолютный слух"
+       },
        "over": {
-        "titleFooter": "Абсолютный слух",
-        "progress": -1
+        "titleFooter": "Познавательный канал"
        }
       }
      },
@@ -2247,17 +2303,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/5105d6a998.jpg",
       "playerLabel": "The Explorers",
       "action": "video:https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234140000,
-       "to": 1798237260000,
+       "from": 1798237260000,
+       "to": 1798238160000,
+       "coming": {
+        "titleFooter": "д/ф Острова Острал. Отдельный…"
+       },
        "running": {
-        "titleFooter": "д/ф Острова Острал. Отдельный мир"
+        "titleFooter": "д/ф Загадки Аральского моря"
        },
        "over": {
-        "titleFooter": "д/ф Загадки Аральского моря",
-        "progress": -1
+        "titleFooter": "Познавательный канал"
        }
       }
      },
@@ -2267,17 +2324,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/0775223723.jpg",
       "playerLabel": "ART",
       "action": "video:http://89.104.114.24:8080/art/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798232400000,
-       "to": 1798240200000,
+       "from": 1798240200000,
+       "to": 1798246500000,
+       "coming": {
+        "titleFooter": "д/ф По следам Александра Невск…"
+       },
        "running": {
-        "titleFooter": "д/ф По следам Александра Невского"
+        "titleFooter": "Дон Кихот"
        },
        "over": {
-        "titleFooter": "Дон Кихот",
-        "progress": -1
+        "titleFooter": "Познавательный канал"
        }
       }
      },
@@ -2287,17 +2345,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/b367b6c9aa.jpg",
       "playerLabel": "Russia-K HD",
       "action": "video:https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798232100000,
-       "to": 1798237800000,
-       "running": {
+       "from": 1798237800000,
+       "to": 1798240800000,
+       "coming": {
         "titleFooter": "х/ф Королевская свадьба"
        },
+       "running": {
+        "titleFooter": "д/с Искатели (Тайнопись Петерб…"
+       },
        "over": {
-        "titleFooter": "д/с Искатели (Тайнопись Петербурга)",
-        "progress": -1
+        "titleFooter": "Познавательный канал"
        }
       }
      }
@@ -2324,17 +2383,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/c18be8fac4.jpg",
       "playerLabel": "Hellenic Parliament TV",
       "action": "video:https://ert-ucdn.broadpeak-aas.com/bpk-tv/VOULITV/default/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798232400000,
-       "to": 1798239600000,
-       "running": {
+       "from": 1798239600000,
+       "to": 1798243200000,
+       "coming": {
         "titleFooter": "Η Βασίλισσα της Αφρικής"
        },
+       "running": {
+        "titleFooter": "Φοιτητιβίσματα"
+       },
        "over": {
-        "titleFooter": "Φοιτητιβίσματα",
-        "progress": -1
+        "titleFooter": "Парламент Греции"
        }
       }
      },
@@ -2344,17 +2404,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/1ed787e54f.jpg",
       "playerLabel": "Kriti TV",
       "action": "video:https://cretetvlive.siliconweb.com/cretetv/liveabr/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798227900000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798241400000,
+       "coming": {
         "titleFooter": "Κώστας Μουντάκης"
        },
+       "running": {
+        "titleFooter": "Τα Χριστούγεννα της Σεφ"
+       },
        "over": {
-        "titleFooter": "Τα Χριστούγεννα της Σεφ",
-        "progress": -1
+        "titleFooter": "Крит"
        }
       }
      },
@@ -2371,17 +2432,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/2afb88de4e.jpg",
       "playerLabel": "Euronews Greek",
       "action": "video:https://cdn-euronews.akamaized.net/live/eds/euronews-el/25068/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798235100000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798237800000,
+       "coming": {
         "titleFooter": "Ευρωπαϊκής Προέλευσης"
        },
+       "running": {
+        "titleFooter": "Ενημέρωση για την Ευρώπη"
+       },
        "over": {
-        "titleFooter": "Ενημέρωση για την Ευρώπη",
-        "progress": -1
+        "titleFooter": "Мировые новости"
        }
       }
      },
@@ -2391,17 +2453,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/ed25a34874.jpg",
       "playerLabel": "Naftemporiki TV",
       "action": "video:https://telmaco.ascdn.broadpeak.io/nafteboriki/default/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798232400000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798239600000,
+       "coming": {
         "titleFooter": "Acceptable Risk"
        },
+       "running": {
+        "titleFooter": "Hell on Wheels"
+       },
        "over": {
-        "titleFooter": "Hell on Wheels",
-        "progress": -1
+        "titleFooter": "Деловые новости"
        }
       }
      },
@@ -2418,17 +2481,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/a95fbdd1f5.jpg",
       "playerLabel": "Action 24",
       "action": "video:http://actionlive.siliconweb.com/actionabr/actiontv/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798229700000,
-       "to": 1798238700000,
-       "running": {
+       "from": 1798238700000,
+       "to": 1798246800000,
+       "coming": {
         "titleFooter": "Πριγκίπισσα Μονονόκε"
        },
+       "running": {
+        "titleFooter": "Snowkissed"
+       },
        "over": {
-        "titleFooter": "Snowkissed",
-        "progress": -1
+        "titleFooter": "Новости и кино"
        }
       }
      },
@@ -2438,17 +2502,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/ac4ffb61ba.jpg",
       "playerLabel": "Skai TV",
       "action": "video:http://skai-live-back.siliconweb.com/media/cambria4/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798235100000,
-       "to": 1798242300000,
-       "running": {
+       "from": 1798242300000,
+       "to": 1798252200000,
+       "coming": {
         "titleFooter": "The Wolf and the Lion"
        },
+       "running": {
+        "titleFooter": "Άννα Καρένινα (Anna Karenina)"
+       },
        "over": {
-        "titleFooter": "Άννα Καρένινα (Anna Karenina)",
-        "progress": -1
+        "titleFooter": "Новости, шоу, сериалы"
        }
       }
      },
@@ -2458,17 +2523,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/a3bd2e43be.jpg",
       "playerLabel": "Mega News",
       "action": "video:https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798233000000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798240200000,
+       "coming": {
         "titleFooter": "Ερευνα"
        },
+       "running": {
+        "titleFooter": "Prive"
+       },
        "over": {
-        "titleFooter": "Prive",
-        "progress": -1
+        "titleFooter": "Новости Греции"
        }
       }
      },
@@ -2485,17 +2551,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/621c9361f9.jpg",
       "playerLabel": "ERT News HD",
       "action": "video:https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798232400000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798237800000,
+       "coming": {
         "titleFooter": "Η Μηχανή του Χρόνου"
        },
+       "running": {
+        "titleFooter": "Ειδήσεις - Αθλητικά - Καιρός"
+       },
        "over": {
-        "titleFooter": "Ειδήσεις - Αθλητικά - Καιρός",
-        "progress": -1
+        "titleFooter": "Новости Греции"
        }
       }
      },
@@ -2512,17 +2579,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/1deaed119b.jpg",
       "playerLabel": "RIK Sat",
       "action": "video:https://l3.cloudskep.com/cybcsat/abr/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798228800000,
-       "to": 1798236000000,
+       "from": 1798236000000,
+       "to": 1798243200000,
+       "coming": {
+        "titleFooter": "RIK HD"
+       },
        "running": {
         "titleFooter": "RIK HD"
        },
        "over": {
-        "titleFooter": "RIK HD",
-        "progress": -1
+        "titleFooter": "Кипр"
        }
       }
      },
@@ -2532,17 +2600,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/ed0c5c1a9c.jpg",
       "playerLabel": "TV 100",
       "action": "video:https://gwebstream.net/hls/master.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798232400000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798239300000,
+       "coming": {
         "titleFooter": "Fatsabook"
        },
+       "running": {
+        "titleFooter": "Γεγονότα στην TV100"
+       },
        "over": {
-        "titleFooter": "Γεγονότα στην TV100",
-        "progress": -1
+        "titleFooter": "Салоники"
        }
       }
      },
@@ -2552,17 +2621,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/e21df4f8eb.jpg",
       "playerLabel": "Mad TV",
       "action": "video:http://edge02.cdn.omxx.net/live/gr/gr/unit/mad_hd/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798232400000,
-       "to": 1798236000000,
+       "from": 1798236000000,
+       "to": 1798239600000,
+       "coming": {
+        "titleFooter": "Dance Vibes"
+       },
        "running": {
         "titleFooter": "Dance Vibes"
        },
        "over": {
-        "titleFooter": "Dance Vibes",
-        "progress": -1
+        "titleFooter": "Музыка"
        }
       }
      },
@@ -2572,17 +2642,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/d3e370470e.jpg",
       "playerLabel": "TV Creta",
       "action": "video:http://live.streams.ovh:1935/tvcreta/tvcreta/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798232400000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798239600000,
+       "coming": {
         "titleFooter": "Ενημέρωση"
        },
+       "running": {
+        "titleFooter": "On Air"
+       },
        "over": {
-        "titleFooter": "On Air",
-        "progress": -1
+        "titleFooter": "Крит"
        }
       }
      },
@@ -2592,17 +2663,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/490c13654c.jpg",
       "playerLabel": "Open TV HD",
       "action": "video:https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798235100000,
-       "to": 1798245900000,
-       "running": {
+       "from": 1798245900000,
+       "to": 1798249500000,
+       "coming": {
         "titleFooter": "Χριστούγεννα στο Open"
        },
+       "running": {
+        "titleFooter": "Ο πιο Αδύναμος Κρίκος"
+       },
        "over": {
-        "titleFooter": "Ο πιο Αδύναμος Κρίκος",
-        "progress": -1
+        "titleFooter": "Новости, шоу, сериалы"
        }
       }
      },
@@ -2626,17 +2698,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/2a2a1369aa.jpg",
       "playerLabel": "Kontra Channel",
       "action": "video:https://kontralive.siliconweb.com/live/kontratv/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798228800000,
-       "to": 1798236300000,
-       "running": {
+       "from": 1798236300000,
+       "to": 1798240500000,
+       "coming": {
         "titleFooter": "Spotlight"
        },
+       "running": {
+        "titleFooter": "Κόκκινη Ζώνη"
+       },
        "over": {
-        "titleFooter": "Κόκκινη Ζώνη",
-        "progress": -1
+        "titleFooter": "Новости и политика"
        }
       }
      },
@@ -2674,17 +2747,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/0636acbe4c.jpg",
       "playerLabel": "Astra TV",
       "action": "video:https://server.gointernet.gr/live/livestream.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798218000000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798241400000,
+       "coming": {
         "titleFooter": "Astra Market"
        },
+       "running": {
+        "titleFooter": "Ελληνική Ταινία"
+       },
        "over": {
-        "titleFooter": "Ελληνική Ταινία",
-        "progress": -1
+        "titleFooter": "Греческий канал"
        }
       }
      },
@@ -2701,17 +2775,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/108a7661c5.jpg",
       "playerLabel": "Lepanto TV",
       "action": "video:https://fr.crystalweb.net:1936/lepantotv/lepantotv/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234200000,
-       "to": 1798237800000,
-       "running": {
+       "from": 1798237800000,
+       "to": 1798241400000,
+       "coming": {
         "titleFooter": "Ξένη Σειρά"
        },
+       "running": {
+        "titleFooter": "Κεντρικό Δελτίο Ειδήσεων"
+       },
        "over": {
-        "titleFooter": "Κεντρικό Δελτίο Ειδήσεων",
-        "progress": -1
+        "titleFooter": "Греческий канал"
        }
       }
      },
@@ -2721,17 +2796,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/ad7f76905f.jpg",
       "playerLabel": "High TV",
       "action": "video:http://live.streams.ovh:1935/hightv/hightv/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798232400000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798239600000,
+       "coming": {
         "titleFooter": "Κάτι Φερμένο από Σμύρνη"
        },
+       "running": {
+        "titleFooter": "Εδώ Είμαστε"
+       },
        "over": {
-        "titleFooter": "Εδώ Είμαστε",
-        "progress": -1
+        "titleFooter": "Греческий канал"
        }
       }
      },
@@ -2776,17 +2852,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/04944d517b.jpg",
       "playerLabel": "Star Kentrikis Elladas",
       "action": "video:https://telmaco-cdn.akamaized.net/starcgr/default/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798228800000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798237800000,
+       "coming": {
         "titleFooter": "Μουσικές Αλχημείες"
        },
+       "running": {
+        "titleFooter": "Νυχτερινό Δελτίο Ειδήσεων"
+       },
        "over": {
-        "titleFooter": "Νυχτερινό Δελτίο Ειδήσεων",
-        "progress": -1
+        "titleFooter": "Греческий канал"
        }
       }
      },
@@ -2796,17 +2873,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/c5a5d1221c.jpg",
       "playerLabel": "TRT",
       "action": "video:https://av.hellasnet.tv/rst/trt/main_stream.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798232400000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798243200000,
+       "coming": {
         "titleFooter": "Δελτίο Ειδήσεων"
        },
+       "running": {
+        "titleFooter": "Κεντρική Ελλάδα Καλησπέρα"
+       },
        "over": {
-        "titleFooter": "Κεντρική Ελλάδα Καλησπέρα",
-        "progress": -1
+        "titleFooter": "Греческий канал"
        }
       }
      },
@@ -2865,17 +2943,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/59f26f4128.jpg",
       "playerLabel": "ENA Channel",
       "action": "video:https://cdn5.smart-tv-data.com/ena/ena_channel/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798227000000,
-       "to": 1798237800000,
-       "running": {
+       "from": 1798237800000,
+       "to": 1798241400000,
+       "coming": {
         "titleFooter": "Christmas Night"
        },
+       "running": {
+        "titleFooter": "Δελτίο Ειδήσεων"
+       },
        "over": {
-        "titleFooter": "Δελτίο Ειδήσεων",
-        "progress": -1
+        "titleFooter": "Греческий канал"
        }
       }
      },
@@ -2920,17 +2999,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/6ee774c7a3.jpg",
       "playerLabel": "Center TV",
       "action": "video:https://eu1.streams.gr:8081/centertv/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798232400000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798241400000,
+       "coming": {
         "titleFooter": "Σε Φόρμα"
        },
+       "running": {
+        "titleFooter": "Νυχτερινό Δελτίο Ειδήσεων"
+       },
        "over": {
-        "titleFooter": "Νυχτερινό Δελτίο Ειδήσεων",
-        "progress": -1
+        "titleFooter": "Греческий канал"
        }
       }
      },
@@ -2940,17 +3020,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/0643cead8a.jpg",
       "playerLabel": "Best TV",
       "action": "video:http://push-int.siliconweb.com/bestTV/stream/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798228800000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798239600000,
+       "coming": {
         "titleFooter": "Πίσω από τις Γραμμές"
        },
+       "running": {
+        "titleFooter": "Κεντρικό Δελτίο Ειδήσεων"
+       },
        "over": {
-        "titleFooter": "Κεντρικό Δελτίο Ειδήσεων",
-        "progress": -1
+        "titleFooter": "Греческий канал"
        }
       }
      }
@@ -2977,17 +3058,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/fcb9a65642.jpg",
       "playerLabel": "NASHE Music",
       "action": "video:https://cdn15.live-tv.cloud/ua_infinitas_tv/nashemus-abr/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798232400000,
-       "to": 1798241400000,
+       "from": 1798241400000,
+       "to": 1798250400000,
+       "coming": {
+        "titleFooter": "#НАША музика non-stop"
+       },
        "running": {
         "titleFooter": "#НАША музика non-stop"
        },
        "over": {
-        "titleFooter": "#НАША музика non-stop",
-        "progress": -1
+        "titleFooter": "Музыка"
        }
       }
      },
@@ -2997,17 +3079,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/e85e6333b2.jpg",
       "playerLabel": "Rybalka",
       "action": "video:https://dash2.antik.sk/live/test_rybalka_tv_atktv/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798233900000,
-       "to": 1798235700000,
-       "running": {
+       "from": 1798235700000,
+       "to": 1798237200000,
+       "coming": {
         "titleFooter": "Школа рыболова · 17"
        },
+       "running": {
+        "titleFooter": "Street фидер · 2"
+       },
        "over": {
-        "titleFooter": "Street фидер · 2",
-        "progress": -1
+        "titleFooter": "Рыбалка"
        }
       }
      },
@@ -3024,17 +3107,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/4c3d2db080.jpg",
       "playerLabel": "DIM",
       "action": "video:https://dash2.antik.sk/live/telekanal_dim/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798233300000,
-       "to": 1798236600000,
-       "running": {
+       "from": 1798236600000,
+       "to": 1798247700000,
+       "coming": {
         "titleFooter": "#Муз_оборона"
        },
+       "running": {
+        "titleFooter": "Живий концерт"
+       },
        "over": {
-        "titleFooter": "Живий концерт",
-        "progress": -1
+        "titleFooter": "Новости и сериалы"
        }
       }
      },
@@ -3044,17 +3128,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/1cba5f6a18.jpg",
       "playerLabel": "Avers",
       "action": "video:https://avers.pp.ua/hls/efir.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798235100000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798237200000,
+       "coming": {
         "titleFooter": "Як це було"
        },
+       "running": {
+        "titleFooter": "Новини: На часі. Погода"
+       },
        "over": {
-        "titleFooter": "Новини: На часі. Погода",
-        "progress": -1
+        "titleFooter": "Украинский канал"
        }
       }
      },
@@ -3064,17 +3149,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/f42b15ed30.jpg",
       "playerLabel": "Inter+",
       "action": "video:https://cdn15.live-tv.cloud/ua_infinitas_tv/inter-abr/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234500000,
-       "to": 1798236000000,
+       "from": 1798236000000,
+       "to": 1798238400000,
+       "coming": {
+        "titleFooter": "Речовий доказ"
+       },
        "running": {
         "titleFooter": "Речовий доказ"
        },
        "over": {
-        "titleFooter": "Речовий доказ",
-        "progress": -1
+        "titleFooter": "Украинский канал"
        }
       }
      },
@@ -3105,17 +3191,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/e82c189e14.jpg",
       "playerLabel": "Channel 24",
       "action": "video:https://streamvideol1.luxnet.ua/news24/smil:news24.stream.smil/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798232400000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798257600000,
+       "coming": {
         "titleFooter": "Реалії. Все про війну"
        },
+       "running": {
+        "titleFooter": "Нічний ефір"
+       },
        "over": {
-        "titleFooter": "Нічний ефір",
-        "progress": -1
+        "titleFooter": "Украинский канал"
        }
       }
      },
@@ -3132,17 +3219,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/3fbd6773c1.jpg",
       "playerLabel": "Kus-Kus",
       "action": "video:https://dash2.antik.sk/live/test_kuskus_tv_atktv/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798235100000,
-       "to": 1798235700000,
-       "running": {
+       "from": 1798235700000,
+       "to": 1798236000000,
+       "coming": {
         "titleFooter": "Смачний сезон · 48"
        },
+       "running": {
+        "titleFooter": "Смачний сезон · 49"
+       },
        "over": {
-        "titleFooter": "Смачний сезон · 49",
-        "progress": -1
+        "titleFooter": "Украинский канал"
        }
       }
      },
@@ -3159,17 +3247,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/dec0967daf.jpg",
       "playerLabel": "TET",
       "action": "video:http://edge02.cdn.omxx.net/live/ua/ua/unit/tet/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798230600000,
-       "to": 1798241400000,
-       "running": {
+       "from": 1798241400000,
+       "to": 1798244100000,
+       "coming": {
         "titleFooter": "Я люблю Україну 4 · 6"
        },
+       "running": {
+        "titleFooter": "Розсміши коміка 18 · 3"
+       },
        "over": {
-        "titleFooter": "Розсміши коміка 18 · 3",
-        "progress": -1
+        "titleFooter": "Украинский канал"
        }
       }
      },
@@ -3179,17 +3268,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/fd50cbaa1b.jpg",
       "playerLabel": "36.6 TV",
       "action": "video:https://dash2.antik.sk/live/test_tridsatsest_hd_atktv/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234800000,
-       "to": 1798235700000,
-       "running": {
+       "from": 1798235700000,
+       "to": 1798236300000,
+       "coming": {
         "titleFooter": "Перша медична допомога · 2"
        },
+       "running": {
+        "titleFooter": "Запитай у лікаря · 52"
+       },
        "over": {
-        "titleFooter": "Запитай у лікаря · 52",
-        "progress": -1
+        "titleFooter": "Украинский канал"
        }
       }
      },
@@ -3199,7 +3289,6 @@
       "image": "https://vlapozidis.github.io/msx/logo/2735356e26.jpg",
       "playerLabel": "Rivne 1",
       "action": "video:https://cdn1.live-tv.cloud/rivne1/rivne1-abr/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
        "from": 1798225200000,
@@ -3208,8 +3297,7 @@
         "titleFooter": "Єдині новини. Телемарафон"
        },
        "over": {
-        "titleFooter": "Украинский канал",
-        "progress": -1
+        "titleFooter": "Украинский канал"
        }
       }
      },
@@ -3219,7 +3307,6 @@
       "image": "https://vlapozidis.github.io/msx/logo/99725442d8.jpg",
       "playerLabel": "ITV",
       "action": "video:http://cdn10.live-tv.od.ua:8081/itvrv/abr/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
        "from": 1798234200000,
@@ -3228,8 +3315,7 @@
         "titleFooter": "Єдині новини. Телемарафон"
        },
        "over": {
-        "titleFooter": "Украинский канал",
-        "progress": -1
+        "titleFooter": "Украинский канал"
        }
       }
      },
@@ -3274,17 +3360,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/db9ca4d31f.jpg",
       "playerLabel": "Pixel TV",
       "action": "video:https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234200000,
-       "to": 1798236000000,
+       "from": 1798236000000,
+       "to": 1798237200000,
+       "coming": {
+        "titleFooter": "Кумедні"
+       },
        "running": {
         "titleFooter": "Кумедні"
        },
        "over": {
-        "titleFooter": "Кумедні",
-        "progress": -1
+        "titleFooter": "Украинский канал"
        }
       }
      }
@@ -3311,17 +3398,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/db61fb7679.jpg",
       "playerLabel": "86",
       "action": "video:https://sitv.ru/hls/s86.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234800000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798237800000,
+       "coming": {
         "titleFooter": "За!Дело"
        },
+       "running": {
+        "titleFooter": "Новости Сургута"
+       },
        "over": {
-        "titleFooter": "Новости Сургута",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -3352,17 +3440,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/2d6952af8a.jpg",
       "playerLabel": "Arktika 24",
       "action": "video:https://live-gtrk.smotrim.ru/vgtrk/arhangelsk/arktika24-hd/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798224000000,
-       "to": 1798243200000,
-       "running": {
+       "from": 1798243200000,
+       "to": 1798244100000,
+       "coming": {
         "titleFooter": "Без комментариев"
        },
+       "running": {
+        "titleFooter": "Новости"
+       },
        "over": {
-        "titleFooter": "Новости",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -3372,17 +3461,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/3260754e55.jpg",
       "playerLabel": "Bashkortostan 24",
       "action": "video:https://live-gtrk.smotrim.ru/vgtrk/ufa/bashkortostan24-hd/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234800000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798237800000,
+       "coming": {
         "titleFooter": "Мелодии Уфы"
        },
+       "running": {
+        "titleFooter": "Классный журнал"
+       },
        "over": {
-        "titleFooter": "Классный журнал",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -3392,7 +3482,6 @@
       "image": "https://vlapozidis.github.io/msx/logo/ac3b3c757f.jpg",
       "playerLabel": "Belarus-4 Gomel",
       "action": "video:https://live.dc.beltelecom.by/trkgomel/trkgomel.stream/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
        "from": 1798232700000,
@@ -3401,8 +3490,7 @@
         "titleFooter": "х/ф Павлинка"
        },
        "over": {
-        "titleFooter": "Местный канал",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -3412,17 +3500,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/65e2a4fdac.jpg",
       "playerLabel": "Belgorod 24",
       "action": "video:https://belnovosti.cdn.easyhoster.ru:8443/stream.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234500000,
-       "to": 1798237500000,
-       "running": {
+       "from": 1798237500000,
+       "to": 1798241400000,
+       "coming": {
         "titleFooter": "х/ф Долгий свет маяка"
        },
+       "running": {
+        "titleFooter": "т/с Крик совы"
+       },
        "over": {
-        "titleFooter": "т/с Крик совы",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -3439,17 +3528,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/52222cb04d.jpg",
       "playerLabel": "Dagestan",
       "action": "video:https://dagestan.mediacdn.ru/cdn/dagestan/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234200000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798236900000,
+       "coming": {
         "titleFooter": "Время новостей Дагестана"
        },
+       "running": {
+        "titleFooter": "Время новостей. Махачкала"
+       },
        "over": {
-        "titleFooter": "Время новостей. Махачкала",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -3459,17 +3549,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/c5d8cf6649.jpg",
       "playerLabel": "Eurasia",
       "action": "video:https://infochh.trkeurasia.ru/hlsinfoch/infochhd.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798230300000,
-       "to": 1798243200000,
-       "running": {
+       "from": 1798243200000,
+       "to": 1798245000000,
+       "coming": {
         "titleFooter": "Городские камеры"
        },
+       "running": {
+        "titleFooter": "Новости"
+       },
        "over": {
-        "titleFooter": "Новости",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -3493,17 +3584,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/41d64295c5.jpg",
       "playerLabel": "Kavkaz 24",
       "action": "video:https://live-gtrk.smotrim.ru/vgtrk/stavropol/kavkaz24-hd/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798232400000,
-       "to": 1798235400000,
-       "running": {
+       "from": 1798235400000,
+       "to": 1798236000000,
+       "coming": {
         "titleFooter": "Интервью Ставрополь"
        },
+       "running": {
+        "titleFooter": "Герои нашего времени. Истории…"
+       },
        "over": {
-        "titleFooter": "Герои нашего времени. Истории, кот…",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -3513,17 +3605,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/be06106193.jpg",
       "playerLabel": "Kuraj-TV",
       "action": "video:https://bsttv.bonus-tv.ru/cdn/kurai/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798225200000,
-       "to": 1798246800000,
-       "running": {
+       "from": 1798246800000,
+       "to": 1798257600000,
+       "coming": {
         "titleFooter": "Йондозло тон"
        },
+       "running": {
+        "titleFooter": "Нурлы иртэ"
+       },
        "over": {
-        "titleFooter": "Нурлы иртэ",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -3533,17 +3626,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/d0bfeaecd7.jpg",
       "playerLabel": "NST",
       "action": "video:https://vod.tuva.ru/nst/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798235100000,
-       "to": 1798241100000,
-       "running": {
+       "from": 1798241100000,
+       "to": 1798246800000,
+       "coming": {
         "titleFooter": "х/ф Календарь дьявола"
        },
+       "running": {
+        "titleFooter": "х/ф Сомния. Дитя тьмы"
+       },
        "over": {
-        "titleFooter": "х/ф Сомния. Дитя тьмы",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -3553,17 +3647,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/f532807642.jpg",
       "playerLabel": "NTM",
       "action": "video:https://live-ntm13.cdnvideo.ru/ntm13/smil:ntm13.smil/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234500000,
-       "to": 1798237800000,
-       "running": {
+       "from": 1798237800000,
+       "to": 1798240500000,
+       "coming": {
         "titleFooter": "т/с Крик совы · 6"
        },
+       "running": {
+        "titleFooter": "т/с Переезд · 1"
+       },
        "over": {
-        "titleFooter": "т/с Переезд · 1",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -3594,17 +3689,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/002ec12e1d.jpg",
       "playerLabel": "Nika TV",
       "action": "video:https://live-nikatv.cdnvideo.ru/nikatv/nikatv.sdp/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798232400000,
-       "to": 1798235400000,
-       "running": {
+       "from": 1798235400000,
+       "to": 1798245900000,
+       "coming": {
         "titleFooter": "т/с Судебная ошибка"
        },
+       "running": {
+        "titleFooter": "т/с Весна в декабре"
+       },
        "over": {
-        "titleFooter": "т/с Весна в декабре",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -3614,17 +3710,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/3f5249ca1a.jpg",
       "playerLabel": "Prodvizhenie",
       "action": "video:https://streaming.astrakhan.ru/proastrakhanhd/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798232400000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798239600000,
+       "coming": {
         "titleFooter": "Клипотека ПИ ФМ"
        },
+       "running": {
+        "titleFooter": "Студия ПИРС представляет (Не п…"
+       },
        "over": {
-        "titleFooter": "Студия ПИРС представляет (Не по пл…",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -3641,17 +3738,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/07345c6585.jpg",
       "playerLabel": "Radio 1 (Russia)",
       "action": "video:https://stream.radio1.ru/memfs/49dee7fe-77ba-4e6b-8cdc-fa840535b242.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234200000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798237800000,
+       "coming": {
         "titleFooter": "Самое время!"
        },
+       "running": {
+        "titleFooter": "Открытая студия"
+       },
        "over": {
-        "titleFooter": "Открытая студия",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -3661,17 +3759,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/08aeec6178.jpg",
       "playerLabel": "Radio Mir",
       "action": "video:https://stream1.dc.beltelecom.by/radiomir/studio.stream/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234140000,
-       "to": 1798235340000,
-       "running": {
+       "from": 1798235340000,
+       "to": 1798235400000,
+       "coming": {
         "titleFooter": "Эфир радиоканала «Радио МИР»"
        },
+       "running": {
+        "titleFooter": "Прогноз погоды"
+       },
        "over": {
-        "titleFooter": "Прогноз погоды",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -3681,17 +3780,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/bf1b78de4d.jpg",
       "playerLabel": "Radio Rossii",
       "action": "video:https://stream.smotrim.ru/hls2/radio_rus/playlist_4.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798233060000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798236600000,
+       "coming": {
         "titleFooter": "Посоветуйте, доктор"
        },
+       "running": {
+        "titleFooter": "Вести"
+       },
        "over": {
-        "titleFooter": "Вести",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -3715,17 +3815,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/7d080a3f15.jpg",
       "playerLabel": "Samara 24",
       "action": "video:https://live-gtrk.smotrim.ru/vgtrk/samara/samara24-hd/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798233840000,
-       "to": 1798236120000,
-       "running": {
+       "from": 1798236120000,
+       "to": 1798239120000,
+       "coming": {
         "titleFooter": "д/с Доккино"
        },
+       "running": {
+        "titleFooter": "Бард. Колесо"
+       },
        "over": {
-        "titleFooter": "Бард. Колесо",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -3742,17 +3843,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/61cd21102d.jpg",
       "playerLabel": "Sankt-Peterburg HD",
       "action": "video:https://stream.smotrim.ru/hls2/ext_spbtv/playlist_5.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234800000,
-       "to": 1798238400000,
-       "running": {
+       "from": 1798238400000,
+       "to": 1798239300000,
+       "coming": {
         "titleFooter": "Культурная эволюция"
        },
+       "running": {
+        "titleFooter": "Окно в кино"
+       },
        "over": {
-        "titleFooter": "Окно в кино",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -3762,7 +3864,6 @@
       "image": "https://vlapozidis.github.io/msx/logo/e7ab10b26f.jpg",
       "playerLabel": "Sever",
       "action": "video:https://2vko9pchwon.a.trbcdn.net/livemaster/8ilgc_cw63ucn03p.smil/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
        "from": 1798233600000,
@@ -3771,8 +3872,7 @@
         "titleFooter": "Ночной эфир на Телеканале Север"
        },
        "over": {
-        "titleFooter": "Местный канал",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -3782,17 +3882,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/32028afceb.jpg",
       "playerLabel": "Sibir 24",
       "action": "video:https://live-gtrk.smotrim.ru/vgtrk/novosibirsk/sibir24-hd/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234200000,
-       "to": 1798235400000,
+       "from": 1798235400000,
+       "to": 1798236000000,
+       "coming": {
+        "titleFooter": "Доккино сегодня Жизнь насекомы…"
+       },
        "running": {
-        "titleFooter": "Доккино сегодня Жизнь насекомых. Е…"
+        "titleFooter": "Вести. Томск"
        },
        "over": {
-        "titleFooter": "Вести. Томск",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -3816,17 +3917,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/4ab69833c2.jpg",
       "playerLabel": "Surgut 24",
       "action": "video:https://sitv.ru/vgtrk/stv.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798233000000,
-       "to": 1798235700000,
-       "running": {
+       "from": 1798235700000,
+       "to": 1798241700000,
+       "coming": {
         "titleFooter": "СССР. Знак качества"
        },
+       "running": {
+        "titleFooter": "х/ф Про мою маму и про меня"
+       },
        "over": {
-        "titleFooter": "х/ф Про мою маму и про меня",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -3843,17 +3945,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/9b4a9252aa.jpg",
       "playerLabel": "TNV-Planet",
       "action": "video:https://planeta.mediacdn.ru/cdn/tnvplanet/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798235100000,
-       "to": 1798236600000,
-       "running": {
+       "from": 1798236600000,
+       "to": 1798239600000,
+       "coming": {
         "titleFooter": "Татары"
        },
+       "running": {
+        "titleFooter": "От сердца – к сердцу (Айдар Ха…"
+       },
        "over": {
-        "titleFooter": "От сердца – к сердцу (Айдар Хафизо…",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -3863,17 +3966,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/dd8333129a.jpg",
       "playerLabel": "TNV-Tatarstan",
       "action": "video:https://user91229.clients-cdnnow.ru/hls/user91229_1.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234500000,
-       "to": 1798236000000,
+       "from": 1798236000000,
+       "to": 1798239000000,
+       "coming": {
+        "titleFooter": "Семь дней + (Благотворительнос…"
+       },
        "running": {
-        "titleFooter": "Семь дней + (Благотворительность –…"
+        "titleFooter": "т/с Рәхәт яшибез!"
        },
        "over": {
-        "titleFooter": "т/с Рәхәт яшибез!",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -3904,17 +4008,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/83bee11698.jpg",
       "playerLabel": "Unknown Russia",
       "action": "video:https://cdn.ntv.ru/unknown_russia/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798233900000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798238460000,
+       "coming": {
         "titleFooter": "Дом тигра"
        },
+       "running": {
+        "titleFooter": "Метро в СССР"
+       },
        "over": {
-        "titleFooter": "Метро в СССР",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -3924,17 +4029,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/97facb1cfb.jpg",
       "playerLabel": "Ural 24",
       "action": "video:https://live-gtrk.smotrim.ru/vgtrk/chelyabinsk/ural24-hd/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234800000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798237800000,
+       "coming": {
         "titleFooter": "Тематический блок"
        },
+       "running": {
+        "titleFooter": "Вести. Курганская область"
+       },
        "over": {
-        "titleFooter": "Вести. Курганская область",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -3944,7 +4050,6 @@
       "image": "https://vlapozidis.github.io/msx/logo/e803a46870.jpg",
       "playerLabel": "Vitebsk",
       "action": "video:https://live.dc.beltelecom.by/vtv/vitebsk.stream/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
        "from": 1798232400000,
@@ -3953,8 +4058,7 @@
         "titleFooter": "Вечерний Коктейль"
        },
        "over": {
-        "titleFooter": "Местный канал",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -3964,17 +4068,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/11aeb543b7.jpg",
       "playerLabel": "Volgograd 24",
       "action": "video:https://live-gtrk.smotrim.ru/vgtrk/volgograd/volgograd24-hd/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798233600000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798237800000,
+       "coming": {
         "titleFooter": "д/с Нобелевские лауреаты"
        },
+       "running": {
+        "titleFooter": "Вести. Итоги дня"
+       },
        "over": {
-        "titleFooter": "Вести. Итоги дня",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -3984,17 +4089,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/22cf434b08.jpg",
       "playerLabel": "Vostok 24",
       "action": "video:https://live-gtrk.smotrim.ru/vgtrk/vladivostok/vostok24-hd/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234200000,
-       "to": 1798236000000,
+       "from": 1798236000000,
+       "to": 1798237800000,
+       "coming": {
+        "titleFooter": "Информационный блок"
+       },
        "running": {
         "titleFooter": "Информационный блок"
        },
        "over": {
-        "titleFooter": "Информационный блок",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -4004,17 +4110,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/c5ba2db591.jpg",
       "playerLabel": "Zapad 24",
       "action": "video:https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/zapad24-hd/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798235100000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798236900000,
+       "coming": {
         "titleFooter": "Национальный характер"
        },
+       "running": {
+        "titleFooter": "Новости Округа"
+       },
        "over": {
-        "titleFooter": "Новости Округа",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -4038,17 +4145,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/cab4d370e9.jpg",
       "playerLabel": "Jibek Joly HD",
       "action": "video:https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798228800000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798241400000,
+       "coming": {
         "titleFooter": "Гимн"
        },
+       "running": {
+        "titleFooter": "Төрлетіңіз!"
+       },
        "over": {
-        "titleFooter": "Төрлетіңіз!",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -4065,17 +4173,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/ac3925da4b.jpg",
       "playerLabel": "Silk Way",
       "action": "video:https://hlspackager.akamaized.net/live/DB/SILKWAY/SILKWAY/SILKWAY.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234500000,
-       "to": 1798236300000,
-       "running": {
+       "from": 1798236300000,
+       "to": 1798237200000,
+       "coming": {
         "titleFooter": "Путешествия с комфортом"
        },
+       "running": {
+        "titleFooter": "Арт-фокус"
+       },
        "over": {
-        "titleFooter": "Арт-фокус",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -4099,17 +4208,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/11959e680b.jpg",
       "playerLabel": "Univer TV",
       "action": "video:https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798232400000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798236900000,
+       "coming": {
         "titleFooter": "Академия"
        },
+       "running": {
+        "titleFooter": "Univer News"
+       },
        "over": {
-        "titleFooter": "Univer News",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -4126,17 +4236,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/df97c9d943.jpg",
       "playerLabel": "AIST TV",
       "action": "video:http://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234500000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798237800000,
+       "coming": {
         "titleFooter": "д/с Гуляй, Россия!"
        },
+       "running": {
+        "titleFooter": "Новости"
+       },
        "over": {
-        "titleFooter": "Новости",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -4146,17 +4257,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/c47ae47621.jpg",
       "playerLabel": "Big Asia",
       "action": "video:http://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798233000000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798236600000,
+       "coming": {
         "titleFooter": "д/с Островные истории (Маджули)"
        },
+       "running": {
+        "titleFooter": "Новости"
+       },
        "over": {
-        "titleFooter": "Новости",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -4173,17 +4285,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/071ee4a7b9.jpg",
       "playerLabel": "Enisey",
       "action": "video:http://tshift-1.telecoma.tv/enisei/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798232400000,
-       "to": 1798235700000,
+       "from": 1798235700000,
+       "to": 1798236000000,
+       "coming": {
+        "titleFooter": "Нонна Мордюкова. Право на один…"
+       },
        "running": {
-        "titleFooter": "Нонна Мордюкова. Право на одиночес…"
+        "titleFooter": "Мировые новости"
        },
        "over": {
-        "titleFooter": "Мировые новости",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -4193,17 +4306,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/4c460b8afc.jpg",
       "playerLabel": "Gubernia Samara",
       "action": "video:http://live.guberniatv.cdnvideo.ru/guberniatv/guberniatv.sdp/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234200000,
-       "to": 1798235460000,
-       "running": {
+       "from": 1798235460000,
+       "to": 1798237800000,
+       "coming": {
         "titleFooter": "Новости"
        },
+       "running": {
+        "titleFooter": "Партийный клуб"
+       },
        "over": {
-        "titleFooter": "Партийный клуб",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -4220,17 +4334,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/795176e1e3.jpg",
       "playerLabel": "MTV Volgograd",
       "action": "video:http://hls.volgograd1vtv.cdnvideo.ru/volgograd1vtv/volgograd1vtv.sdp/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798232400000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798239600000,
+       "coming": {
         "titleFooter": "т/с Алешкина любовь"
        },
+       "running": {
+        "titleFooter": "т/с Маргарита Назарова"
+       },
        "over": {
-        "titleFooter": "т/с Маргарита Назарова",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -4268,17 +4383,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/fd020de0de.jpg",
       "playerLabel": "Prosveshchenie",
       "action": "video:http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234800000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798241400000,
+       "coming": {
         "titleFooter": "#Яздесь (Гадалка)"
        },
+       "running": {
+        "titleFooter": "х/ф Непобедимые"
+       },
        "over": {
-        "titleFooter": "х/ф Непобедимые",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -4288,17 +4404,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/1802b0ff35.jpg",
       "playerLabel": "Red Line",
       "action": "video:http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798231500000,
-       "to": 1798238100000,
-       "running": {
+       "from": 1798238100000,
+       "to": 1798239600000,
+       "coming": {
         "titleFooter": "х/ф Антон Иванович сердится"
        },
+       "running": {
+        "titleFooter": "д/с Специальный репортаж"
+       },
        "over": {
-        "titleFooter": "д/с Специальный репортаж",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -4350,17 +4467,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/83bee11698.jpg",
       "playerLabel": "Unknown Russia HD",
       "action": "video:http://185.23.80.23:8080/NeizvestnayaRossia/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798233900000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798238460000,
+       "coming": {
         "titleFooter": "Дом тигра"
        },
+       "running": {
+        "titleFooter": "Метро в СССР"
+       },
        "over": {
-        "titleFooter": "Метро в СССР",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -4370,17 +4488,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/0c6df15922.jpg",
       "playerLabel": "Vetta 24",
       "action": "video:http://serv24.vintera.tv:8081/vetta/vetta_office/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798232400000,
-       "to": 1798241400000,
-       "running": {
+       "from": 1798241400000,
+       "to": 1798243200000,
+       "coming": {
         "titleFooter": "Легкого сна"
        },
+       "running": {
+        "titleFooter": "д/с Люди РФ"
+       },
        "over": {
-        "titleFooter": "д/с Люди РФ",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -4390,17 +4509,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/c1e5b0b6b5.jpg",
       "playerLabel": "Aris 24",
       "action": "video:http://serv25.vintera.tv:8081/test/aris/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798232400000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798239600000,
+       "coming": {
         "titleFooter": "д/ф Арис"
        },
+       "running": {
+        "titleFooter": "д/с Золотые люди"
+       },
        "over": {
-        "titleFooter": "д/с Золотые люди",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -4452,17 +4572,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/0a54b7ce5b.jpg",
       "playerLabel": "Channel 8 International",
       "action": "video:http://live-11cinema.cdnvideo.net/11cinemanet/11cinemanet/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798231800000,
-       "to": 1798235400000,
-       "running": {
+       "from": 1798235400000,
+       "to": 1798239000000,
+       "coming": {
         "titleFooter": "Калейдоскоп"
        },
+       "running": {
+        "titleFooter": "Пионерское шоу"
+       },
        "over": {
-        "titleFooter": "Пионерское шоу",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      },
@@ -4479,17 +4600,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/770f87092b.jpg",
       "playerLabel": "BST",
       "action": "video:http://bst.bratsk.ru/hls/bst2/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798232400000,
-       "to": 1798239600000,
-       "running": {
+       "from": 1798239600000,
+       "to": 1798243200000,
+       "coming": {
         "titleFooter": "Караул, тещу украли!"
        },
+       "running": {
+        "titleFooter": "Бахет иле"
+       },
        "over": {
-        "titleFooter": "Бахет иле",
-        "progress": -1
+        "titleFooter": "Местный канал"
        }
       }
      }
@@ -4516,17 +4638,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/99def25f25.jpg",
       "playerLabel": "NTV (Russia) +2",
       "action": "video:https://cdn.ntv.ru/ntv2/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798233000000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798246800000,
+       "coming": {
         "titleFooter": "Квартирный вопрос"
        },
+       "running": {
+        "titleFooter": "х/ф Аз воздам"
+       },
        "over": {
-        "titleFooter": "х/ф Аз воздам",
-        "progress": -1
+        "titleFooter": "Другой часовой пояс"
        }
       }
      },
@@ -4536,17 +4659,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/99def25f25.jpg",
       "playerLabel": "NTV (Russia) +4",
       "action": "video:https://cdn.ntv.ru/ntv4/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798228800000,
-       "to": 1798239600000,
-       "running": {
+       "from": 1798239600000,
+       "to": 1798242600000,
+       "coming": {
         "titleFooter": "х/ф Аз воздам"
        },
+       "running": {
+        "titleFooter": "Жди меня"
+       },
        "over": {
-        "titleFooter": "Жди меня",
-        "progress": -1
+        "titleFooter": "Другой часовой пояс"
        }
       }
      },
@@ -4556,17 +4680,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/99def25f25.jpg",
       "playerLabel": "NTV (Russia) +7",
       "action": "video:https://cdn.ntv.ru/ntv7/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798233600000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798237200000,
+       "coming": {
         "titleFooter": "Смотр"
        },
+       "running": {
+        "titleFooter": "Сегодня"
+       },
        "over": {
-        "titleFooter": "Сегодня",
-        "progress": -1
+        "titleFooter": "Другой часовой пояс"
        }
       }
      },
@@ -4576,17 +4701,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/c2620ff590.jpg",
       "playerLabel": "Russia-1 +2",
       "action": "video:https://stream.smotrim.ru/hls2/russia1_plus2/playlist_5.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798225800000,
-       "to": 1798238640000,
-       "running": {
+       "from": 1798238640000,
+       "to": 1798243200000,
+       "coming": {
         "titleFooter": "х/ф Галина"
        },
+       "running": {
+        "titleFooter": "Перерыв"
+       },
        "over": {
-        "titleFooter": "Перерыв",
-        "progress": -1
+        "titleFooter": "Другой часовой пояс"
        }
       }
      },
@@ -4596,17 +4722,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/c2620ff590.jpg",
       "playerLabel": "Russia-1 +3",
       "action": "video:https://stream.smotrim.ru/hls2/russia1_plus3/playlist_5.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798235040000,
-       "to": 1798239600000,
-       "running": {
+       "from": 1798239600000,
+       "to": 1798250400000,
+       "coming": {
         "titleFooter": "Перерыв"
        },
+       "running": {
+        "titleFooter": "Утро России. Суббота"
+       },
        "over": {
-        "titleFooter": "Утро России. Суббота",
-        "progress": -1
+        "titleFooter": "Другой часовой пояс"
        }
       }
      },
@@ -4616,17 +4743,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/c2620ff590.jpg",
       "playerLabel": "Russia-1 +4",
       "action": "video:https://stream.smotrim.ru/hls2/russia1_plus4/playlist_5.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798231440000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798246800000,
+       "coming": {
         "titleFooter": "Перерыв"
        },
+       "running": {
+        "titleFooter": "Утро России. Суббота"
+       },
        "over": {
-        "titleFooter": "Утро России. Суббота",
-        "progress": -1
+        "titleFooter": "Другой часовой пояс"
        }
       }
      },
@@ -4636,17 +4764,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/c2620ff590.jpg",
       "playerLabel": "Russia-1 +5",
       "action": "video:https://stream.smotrim.ru/hls2/russia1_plus5/playlist_5.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798232400000,
-       "to": 1798243200000,
-       "running": {
+       "from": 1798243200000,
+       "to": 1798245300000,
+       "coming": {
         "titleFooter": "Утро России. Суббота"
        },
+       "running": {
+        "titleFooter": "Местное время. Суббота"
+       },
        "over": {
-        "titleFooter": "Местное время. Суббота",
-        "progress": -1
+        "titleFooter": "Другой часовой пояс"
        }
       }
      },
@@ -4656,17 +4785,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/c2620ff590.jpg",
       "playerLabel": "Russia-1 +6",
       "action": "video:https://stream.smotrim.ru/hls2/russia1_plus6/playlist_5.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798228800000,
-       "to": 1798239600000,
-       "running": {
+       "from": 1798239600000,
+       "to": 1798241700000,
+       "coming": {
         "titleFooter": "Утро России. Суббота"
        },
+       "running": {
+        "titleFooter": "Местное время. Суббота"
+       },
        "over": {
-        "titleFooter": "Местное время. Суббота",
-        "progress": -1
+        "titleFooter": "Другой часовой пояс"
        }
       }
      },
@@ -4676,17 +4806,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/c2620ff590.jpg",
       "playerLabel": "Russia-1 +7",
       "action": "video:https://stream.smotrim.ru/hls2/russia1_plus7/playlist_5.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798225200000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798238100000,
+       "coming": {
         "titleFooter": "Утро России. Суббота"
        },
+       "running": {
+        "titleFooter": "Местное время. Суббота"
+       },
        "over": {
-        "titleFooter": "Местное время. Суббота",
-        "progress": -1
+        "titleFooter": "Другой часовой пояс"
        }
       }
      },
@@ -4696,17 +4827,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/c2620ff590.jpg",
       "playerLabel": "Russia-1 +8",
       "action": "video:https://stream.smotrim.ru/hls2/russia1_plus8/playlist_5.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798234500000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798237500000,
+       "coming": {
         "titleFooter": "По секрету всему свету"
        },
+       "running": {
+        "titleFooter": "Формула еды"
+       },
        "over": {
-        "titleFooter": "Формула еды",
-        "progress": -1
+        "titleFooter": "Другой часовой пояс"
        }
       }
      },
@@ -4716,17 +4848,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/c2620ff590.jpg",
       "playerLabel": "Russia-1 +9",
       "action": "video:https://stream.smotrim.ru/hls2/russia1_plus9/playlist_5.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798233900000,
-       "to": 1798236600000,
-       "running": {
+       "from": 1798236600000,
+       "to": 1798239600000,
+       "coming": {
         "titleFooter": "Пятеро на одного"
        },
+       "running": {
+        "titleFooter": "Сто к одному"
+       },
        "over": {
-        "titleFooter": "Сто к одному",
-        "progress": -1
+        "titleFooter": "Другой часовой пояс"
        }
       }
      },
@@ -4736,17 +4869,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/b367b6c9aa.jpg",
       "playerLabel": "Russia-K +4",
       "action": "video:https://stream.smotrim.ru/hls2/russia_k_dubl2/playlist_5.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798227900000,
-       "to": 1798241400000,
-       "running": {
+       "from": 1798241400000,
+       "to": 1798242600000,
+       "coming": {
         "titleFooter": "м/ф Дарю тебе звезду"
        },
+       "running": {
+        "titleFooter": "м/ф Храбрый олененок"
+       },
        "over": {
-        "titleFooter": "м/ф Храбрый олененок",
-        "progress": -1
+        "titleFooter": "Другой часовой пояс"
        }
       }
      },
@@ -4756,17 +4890,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/b367b6c9aa.jpg",
       "playerLabel": "Russia-K +7",
       "action": "video:https://stream.smotrim.ru/hls2/russia_k_dubl3/playlist_5.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798233540000,
-       "to": 1798235700000,
-       "running": {
+       "from": 1798235700000,
+       "to": 1798239720000,
+       "coming": {
         "titleFooter": "м/ф В некотором царстве"
        },
+       "running": {
+        "titleFooter": "х/ф Не бойся, я с тобой!"
+       },
        "over": {
-        "titleFooter": "х/ф Не бойся, я с тобой!",
-        "progress": -1
+        "titleFooter": "Другой часовой пояс"
        }
       }
      },
@@ -4776,17 +4911,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/cdc43b03cc.jpg",
       "playerLabel": "Carousel +4",
       "action": "video:http://185.37.150.46/Karusel/index.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798227300000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798239600000,
+       "coming": {
         "titleFooter": "м/ф Ну, погоди! Каникулы"
        },
+       "running": {
+        "titleFooter": "м/ф Простоквашино"
+       },
        "over": {
-        "titleFooter": "м/ф Простоквашино",
-        "progress": -1
+        "titleFooter": "Другой часовой пояс"
        }
       }
      }
@@ -6269,17 +6405,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/030ab9ca37.jpg",
       "playerLabel": "Muz Soyuz",
       "action": "video:https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798235100000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798236900000,
+       "coming": {
         "titleFooter": "Место встречи-остров классики"
        },
+       "running": {
+        "titleFooter": "Первосвятитель"
+       },
        "over": {
-        "titleFooter": "Первосвятитель",
-        "progress": -1
+        "titleFooter": "Религиозный канал"
        }
       }
      },
@@ -6289,17 +6426,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/864567f80b.jpg",
       "playerLabel": "Soyuz",
       "action": "video:https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798235100000,
-       "to": 1798235700000,
-       "running": {
+       "from": 1798235700000,
+       "to": 1798236000000,
+       "coming": {
         "titleFooter": "Обращение к телезрителям"
        },
+       "running": {
+        "titleFooter": "Простые истории"
+       },
        "over": {
-        "titleFooter": "Простые истории",
-        "progress": -1
+        "titleFooter": "Религиозный канал"
        }
       }
      },
@@ -6309,17 +6447,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/04b21edeee.jpg",
       "playerLabel": "Spas",
       "action": "video:https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798230600000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798236600000,
+       "coming": {
         "titleFooter": "Вечер на Спасе"
        },
+       "running": {
+        "titleFooter": "День Патриарха"
+       },
        "over": {
-        "titleFooter": "День Патриарха",
-        "progress": -1
+        "titleFooter": "Религиозный канал"
        }
       }
      },
@@ -6374,17 +6513,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/96b5c6fa09.jpg",
       "playerLabel": "Magnat",
       "action": "video:https://s1.tv-nano.com/Magnat_HD_5119705/video.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798232400000,
-       "to": 1798236000000,
-       "running": {
+       "from": 1798236000000,
+       "to": 1798239600000,
+       "coming": {
         "titleFooter": "Из России с любовью"
        },
+       "running": {
+        "titleFooter": "Лекция-экскурсия"
+       },
        "over": {
-        "titleFooter": "Лекция-экскурсия",
-        "progress": -1
+        "titleFooter": "Магазин на диване"
        }
       }
      },
@@ -6401,17 +6541,18 @@
       "image": "https://vlapozidis.github.io/msx/logo/a8474a117e.jpg",
       "playerLabel": "Shopping Live",
       "action": "video:https://nonmirya7cc.a.trbcdn.net/livemaster/tzrz5_sazlypl5ot.smil/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
-       "from": 1798232400000,
-       "to": 1798236000000,
+       "from": 1798236000000,
+       "to": 1798239600000,
+       "coming": {
+        "titleFooter": "В центре Внимания"
+       },
        "running": {
         "titleFooter": "В центре Внимания"
        },
        "over": {
-        "titleFooter": "В центре Внимания",
-        "progress": -1
+        "titleFooter": "Магазин на диване"
        }
       }
      },
@@ -6428,7 +6569,6 @@
       "image": "https://vlapozidis.github.io/msx/logo/826414ed29.jpg",
       "playerLabel": "Yuvelirochka",
       "action": "video:https://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
        "from": 1798232400000,
@@ -6437,8 +6577,7 @@
         "titleFooter": "Ювелирный телемагазин"
        },
        "over": {
-        "titleFooter": "Магазин на диване",
-        "progress": -1
+        "titleFooter": "Магазин на диване"
        }
       }
      },
@@ -6448,7 +6587,6 @@
       "image": "https://vlapozidis.github.io/msx/logo/6c430e599e.jpg",
       "playerLabel": "Leomax 24",
       "action": "video:https://tvshops.bonus-tv.ru/cdn/shop24/playlist.m3u8",
-      "progress": 0,
       "live": {
        "type": "schedule",
        "from": 1798232400000,
@@ -6457,8 +6595,7 @@
         "titleFooter": "Livе Stream TV"
        },
        "over": {
-        "titleFooter": "Магазин на диване",
-        "progress": -1
+        "titleFooter": "Магазин на диване"
        }
       }
      }

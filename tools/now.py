@@ -14,7 +14,7 @@ import sys
 import time
 
 AHEAD = 4 * 3600  # seconds of schedule to look at
-LINE = 35  # characters that fit on one line of a tile
+LINE = 31  # characters that fit on one line of a tile
 
 
 def clean(title):
@@ -65,13 +65,15 @@ def main(menu_in, table, guide_dir, menu_out):
                 continue
             start, stop, title = shows[0]
             after = next((s for s in shows[1:] if s[0] >= stop - 60), None)
-            item['progress'] = 0
-            item['live'] = {
-                'type': 'schedule', 'from': int(start * 1000), 'to': int(stop * 1000),
-                'running': {'titleFooter': short(title)},
-                # once the programme is over, show the next one until the hourly refresh
-                'over': {'titleFooter': short(after[2]) if after else item['titleFooter'], 'progress': -1},
-            }
+            # three states: this programme, then the next one, then the plain description,
+            # so the TV never shows an old programme even if this script stops running
+            if after:
+                item['live'] = {'type': 'schedule', 'from': int(after[0] * 1000), 'to': int(after[1] * 1000),
+                                'coming': {'titleFooter': short(title)}, 'running': {'titleFooter': short(after[2])},
+                                'over': {'titleFooter': item['titleFooter']}}
+            else:
+                item['live'] = {'type': 'schedule', 'from': int(start * 1000), 'to': int(stop * 1000),
+                                'running': {'titleFooter': short(title)}, 'over': {'titleFooter': item['titleFooter']}}
             done += 1
     if not any(guides.values()):
         print('no guide data at all: menu stays as it is')
