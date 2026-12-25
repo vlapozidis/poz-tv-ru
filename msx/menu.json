@@ -62,6 +62,116 @@
       "label": "CGTN",
       "playerLabel": "CGTN",
       "action": "video:https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8"
+     },
+     {
+      "label": "360°",
+      "playerLabel": "360°",
+      "action": "video:https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8"
+     },
+     {
+      "label": "Astrahan 24",
+      "playerLabel": "Astrahan 24",
+      "action": "video:https://streaming.astrakhan.ru/astrakhan24/playlist.m3u8"
+     },
+     {
+      "label": "Channel 9 (Israel)",
+      "playerLabel": "Channel 9 (Israel)",
+      "action": "video:https://contact.gostreaming.tv/Con-11/index.m3u8"
+     },
+     {
+      "label": "Govorit Moskva",
+      "playerLabel": "Govorit Moskva",
+      "action": "video:https://video.govoritmoskva.ru/rufm/index.m3u8"
+     },
+     {
+      "label": "Pervyy Respublikanskiy",
+      "playerLabel": "Pervyy Respublikanskiy",
+      "action": "video:https://streaming.televizor-24-tochka.ru/live/27.m3u8"
+     },
+     {
+      "label": "Pro Business",
+      "playerLabel": "Pro Business",
+      "action": "video:https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8"
+     },
+     {
+      "label": "Rada TV",
+      "playerLabel": "Rada TV",
+      "action": "video:https://cdn15.live-tv.cloud/ua_infinitas_tv/rada-abr/playlist.m3u8"
+     },
+     {
+      "label": "Vesti FM",
+      "playerLabel": "Vesti FM",
+      "action": "video:https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8"
+     },
+     {
+      "label": "Crimea 24",
+      "playerLabel": "Crimea 24",
+      "action": "video:https://streaming.televizor-24-tochka.ru/live/28.m3u8"
+     },
+     {
+      "label": "DW Russian",
+      "playerLabel": "DW Russian",
+      "action": "video:https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8"
+     },
+     {
+      "label": "Belarus-24",
+      "playerLabel": "Belarus-24",
+      "action": "video:http://ott-7.sevstar.net/belarus24/index.m3u8"
+     },
+     {
+      "label": "Duma TV",
+      "playerLabel": "Duma TV",
+      "action": "video:http://185.23.80.23:8080/DumaTV/index.m3u8"
+     },
+     {
+      "label": "Krik-TV",
+      "playerLabel": "Krik-TV",
+      "action": "video:http://cdn-01.bonus-tv.ru/kriktv_edge/playlist.m3u8"
+     },
+     {
+      "label": "Novorossiya TV",
+      "playerLabel": "Novorossiya TV",
+      "action": "video:http://31.131.139.253:9002/novoros/index.m3u8"
+     },
+     {
+      "label": "Oplot TV",
+      "playerLabel": "Oplot TV",
+      "action": "video:http://31.131.139.253:9002/oplot_hd/index.m3u8"
+     },
+     {
+      "label": "Oplot TV Khartsyzsk",
+      "playerLabel": "Oplot TV Khartsyzsk",
+      "action": "video:http://31.131.141.195:8000/play/a006/index.m3u8"
+     },
+     {
+      "label": "Sochi24",
+      "playerLabel": "Sochi24",
+      "action": "video:http://serv30.vintera.tv:8081/sochi/sochi24_tv/playlist.m3u8"
+     },
+     {
+      "label": "Tolk",
+      "playerLabel": "Tolk",
+      "action": "video:http://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8"
+     },
+     {
+      "label": "Arirang TV",
+      "playerLabel": "Arirang TV",
+      "action": "video:http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8"
+     },
+     {
+      "label": "RTVi 2",
+      "playerLabel": "RTVi 2",
+      "action": "video:https://shift03.isp.bg/RTVi/index.m3u8"
+     },
+     {
+      "label": "100% NEWS",
+      "playerLabel": "100% NEWS",
+      "action": "video:http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8"
+     },
+     {
+      "label": "Obshchestvennoe Nezavisimoe Televidenie",
+      "playerLabel": "Obshchestvennoe Nezavisimoe Televidenie",
+      "action": "video:http://85.238.112.40:8810/hls_sec/239.33.75.33-.m3u8"
      }
     ]
    }
@@ -137,6 +247,81 @@
       "label": "Доверие",
       "playerLabel": "Доверие",
       "action": "video:https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8"
+     },
+     {
+      "label": "Moldova 1",
+      "playerLabel": "Moldova 1",
+      "action": "video:https://v0.trm.md/static/streaming-playlists/hls/9b79338b-1870-4cd7-91d4-0f6ce5cac7ca/master.m3u8"
+     },
+     {
+      "label": "Moldova 2",
+      "playerLabel": "Moldova 2",
+      "action": "video:https://v0.trm.md/static/streaming-playlists/hls/d5fafab0-9c37-4746-9e7a-b2d6c0427015/master.m3u8"
+     },
+     {
+      "label": "NTV Vitrina",
+      "playerLabel": "NTV Vitrina",
+      "action": "video:https://cdn.ntv.ru/vitrina/index.m3u8"
+     },
+     {
+      "label": "RTR-Planeta",
+      "playerLabel": "RTR-Planeta",
+      "action": "video:https://stream.smotrim.ru/hls/planeta_rtr_sng/playlist.m3u8?entity=channel&id=512&sign=2abaa592de074d65809a10b6bacc4410"
+     },
+     {
+      "label": "STV (Belarus) HD",
+      "playerLabel": "STV (Belarus) HD",
+      "action": "video:https://ctv.dc.beltelecom.by/ctv/ctv.stream/playlist.m3u8"
+     },
+     {
+      "label": "Vmeste-RF",
+      "playerLabel": "Vmeste-RF",
+      "action": "video:https://qcpdqumitwf.a.trbcdn.net/livemastersrt/pr4mw_lvie-vmesterf-srt.smil/playlist.m3u8"
+     },
+     {
+      "label": "OSN",
+      "playerLabel": "OSN",
+      "action": "video:http://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8"
+     },
+     {
+      "label": "Russia-1",
+      "playerLabel": "Russia-1",
+      "action": "video:http://edge02.cdn.omxx.net/live/ru/ru/unit/rossiya_1_hd/index.m3u8"
+     },
+     {
+      "label": "STV (Belarus)",
+      "playerLabel": "STV (Belarus)",
+      "action": "video:http://86.57.147.236/HLS/ctvby/playlist.m3u8"
+     },
+     {
+      "label": "Tvoe TV",
+      "playerLabel": "Tvoe TV",
+      "action": "video:http://tvoetv.space:8080/tvoetv/index.m3u8"
+     },
+     {
+      "label": "Zvezda Plus HD",
+      "playerLabel": "Zvezda Plus HD",
+      "action": "video:http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8"
+     },
+     {
+      "label": "Channel 5 International",
+      "playerLabel": "Channel 5 International",
+      "action": "video:https://cdn4.skygo.mn/live/disk1/Channel_5/HLSv3-FTA/Channel_5.m3u8"
+     },
+     {
+      "label": "Domashniy",
+      "playerLabel": "Domashniy",
+      "action": "video:https://streaming.televizor-24-tochka.ru/live/17.m3u8"
+     },
+     {
+      "label": "Inter+ HD",
+      "playerLabel": "Inter+ HD",
+      "action": "video:https://op-flashcon-digdayahd-1.dens.tv/h/h305/stream.m3u8"
+     },
+     {
+      "label": "NTV (Russia) HD",
+      "playerLabel": "NTV (Russia) HD",
+      "action": "video:https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?e=2077050299&s=HSWg81JrQ3OqmwuWkEIDAQ&scheme=https"
      }
     ]
    }
@@ -227,6 +412,136 @@
       "label": "Кино 80-х",
       "playerLabel": "Кино 80-х",
       "action": "video:https://live.antenna-tv.com/80s/index.m3u8"
+     },
+     {
+      "label": "ANTENNA 2000s Movies",
+      "playerLabel": "ANTENNA 2000s Movies",
+      "action": "video:https://live.antenna-tv.com/2000s/index.m3u8"
+     },
+     {
+      "label": "ANTENNA 70s Movies",
+      "playerLabel": "ANTENNA 70s Movies",
+      "action": "video:https://live.antenna-tv.com/70s/index.m3u8"
+     },
+     {
+      "label": "ANTENNA Action Comedy",
+      "playerLabel": "ANTENNA Action Comedy",
+      "action": "video:https://live.antenna-tv.com/komedii-boeviki/index.m3u8"
+     },
+     {
+      "label": "ANTENNA Amoral",
+      "playerLabel": "ANTENNA Amoral",
+      "action": "video:https://live.antenna-tv.com/amoral/index.m3u8"
+     },
+     {
+      "label": "ANTENNA China & Hong Kong",
+      "playerLabel": "ANTENNA China & Hong Kong",
+      "action": "video:https://live.antenna-tv.com/kitay/index.m3u8"
+     },
+     {
+      "label": "ANTENNA Crime",
+      "playerLabel": "ANTENNA Crime",
+      "action": "video:https://live.antenna-tv.com/kriminal-film/index.m3u8"
+     },
+     {
+      "label": "ANTENNA Disaster Movies",
+      "playerLabel": "ANTENNA Disaster Movies",
+      "action": "video:https://live.antenna-tv.com/katastrofy/index.m3u8"
+     },
+     {
+      "label": "ANTENNA Epics & Legends",
+      "playerLabel": "ANTENNA Epics & Legends",
+      "action": "video:https://live.antenna-tv.com/epos/index.m3u8"
+     },
+     {
+      "label": "ANTENNA German Cinema",
+      "playerLabel": "ANTENNA German Cinema",
+      "action": "video:https://live.antenna-tv.com/nemeckoe/index.m3u8"
+     },
+     {
+      "label": "ANTENNA History Movies",
+      "playerLabel": "ANTENNA History Movies",
+      "action": "video:https://live.antenna-tv.com/istoriya/index.m3u8"
+     },
+     {
+      "label": "ANTENNA Horror",
+      "playerLabel": "ANTENNA Horror",
+      "action": "video:https://live.antenna-tv.com/uzhasy/index.m3u8"
+     },
+     {
+      "label": "ANTENNA Horror Comedy",
+      "playerLabel": "ANTENNA Horror Comedy",
+      "action": "video:https://live.antenna-tv.com/komedii-uzhasov/index.m3u8"
+     },
+     {
+      "label": "ANTENNA Korean Cinema",
+      "playerLabel": "ANTENNA Korean Cinema",
+      "action": "video:https://live.antenna-tv.com/koreyskoe/index.m3u8"
+     },
+     {
+      "label": "ANTENNA Monsters & Zombies",
+      "playerLabel": "ANTENNA Monsters & Zombies",
+      "action": "video:https://live.antenna-tv.com/monstry/index.m3u8"
+     },
+     {
+      "label": "ANTENNA Noir",
+      "playerLabel": "ANTENNA Noir",
+      "action": "video:https://live.antenna-tv.com/noir/index.m3u8"
+     },
+     {
+      "label": "ANTENNA Westerns",
+      "playerLabel": "ANTENNA Westerns",
+      "action": "video:https://live.antenna-tv.com/vesterny/index.m3u8"
+     },
+     {
+      "label": "City Eden KinoMistika",
+      "playerLabel": "City Eden KinoMistika",
+      "action": "video:https://cityeden.catcast.tv/content/40783/index.m3u8"
+     },
+     {
+      "label": "Patefona TV",
+      "playerLabel": "Patefona TV",
+      "action": "video:https://tv.patefona.com/tv/live.m3u8"
+     },
+     {
+      "label": "ANTENNA Mafia & Gangsters",
+      "playerLabel": "ANTENNA Mafia & Gangsters",
+      "action": "video:https://live.antenna-tv.com/mafiya/index.m3u8"
+     },
+     {
+      "label": "ANTENNA Martial Arts",
+      "playerLabel": "ANTENNA Martial Arts",
+      "action": "video:https://live.antenna-tv.com/boevye-iskusstva/index.m3u8"
+     },
+     {
+      "label": "ANTENNA New Releases",
+      "playerLabel": "ANTENNA New Releases",
+      "action": "video:https://live.antenna-tv.com/novinki/index.m3u8"
+     },
+     {
+      "label": "City Eden KinoAction",
+      "playerLabel": "City Eden KinoAction",
+      "action": "video:https://cityeden.catcast.tv/content/41333/index.m3u8"
+     },
+     {
+      "label": "Smotrim Chestnyy Detektiv",
+      "playerLabel": "Smotrim Chestnyy Detektiv",
+      "action": "video:https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8"
+     },
+     {
+      "label": "A2",
+      "playerLabel": "A2",
+      "action": "video:http://58.147.140.106:8000/play/a0jj/index.m3u8"
+     },
+     {
+      "label": "Kino 1",
+      "playerLabel": "Kino 1",
+      "action": "video:http://kino-1.catcast.tv/content/38617/index.m3u8"
+     },
+     {
+      "label": "Tvoye TV Yumor",
+      "playerLabel": "Tvoye TV Yumor",
+      "action": "video:http://tvoetv.space:8080/tvoetv_humor/index.m3u8"
      }
     ]
    }
@@ -272,6 +587,26 @@
       "label": "Аниме",
       "playerLabel": "Аниме",
       "action": "video:https://live.antenna-tv.com/anime/index.m3u8"
+     },
+     {
+      "label": "BabyFirst",
+      "playerLabel": "BabyFirst",
+      "action": "video:https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8"
+     },
+     {
+      "label": "Balastan",
+      "playerLabel": "Balastan",
+      "action": "video:https://stream.utrk.kg/tv/balastan/playlist.m3u8"
+     },
+     {
+      "label": "Cartoon Classics",
+      "playerLabel": "Cartoon Classics",
+      "action": "video:http://88.218.242.237:8001/Cartoon_Classics"
+     },
+     {
+      "label": "Tooku",
+      "playerLabel": "Tooku",
+      "action": "video:http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8"
      }
     ]
    }
@@ -307,6 +642,61 @@
       "label": "VIVA",
       "playerLabel": "VIVA",
       "action": "video:https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8"
+     },
+     {
+      "label": "Maidan",
+      "playerLabel": "Maidan",
+      "action": "video:https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8"
+     },
+     {
+      "label": "Muzyka 1",
+      "playerLabel": "Muzyka 1",
+      "action": "video:https://kino-1.catcast.tv/content/37745/index.m3u8"
+     },
+     {
+      "label": "A1",
+      "playerLabel": "A1",
+      "action": "video:http://58.147.140.106:8000/play/a0ji/index.m3u8"
+     },
+     {
+      "label": "BRIDGE",
+      "playerLabel": "BRIDGE",
+      "action": "video:http://178.134.1.158:8081/BRIDGE/index.m3u8"
+     },
+     {
+      "label": "BRIDGE Rock",
+      "playerLabel": "BRIDGE Rock",
+      "action": "video:http://178.134.1.158:8081/BRIDGEROCK/index.m3u8"
+     },
+     {
+      "label": "FON Music",
+      "playerLabel": "FON Music",
+      "action": "video:http://185.121.1.163:8083/THTMusic/index.m3u8"
+     },
+     {
+      "label": "Shanson TV SD",
+      "playerLabel": "Shanson TV SD",
+      "action": "video:http://catchup.videoline.ru/shanson/index.m3u8"
+     },
+     {
+      "label": "RU.TV",
+      "playerLabel": "RU.TV",
+      "action": "video:https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https"
+     },
+     {
+      "label": "DanceHits80",
+      "playerLabel": "DanceHits80",
+      "action": "video:http://dancehits80.denvs.ru:8080/index.m3u8"
+     },
+     {
+      "label": "First Music Channel",
+      "playerLabel": "First Music Channel",
+      "action": "video:http://rtmp.one.by:1300"
+     },
+     {
+      "label": "First Music Channel Russia",
+      "playerLabel": "First Music Channel Russia",
+      "action": "video:http://rtmp.one.by:2300"
      }
     ]
    }
@@ -332,6 +722,776 @@
       "label": "Астрахань Спорт",
       "playerLabel": "Астрахань Спорт",
       "action": "video:https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8"
+     }
+    ]
+   }
+  },
+  {
+   "icon": "theater-comedy",
+   "label": "Развлечения",
+   "data": {
+    "type": "list",
+    "headline": "Развлечения",
+    "template": {
+     "type": "button",
+     "layout": "0,0,4,1",
+     "color": "msx-glass"
+    },
+    "items": [
+     {
+      "label": "Klukva TV",
+      "playerLabel": "Klukva TV",
+      "action": "video:https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8"
+     },
+     {
+      "label": "NTV Style",
+      "playerLabel": "NTV Style",
+      "action": "video:https://cdn.ntv.ru/th_style/playlist.m3u8"
+     },
+     {
+      "label": "OTV-Prim",
+      "playerLabel": "OTV-Prim",
+      "action": "video:https://jz2lo90hnpy.a.trbcdn.net/livemaster/yo8gr_live-5gorrrfpouq.smil/playlist.m3u8"
+     },
+     {
+      "label": "Otkritiy mir. Zdorove",
+      "playerLabel": "Otkritiy mir. Zdorove",
+      "action": "video:https://v4.proofix.ru/0mir/index.m3u8"
+     },
+     {
+      "label": "Smotrim 100% Prazdnik",
+      "playerLabel": "Smotrim 100% Prazdnik",
+      "action": "video:https://stream.smotrim.ru/hls2/fasttv04/playlist_3.m3u8"
+     },
+     {
+      "label": "Smotrim 100% Talk-show",
+      "playerLabel": "Smotrim 100% Talk-show",
+      "action": "video:https://stream.smotrim.ru/hls2/fasttv09/playlist_3.m3u8"
+     },
+     {
+      "label": "Smotrim 100% k 1",
+      "playerLabel": "Smotrim 100% k 1",
+      "action": "video:https://stream.smotrim.ru/hls2/fasttv08/playlist_2.m3u8"
+     },
+     {
+      "label": ".red HD",
+      "playerLabel": ".red HD",
+      "action": "video:http://178.134.1.158:8081/red/index.m3u8"
+     },
+     {
+      "label": "OTV (Estonia)",
+      "playerLabel": "OTV (Estonia)",
+      "action": "video:http://88.212.7.14/live/otv/playlist.m3u8"
+     }
+    ]
+   }
+  },
+  {
+   "icon": "school",
+   "label": "Познавательные",
+   "data": {
+    "type": "list",
+    "headline": "Познавательные",
+    "template": {
+     "type": "button",
+     "layout": "0,0,4,1",
+     "color": "msx-glass"
+    },
+    "items": [
+     {
+      "label": "Madaniyat",
+      "playerLabel": "Madaniyat",
+      "action": "video:https://stream.utrk.kg/tv/madanyat/playlist.m3u8"
+     },
+     {
+      "label": "Ministerstvo idey",
+      "playerLabel": "Ministerstvo idey",
+      "action": "video:https://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8"
+     },
+     {
+      "label": "RT Documentary Russian",
+      "playerLabel": "RT Documentary Russian",
+      "action": "video:https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8"
+     },
+     {
+      "label": "Smotrim 100% Fakty",
+      "playerLabel": "Smotrim 100% Fakty",
+      "action": "video:https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8"
+     },
+     {
+      "label": "The Explorers",
+      "playerLabel": "The Explorers",
+      "action": "video:https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8"
+     },
+     {
+      "label": "ART",
+      "playerLabel": "ART",
+      "action": "video:http://89.104.114.24:8080/art/index.m3u8"
+     },
+     {
+      "label": "Russia-K HD",
+      "playerLabel": "Russia-K HD",
+      "action": "video:https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8"
+     }
+    ]
+   }
+  },
+  {
+   "icon": "place",
+   "label": "Региональные",
+   "data": {
+    "type": "list",
+    "headline": "Региональные",
+    "template": {
+     "type": "button",
+     "layout": "0,0,4,1",
+     "color": "msx-glass"
+    },
+    "items": [
+     {
+      "label": "86",
+      "playerLabel": "86",
+      "action": "video:https://sitv.ru/hls/s86.m3u8"
+     },
+     {
+      "label": "Abaza TV",
+      "playerLabel": "Abaza TV",
+      "action": "video:https://public.apsny.camera/tv_abaza_tv_to_site/index.m3u8"
+     },
+     {
+      "label": "Apsua TV",
+      "playerLabel": "Apsua TV",
+      "action": "video:https://gcmx3v3owcj.a.trbcdn.net/livemaster/ba7pu_fgej0zelpw.smil/playlist.m3u8?blstid=null"
+     },
+     {
+      "label": "Arkhyz 24",
+      "playerLabel": "Arkhyz 24",
+      "action": "video:https://live.mediacdn.ru/sr1/arhis24/playlist.m3u8"
+     },
+     {
+      "label": "Arktika 24",
+      "playerLabel": "Arktika 24",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/arhangelsk/arktika24-hd/index.m3u8"
+     },
+     {
+      "label": "Bashkortostan 24",
+      "playerLabel": "Bashkortostan 24",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/ufa/bashkortostan24-hd/index.m3u8"
+     },
+     {
+      "label": "Belarus-4 Gomel",
+      "playerLabel": "Belarus-4 Gomel",
+      "action": "video:https://live.dc.beltelecom.by/trkgomel/trkgomel.stream/playlist.m3u8"
+     },
+     {
+      "label": "Belgorod 24",
+      "playerLabel": "Belgorod 24",
+      "action": "video:https://belnovosti.cdn.easyhoster.ru:8443/stream.m3u8"
+     },
+     {
+      "label": "Channel 12",
+      "playerLabel": "Channel 12",
+      "action": "video:https://12channel.bonus-tv.ru/cdn/12channel/playlist.m3u8"
+     },
+     {
+      "label": "Dagestan",
+      "playerLabel": "Dagestan",
+      "action": "video:https://dagestan.mediacdn.ru/cdn/dagestan/playlist.m3u8"
+     },
+     {
+      "label": "Eurasia",
+      "playerLabel": "Eurasia",
+      "action": "video:https://infochh.trkeurasia.ru/hlsinfoch/infochhd.m3u8"
+     },
+     {
+      "label": "Ingushetia",
+      "playerLabel": "Ingushetia",
+      "action": "video:https://ingushetia.mediacdn.ru/cdn/ingushetia/playlist.m3u8"
+     },
+     {
+      "label": "Istoki",
+      "playerLabel": "Istoki",
+      "action": "video:https://istoki.tv/live/stream1/playlist.m3u8"
+     },
+     {
+      "label": "Kavkaz 24",
+      "playerLabel": "Kavkaz 24",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/stavropol/kavkaz24-hd/index.m3u8"
+     },
+     {
+      "label": "Kuraj-TV",
+      "playerLabel": "Kuraj-TV",
+      "action": "video:https://bsttv.bonus-tv.ru/cdn/kurai/playlist.m3u8"
+     },
+     {
+      "label": "NST",
+      "playerLabel": "NST",
+      "action": "video:https://vod.tuva.ru/nst/index.m3u8"
+     },
+     {
+      "label": "NTM",
+      "playerLabel": "NTM",
+      "action": "video:https://live-ntm13.cdnvideo.ru/ntm13/smil:ntm13.smil/playlist.m3u8"
+     },
+     {
+      "label": "NTS",
+      "playerLabel": "NTS",
+      "action": "video:https://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/playlist.m3u8"
+     },
+     {
+      "label": "NTV Law",
+      "playerLabel": "NTV Law",
+      "action": "video:https://cdn.ntv.ru/th_pravo/playlist.m3u8"
+     },
+     {
+      "label": "NVK Sakha",
+      "playerLabel": "NVK Sakha",
+      "action": "video:https://live-saha.cdnvideo.ru/saha/saha/playlist.m3u8"
+     },
+     {
+      "label": "Nika TV",
+      "playerLabel": "Nika TV",
+      "action": "video:https://live-nikatv.cdnvideo.ru/nikatv/nikatv.sdp/playlist.m3u8"
+     },
+     {
+      "label": "Prodvizhenie",
+      "playerLabel": "Prodvizhenie",
+      "action": "video:https://streaming.astrakhan.ru/proastrakhanhd/index.m3u8"
+     },
+     {
+      "label": "RAZ 3 International",
+      "playerLabel": "RAZ 3 International",
+      "action": "video:https://dash2.antik.sk/live/kvartal_tv/playlist.m3u8"
+     },
+     {
+      "label": "Radio 1 (Russia)",
+      "playerLabel": "Radio 1 (Russia)",
+      "action": "video:https://stream.radio1.ru/memfs/49dee7fe-77ba-4e6b-8cdc-fa840535b242.m3u8"
+     },
+     {
+      "label": "Radio Mir",
+      "playerLabel": "Radio Mir",
+      "action": "video:https://stream1.dc.beltelecom.by/radiomir/studio.stream/playlist.m3u8"
+     },
+     {
+      "label": "Radio Rossii",
+      "playerLabel": "Radio Rossii",
+      "action": "video:https://stream.smotrim.ru/hls2/radio_rus/playlist_4.m3u8"
+     },
+     {
+      "label": "S1",
+      "playerLabel": "S1",
+      "action": "video:https://sitv.ru/hls/stv.m3u8"
+     },
+     {
+      "label": "Salyam",
+      "playerLabel": "Salyam",
+      "action": "video:https://bsttv.bonus-tv.ru/cdn/salyam/playlist.m3u8"
+     },
+     {
+      "label": "Samara 24",
+      "playerLabel": "Samara 24",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/samara/samara24-hd/index.m3u8"
+     },
+     {
+      "label": "Samara-GIS",
+      "playerLabel": "Samara-GIS",
+      "action": "video:https://tv.samaragis.ru/new/new/tracks-v1a1/mono.m3u8"
+     },
+     {
+      "label": "Sankt-Peterburg HD",
+      "playerLabel": "Sankt-Peterburg HD",
+      "action": "video:https://stream.smotrim.ru/hls2/ext_spbtv/playlist_5.m3u8"
+     },
+     {
+      "label": "Sever",
+      "playerLabel": "Sever",
+      "action": "video:https://2vko9pchwon.a.trbcdn.net/livemaster/8ilgc_cw63ucn03p.smil/playlist.m3u8"
+     },
+     {
+      "label": "Sibir 24",
+      "playerLabel": "Sibir 24",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/novosibirsk/sibir24-hd/index.m3u8"
+     },
+     {
+      "label": "Sibir 24 KYA",
+      "playerLabel": "Sibir 24 KYA",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/krasnoyarsk/sibir24-hd/index.m3u8"
+     },
+     {
+      "label": "Simon",
+      "playerLabel": "Simon",
+      "action": "video:https://hls.simon.ua/live-HD/live/playlist.m3u8"
+     },
+     {
+      "label": "Surgut 24",
+      "playerLabel": "Surgut 24",
+      "action": "video:https://sitv.ru/vgtrk/stv.m3u8"
+     },
+     {
+      "label": "Svoyo TV",
+      "playerLabel": "Svoyo TV",
+      "action": "video:https://svoetv.mediacdn.ru/cdn/svoetv/playlist.m3u8"
+     },
+     {
+      "label": "TNV-Planet",
+      "playerLabel": "TNV-Planet",
+      "action": "video:https://planeta.mediacdn.ru/cdn/tnvplanet/playlist.m3u8"
+     },
+     {
+      "label": "TNV-Tatarstan",
+      "playerLabel": "TNV-Tatarstan",
+      "action": "video:https://user91229.clients-cdnnow.ru/hls/user91229_1.m3u8"
+     },
+     {
+      "label": "Telekanal Krasnodar",
+      "playerLabel": "Telekanal Krasnodar",
+      "action": "video:https://live-tvkrasnodar.cdnvideo.ru/tvkrasnodar/tvkrasnodar.sdp/playlist.m3u8"
+     },
+     {
+      "label": "UTRK",
+      "playerLabel": "UTRK",
+      "action": "video:https://stream.utrk.kg/tv/utrk2026/playlist.m3u8"
+     },
+     {
+      "label": "Ugra-TV",
+      "playerLabel": "Ugra-TV",
+      "action": "video:https://live-ugratv.cdnvideo.ru/ugratv/ugratv/playlist.m3u8"
+     },
+     {
+      "label": "Unknown Russia",
+      "playerLabel": "Unknown Russia",
+      "action": "video:https://cdn.ntv.ru/unknown_russia/playlist.m3u8"
+     },
+     {
+      "label": "Ural 24",
+      "playerLabel": "Ural 24",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/chelyabinsk/ural24-hd/index.m3u8"
+     },
+     {
+      "label": "Vitebsk",
+      "playerLabel": "Vitebsk",
+      "action": "video:https://live.dc.beltelecom.by/vtv/vitebsk.stream/playlist.m3u8"
+     },
+     {
+      "label": "Volgograd 24",
+      "playerLabel": "Volgograd 24",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/volgograd/volgograd24-hd/index.m3u8"
+     },
+     {
+      "label": "Vostok 24",
+      "playerLabel": "Vostok 24",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/vladivostok/vostok24-hd/index.m3u8"
+     },
+     {
+      "label": "Zapad 24",
+      "playerLabel": "Zapad 24",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/zapad24-hd/index.m3u8"
+     },
+     {
+      "label": "Astrahan.Ru TV",
+      "playerLabel": "Astrahan.Ru TV",
+      "action": "video:https://streaming.astrakhan.ru/astrakhanrulivehd/playlist.m3u8"
+     },
+     {
+      "label": "Groznyj",
+      "playerLabel": "Groznyj",
+      "action": "video:https://balancer.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/720-3.m3u8"
+     },
+     {
+      "label": "Jibek Joly HD",
+      "playerLabel": "Jibek Joly HD",
+      "action": "video:https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8"
+     },
+     {
+      "label": "Nizhniy Novgorod 24",
+      "playerLabel": "Nizhniy Novgorod 24",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/nigniynovgorod/nigniynovgorod24-hd/index.m3u8"
+     },
+     {
+      "label": "Silk Way",
+      "playerLabel": "Silk Way",
+      "action": "video:https://hlspackager.akamaized.net/live/DB/SILKWAY/SILKWAY/SILKWAY.m3u8"
+     },
+     {
+      "label": "Tavriya",
+      "playerLabel": "Tavriya",
+      "action": "video:https://streaming.televizor-24-tochka.ru/live/24.m3u8"
+     },
+     {
+      "label": "Telplus",
+      "playerLabel": "Telplus",
+      "action": "video:https://streaming.astrakhan.ru/telplushd/playlist.m3u8"
+     },
+     {
+      "label": "Univer TV",
+      "playerLabel": "Univer TV",
+      "action": "video:https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8"
+     },
+     {
+      "label": "555",
+      "playerLabel": "555",
+      "action": "video:http://trk555.tv:8888/live"
+     },
+     {
+      "label": "AIST TV",
+      "playerLabel": "AIST TV",
+      "action": "video:http://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8"
+     },
+     {
+      "label": "Big Asia",
+      "playerLabel": "Big Asia",
+      "action": "video:http://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8"
+     },
+     {
+      "label": "Channel-16",
+      "playerLabel": "Channel-16",
+      "action": "video:http://serv25.vintera.tv:8081/test/k16/playlist.m3u8"
+     },
+     {
+      "label": "Enisey",
+      "playerLabel": "Enisey",
+      "action": "video:http://tshift-1.telecoma.tv/enisei/index.m3u8"
+     },
+     {
+      "label": "Gubernia Samara",
+      "playerLabel": "Gubernia Samara",
+      "action": "video:http://live.guberniatv.cdnvideo.ru/guberniatv/guberniatv.sdp/playlist.m3u8"
+     },
+     {
+      "label": "KTK HD",
+      "playerLabel": "KTK HD",
+      "action": "video:http://89.218.30.37/ktklive/live.hq/playlist.m3u8"
+     },
+     {
+      "label": "MTV Volgograd",
+      "playerLabel": "MTV Volgograd",
+      "action": "video:http://hls.volgograd1vtv.cdnvideo.ru/volgograd1vtv/volgograd1vtv.sdp/playlist.m3u8"
+     },
+     {
+      "label": "Mir Belogorya",
+      "playerLabel": "Mir Belogorya",
+      "action": "video:http://mirbelogorya.ru:8080/mirbelogorya/index.m3u8"
+     },
+     {
+      "label": "Mir Kazakhstan",
+      "playerLabel": "Mir Kazakhstan",
+      "action": "video:http://tvcdn01.esilnet.kz/tv/mir/index.m3u8"
+     },
+     {
+      "label": "Oplot 2",
+      "playerLabel": "Oplot 2",
+      "action": "video:http://91.224.16.9:7779/Oplot_2/index.m3u8"
+     },
+     {
+      "label": "Pervyy gorodskoy. Odessa",
+      "playerLabel": "Pervyy gorodskoy. Odessa",
+      "action": "video:http://91.194.79.46:8081/stream2/channel2/playlist.m3u8"
+     },
+     {
+      "label": "Prosveshchenie",
+      "playerLabel": "Prosveshchenie",
+      "action": "video:http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8"
+     },
+     {
+      "label": "Red Line",
+      "playerLabel": "Red Line",
+      "action": "video:http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8"
+     },
+     {
+      "label": "Shchyolkovskoe TV",
+      "playerLabel": "Shchyolkovskoe TV",
+      "action": "video:http://stream0.tv41.ru/live.m3u8"
+     },
+     {
+      "label": "Sochi Live",
+      "playerLabel": "Sochi Live",
+      "action": "video:http://serv30.vintera.tv:8081/sochi/sochi_stream/playlist.m3u8"
+     },
+     {
+      "label": "T24",
+      "playerLabel": "T24",
+      "action": "video:http://178.134.1.158:8081/t24/index.m3u8"
+     },
+     {
+      "label": "TKR",
+      "playerLabel": "TKR",
+      "action": "video:http://live.tkr.cdnvideo.ru/tkr/tkr.sdp/playlist.m3u8"
+     },
+     {
+      "label": "TV BRICS Russian",
+      "playerLabel": "TV BRICS Russian",
+      "action": "video:http://185.23.80.23:8080/TVBRICS/index.m3u8"
+     },
+     {
+      "label": "TV PRO",
+      "playerLabel": "TV PRO",
+      "action": "video:http://rtmp.tvpro-online.ru/hls/ch1.m3u8"
+     },
+     {
+      "label": "Unknown Russia HD",
+      "playerLabel": "Unknown Russia HD",
+      "action": "video:http://185.23.80.23:8080/NeizvestnayaRossia/index.m3u8"
+     },
+     {
+      "label": "Vetta 24",
+      "playerLabel": "Vetta 24",
+      "action": "video:http://serv24.vintera.tv:8081/vetta/vetta_office/playlist.m3u8"
+     },
+     {
+      "label": "Aris 24",
+      "playerLabel": "Aris 24",
+      "action": "video:http://serv25.vintera.tv:8081/test/aris/playlist.m3u8"
+     },
+     {
+      "label": "Black Sea TV",
+      "playerLabel": "Black Sea TV",
+      "action": "video:https://ext.cdn.nashnet.tv/228.0.0.136/index.m3u8"
+     },
+     {
+      "label": "Channel 8 Novosibirsk",
+      "playerLabel": "Channel 8 Novosibirsk",
+      "action": "video:https://live-8knsk.cdnvideo.ru/8knsk/stream1/playlist.m3u8"
+     },
+     {
+      "label": "Rossiya 1 Vainah",
+      "playerLabel": "Rossiya 1 Vainah",
+      "action": "video:https://live.chechensoft.ru/vainahtv/ngrp:vaynahtv_all/playlist.m3u8"
+     },
+     {
+      "label": "Turkmenistan",
+      "playerLabel": "Turkmenistan",
+      "action": "video:https://alpha.tv.online.tm/hls/ch007.m3u8"
+     },
+     {
+      "label": "Channel 10 (Russia)",
+      "playerLabel": "Channel 10 (Russia)",
+      "action": "video:https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?e=2072611029&s=eqlTXebDP9wSWTZgre6BwQ&scheme=https"
+     },
+     {
+      "label": "6 TV Gorlovka",
+      "playerLabel": "6 TV Gorlovka",
+      "action": "video:http://91.214.48.158:4022/udp/224.2.2.4:10000"
+     },
+     {
+      "label": "Channel 8 International",
+      "playerLabel": "Channel 8 International",
+      "action": "video:http://live-11cinema.cdnvideo.net/11cinemanet/11cinemanet/playlist.m3u8"
+     },
+     {
+      "label": "TVRUS",
+      "playerLabel": "TVRUS",
+      "action": "video:http://213.91.179.28:8000/play/a082"
+     },
+     {
+      "label": "BST",
+      "playerLabel": "BST",
+      "action": "video:http://bst.bratsk.ru/hls/bst2/index.m3u8"
+     }
+    ]
+   }
+  },
+  {
+   "icon": "schedule",
+   "label": "Другое время",
+   "data": {
+    "type": "list",
+    "headline": "Другое время",
+    "template": {
+     "type": "button",
+     "layout": "0,0,4,1",
+     "color": "msx-glass"
+    },
+    "items": [
+     {
+      "label": "NTV (Russia) +2",
+      "playerLabel": "NTV (Russia) +2",
+      "action": "video:https://cdn.ntv.ru/ntv2/playlist.m3u8"
+     },
+     {
+      "label": "NTV (Russia) +4",
+      "playerLabel": "NTV (Russia) +4",
+      "action": "video:https://cdn.ntv.ru/ntv4/playlist.m3u8"
+     },
+     {
+      "label": "NTV (Russia) +7",
+      "playerLabel": "NTV (Russia) +7",
+      "action": "video:https://cdn.ntv.ru/ntv7/playlist.m3u8"
+     },
+     {
+      "label": "Russia-1 +2",
+      "playerLabel": "Russia-1 +2",
+      "action": "video:https://stream.smotrim.ru/hls2/russia1_plus2/playlist_5.m3u8"
+     },
+     {
+      "label": "Russia-1 +3",
+      "playerLabel": "Russia-1 +3",
+      "action": "video:https://stream.smotrim.ru/hls2/russia1_plus3/playlist_5.m3u8"
+     },
+     {
+      "label": "Russia-1 +4",
+      "playerLabel": "Russia-1 +4",
+      "action": "video:https://stream.smotrim.ru/hls2/russia1_plus4/playlist_5.m3u8"
+     },
+     {
+      "label": "Russia-1 +5",
+      "playerLabel": "Russia-1 +5",
+      "action": "video:https://stream.smotrim.ru/hls2/russia1_plus5/playlist_5.m3u8"
+     },
+     {
+      "label": "Russia-1 +6",
+      "playerLabel": "Russia-1 +6",
+      "action": "video:https://stream.smotrim.ru/hls2/russia1_plus6/playlist_5.m3u8"
+     },
+     {
+      "label": "Russia-1 +7",
+      "playerLabel": "Russia-1 +7",
+      "action": "video:https://stream.smotrim.ru/hls2/russia1_plus7/playlist_5.m3u8"
+     },
+     {
+      "label": "Russia-1 +8",
+      "playerLabel": "Russia-1 +8",
+      "action": "video:https://stream.smotrim.ru/hls2/russia1_plus8/playlist_5.m3u8"
+     },
+     {
+      "label": "Russia-1 +9",
+      "playerLabel": "Russia-1 +9",
+      "action": "video:https://stream.smotrim.ru/hls2/russia1_plus9/playlist_5.m3u8"
+     },
+     {
+      "label": "Russia-K +4",
+      "playerLabel": "Russia-K +4",
+      "action": "video:https://stream.smotrim.ru/hls2/russia_k_dubl2/playlist_5.m3u8"
+     },
+     {
+      "label": "Russia-K +7",
+      "playerLabel": "Russia-K +7",
+      "action": "video:https://stream.smotrim.ru/hls2/russia_k_dubl3/playlist_5.m3u8"
+     },
+     {
+      "label": "Carousel +4",
+      "playerLabel": "Carousel +4",
+      "action": "video:http://185.37.150.46/Karusel/index.m3u8"
+     }
+    ]
+   }
+  },
+  {
+   "icon": "menu-book",
+   "label": "Религия",
+   "data": {
+    "type": "list",
+    "headline": "Религия",
+    "template": {
+     "type": "button",
+     "layout": "0,0,4,1",
+     "color": "msx-glass"
+    },
+    "items": [
+     {
+      "label": "3ABN Russia",
+      "playerLabel": "3ABN Russia",
+      "action": "video:https://hls.tv.3angels.ru/stream.m3u8"
+     },
+     {
+      "label": "Angel TV Russian",
+      "playerLabel": "Angel TV Russian",
+      "action": "video:https://janya-digimix.akamaized.net/vglive-sk-955415/russia/ngrp:angelrussia_all/playlist.m3u8"
+     },
+     {
+      "label": "Hope Channel Russia",
+      "playerLabel": "Hope Channel Russia",
+      "action": "video:https://live-tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8"
+     },
+     {
+      "label": "Huzur TV",
+      "playerLabel": "Huzur TV",
+      "action": "video:https://hls-mycdn08724960135.cdnvideo.ru/mycdn08724960135/stream1/playlist.m3u8"
+     },
+     {
+      "label": "Mana Tserkov' Onlayn",
+      "playerLabel": "Mana Tserkov' Onlayn",
+      "action": "video:https://w2.manasat.com/tserkov-online/smil:tserkov-online.smil/playlist.m3u8"
+     },
+     {
+      "label": "Muz Soyuz",
+      "playerLabel": "Muz Soyuz",
+      "action": "video:https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8"
+     },
+     {
+      "label": "Soyuz",
+      "playerLabel": "Soyuz",
+      "action": "video:https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8"
+     },
+     {
+      "label": "Spas",
+      "playerLabel": "Spas",
+      "action": "video:https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8"
+     },
+     {
+      "label": "TV Mana Russkiy",
+      "playerLabel": "TV Mana Russkiy",
+      "action": "video:https://w1.manasat.com/tvmana-leste/smil:tvmana-leste.smil/playlist.m3u8"
+     },
+     {
+      "label": "Life TV (Estonia)",
+      "playerLabel": "Life TV (Estonia)",
+      "action": "video:http://lifetv.bitflip.ee/live/stream1_1/index.m3u8"
+     },
+     {
+      "label": "TBN Baltia",
+      "playerLabel": "TBN Baltia",
+      "action": "video:http://dc.tbnbaltia.eu:8088/dvr/rewind-21600.m3u8"
+     },
+     {
+      "label": "Tsargrad TV",
+      "playerLabel": "Tsargrad TV",
+      "action": "video:https://bl.rutube.ru/livestream/91815da4edb167b5bd617bae490e57da/index.m3u8?e=2070278263&s=is_mLq_kjPYLsOJ4qj85tw&scheme=https"
+     }
+    ]
+   }
+  },
+  {
+   "icon": "shopping-cart",
+   "label": "Магазины",
+   "data": {
+    "type": "list",
+    "headline": "Магазины",
+    "template": {
+     "type": "button",
+     "layout": "0,0,4,1",
+     "color": "msx-glass"
+    },
+    "items": [
+     {
+      "label": "Magnat",
+      "playerLabel": "Magnat",
+      "action": "video:https://s1.tv-nano.com/Magnat_HD_5119705/video.m3u8"
+     },
+     {
+      "label": "Moy mir",
+      "playerLabel": "Moy mir",
+      "action": "video:https://moymir.ru/hls/onair.m3u8"
+     },
+     {
+      "label": "Shopping Live",
+      "playerLabel": "Shopping Live",
+      "action": "video:https://nonmirya7cc.a.trbcdn.net/livemaster/tzrz5_sazlypl5ot.smil/playlist.m3u8"
+     },
+     {
+      "label": "Vitrina TV",
+      "playerLabel": "Vitrina TV",
+      "action": "video:https://live-11cinema.cdnvideo.ru/11cinema/11cinema/playlist.m3u8"
+     },
+     {
+      "label": "Yuvelirochka",
+      "playerLabel": "Yuvelirochka",
+      "action": "video:https://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8"
+     },
+     {
+      "label": "Leomax 24",
+      "playerLabel": "Leomax 24",
+      "action": "video:https://tvshops.bonus-tv.ru/cdn/shop24/playlist.m3u8"
      }
     ]
    }
