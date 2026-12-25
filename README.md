@@ -1,40 +1,38 @@
 # POZ-ТВ
 
-*A simple TV menu of free Russian and Greek channels for Media Station X on Smart TVs.*
+A simple TV menu of free Russian-language and Greek channels for Smart TVs. It opens inside the [Media Station X](https://msx.benzac.de/info/) app, with no computer and no server of your own.
 
-Ένα απλό μενού με δωρεάν ρωσόφωνα και ελληνικά κανάλια για Smart TV. Ανοίγει μέσα από την εφαρμογή [Media Station X](https://msx.benzac.de/info/), χωρίς υπολογιστή και χωρίς δικό σου server.
+- Channels sorted into categories: news, films and series, kids, music, sport and more
+- A logo and a short description for every channel, with a flag on channels from Russia and Greece
+- What's on now, for channels that have a programme guide, refreshed automatically about once an hour
 
-- Κανάλια χωρισμένα σε κατηγορίες: ειδήσεις, ταινίες και σειρές, παιδικά, μουσική, αθλητικά κ.ά.
-- Λογότυπο και μικρή περιγραφή σε κάθε κανάλι, με σημαία στα κανάλια από τη Ρωσία και την Ελλάδα
-- Τι παίζει τώρα, για όσα κανάλια υπάρχει πρόγραμμα. Ανανεώνεται αυτόματα περίπου κάθε ώρα
+## Set it up on your TV
 
-## Πώς το βάζω στην τηλεόραση
+1. Install **Media Station X** from your TV's app store.
+2. Open it and go to **Settings → Start Parameter → Setup**.
+3. Enter `vlapozidis.github.io` and confirm.
 
-1. Εγκατάστησε το **Media Station X** από το κατάστημα εφαρμογών της τηλεόρασης.
-2. Άνοιξέ το και πήγαινε **Settings → Start Parameter → Setup**.
-3. Γράψε `vlapozidis.github.io` και επιβεβαίωσε.
+After that, just open Media Station X. It has been tested on a Samsung TV.
 
-Από εκεί και πέρα αρκεί να ανοίγεις το Media Station X. Το έχουμε δοκιμάσει σε τηλεόραση Samsung.
+To take a look from a computer, open the [browser preview](https://msx.benzac.de/?start=menu:https://vlapozidis.github.io/poz-tv-ru/menu.json). Some channels may not play in a browser even though they play on a TV.
 
-Για μια ματιά από τον υπολογιστή: [προεπισκόπηση στον browser](https://msx.benzac.de/?start=menu:https://vlapozidis.github.io/poz-tv-ru/menu.json). Κάποια κανάλια ίσως δεν παίζουν στον browser, ενώ παίζουν στην τηλεόραση.
+## What's inside
 
-## Τι έχει μέσα
-
-| Αρχείο | Τι κάνει |
+| File | What it does |
 |---|---|
-| `menu.json` | Οι κατηγορίες και τα κανάλια |
-| `logo/` | Οι εικόνες των καναλιών |
-| `tools/guide.json` | Ποιο κανάλι αντιστοιχεί σε ποιο πρόγραμμα |
-| `tools/now.py` | Προσθέτει στο μενού την τωρινή και την επόμενη εκπομπή |
-| `.github/workflows/now.yml` | Τρέχει το παραπάνω κάθε ώρα και δημοσιεύει τη σελίδα |
+| `menu.json` | The categories and channels |
+| `logo/` | The channel images |
+| `tools/guide.json` | Matches each channel to its programme guide |
+| `tools/now.py` | Adds the current and next programme to the menu |
+| `.github/workflows/now.yml` | Runs the script every hour and publishes the page |
 
-Για να αλλάξει ένα κανάλι, αρκεί μια αλλαγή στο `menu.json`. Η σελίδα δημοσιεύεται ξανά μόνη της.
+To change a channel, edit `menu.json`. The page is published again automatically.
 
-Το repo [`msx`](https://github.com/vlapozidis/msx) είναι η αρχή της διαδρομής: εκεί ψάχνει πρώτα η τηλεόραση, και από εκεί έρχεται εδώ. Αν αλλάξει το όνομα αυτού του repo, πρέπει να διορθωθεί και εκείνο.
+The [`msx`](https://github.com/vlapozidis/msx) repo is the starting point: the TV looks there first and is sent here. If this repo is renamed, that one has to be updated too.
 
-## Καλό είναι να ξέρεις
+## Good to know
 
-- Εδώ δεν υπάρχει βίντεο, μόνο σύνδεσμοι προς streams που βρίσκονται ήδη στο internet. Οι περισσότεροι προέρχονται από το [iptv-org](https://github.com/iptv-org/iptv).
-- Τα κανάλια και τα σήματά τους ανήκουν στους ιδιοκτήτες τους. Αν κάποιο δεν πρέπει να είναι εδώ, άνοιξε ένα [issue](https://github.com/vlapozidis/poz-tv-ru/issues) για να αφαιρεθεί.
-- Τα δωρεάν streams αλλάζουν συχνά, οπότε κάποιο κανάλι μπορεί να σταματήσει ξαφνικά.
-- Το πρόγραμμα έρχεται από το [iptvx.one](https://iptvx.one) και το [epgshare01.online](https://epgshare01.online).
+- There is no video here, only links to streams that are already on the internet. Most of them come from [iptv-org](https://github.com/iptv-org/iptv).
+- The channels and their logos belong to their owners. If something should not be listed, open an [issue](https://github.com/vlapozidis/poz-tv-ru/issues) and it will be removed.
+- Free streams change often, so a channel may stop working without notice.
+- Programme data comes from [iptvx.one](https://iptvx.one) and [epgshare01.online](https://epgshare01.online).
