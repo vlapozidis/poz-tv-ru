@@ -23,189 +23,189 @@
      {
       "title": "Euronews",
       "titleFooter": "Мировые новости",
-      "image": "https://vlapozidis.github.io/msx/logo/n2afb88de4e.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n2afb88de4e.jpg",
       "playerLabel": "Euronews",
       "action": "video:https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8"
      },
      {
       "title": "Москва 24",
       "titleFooter": "Новости Москвы",
-      "image": "https://vlapozidis.github.io/msx/logo/r4476d6da98.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r4476d6da98.jpg",
       "playerLabel": "Москва 24",
       "action": "video:https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58"
      },
      {
       "title": "Дождь",
       "titleFooter": "Независимые новости",
-      "image": "https://vlapozidis.github.io/msx/logo/nc71b1d53eb.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/nc71b1d53eb.jpg",
       "playerLabel": "Дождь",
       "action": "video:https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8"
      },
      {
       "title": "Настоящее Время",
       "titleFooter": "Новости и документальное кино",
-      "image": "https://vlapozidis.github.io/msx/logo/n3e98b60fb1.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n3e98b60fb1.jpg",
       "playerLabel": "Настоящее Время",
       "action": "video:https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/master.m3u8"
      },
      {
       "title": "360° Новости",
       "titleFooter": "Новости Подмосковья",
-      "image": "https://vlapozidis.github.io/msx/logo/r3a673c6894.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r3a673c6894.jpg",
       "playerLabel": "360° Новости",
       "action": "video:https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8"
      },
      {
       "title": "RTVi",
       "titleFooter": "Новости и фильмы",
-      "image": "https://vlapozidis.github.io/msx/logo/n9d0060d356.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n9d0060d356.jpg",
       "playerLabel": "RTVi",
       "action": "video:https://amg17233-amg17233c1-wisptv-us-6409.playouts.now.amagi.tv/playlist.m3u8"
      },
      {
       "title": "Известия",
       "titleFooter": "Новости круглосуточно",
-      "image": "https://vlapozidis.github.io/msx/logo/rc6bd7f8ea2.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc6bd7f8ea2.jpg",
       "playerLabel": "Известия",
       "action": "video:http://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8"
      },
      {
       "title": "Мир 24",
       "titleFooter": "Новости стран СНГ",
-      "image": "https://vlapozidis.github.io/msx/logo/ra43ba0a3e9.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/ra43ba0a3e9.jpg",
       "playerLabel": "Мир 24",
       "action": "video:http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8"
      },
      {
       "title": "РБК",
       "titleFooter": "Деловые новости",
-      "image": "https://vlapozidis.github.io/msx/logo/red969f474e.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/red969f474e.jpg",
       "playerLabel": "РБК",
       "action": "video:http://online-video.rbc.ru/online2/rbctv.m3u8"
      },
      {
       "title": "CGTN",
       "titleFooter": "Новости из Китая",
-      "image": "https://vlapozidis.github.io/msx/logo/na79174af5a.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/na79174af5a.jpg",
       "playerLabel": "CGTN",
       "action": "video:https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8"
      },
      {
       "title": "360°",
       "titleFooter": "Новости и передачи",
-      "image": "https://vlapozidis.github.io/msx/logo/r5ae2b822cd.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r5ae2b822cd.jpg",
       "playerLabel": "360°",
       "action": "video:https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8"
      },
      {
       "title": "Astrahan 24",
       "titleFooter": "Новости",
-      "image": "https://vlapozidis.github.io/msx/logo/r6a05b1c940.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r6a05b1c940.jpg",
       "playerLabel": "Astrahan 24",
       "action": "video:https://streaming.astrakhan.ru/astrakhan24/playlist.m3u8"
      },
      {
       "title": "Channel 9 (Israel)",
       "titleFooter": "Израиль на русском",
-      "image": "https://vlapozidis.github.io/msx/logo/nfa00d22262.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/nfa00d22262.jpg",
       "playerLabel": "Channel 9 (Israel)",
       "action": "video:https://contact.gostreaming.tv/Con-11/index.m3u8"
      },
      {
       "title": "Govorit Moskva",
       "titleFooter": "Новости",
-      "image": "https://vlapozidis.github.io/msx/logo/rf80ff7f9c4.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rf80ff7f9c4.jpg",
       "playerLabel": "Govorit Moskva",
       "action": "video:https://video.govoritmoskva.ru/rufm/index.m3u8"
      },
      {
       "title": "Pervyy Respublikanskiy",
       "titleFooter": "Новости",
-      "image": "https://vlapozidis.github.io/msx/logo/r240567d652.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r240567d652.jpg",
       "playerLabel": "Pervyy Respublikanskiy",
       "action": "video:https://streaming.televizor-24-tochka.ru/live/27.m3u8"
      },
      {
       "title": "Pro Business",
       "titleFooter": "Новости",
-      "image": "https://vlapozidis.github.io/msx/logo/rb05c2abae3.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rb05c2abae3.jpg",
       "playerLabel": "Pro Business",
       "action": "video:https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8"
      },
      {
       "title": "Vesti FM",
       "titleFooter": "Новости",
-      "image": "https://vlapozidis.github.io/msx/logo/r06ea169770.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r06ea169770.jpg",
       "playerLabel": "Vesti FM",
       "action": "video:https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8"
      },
      {
       "title": "Crimea 24",
       "titleFooter": "Новости",
-      "image": "https://vlapozidis.github.io/msx/logo/r9a4212d87e.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r9a4212d87e.jpg",
       "playerLabel": "Crimea 24",
       "action": "video:https://streaming.televizor-24-tochka.ru/live/28.m3u8"
      },
      {
       "title": "DW Russian",
       "titleFooter": "Новости из Германии",
-      "image": "https://vlapozidis.github.io/msx/logo/nc5d896192f.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/nc5d896192f.jpg",
       "playerLabel": "DW Russian",
       "action": "video:https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8"
      },
      {
       "title": "Duma TV",
       "titleFooter": "Новости",
-      "image": "https://vlapozidis.github.io/msx/logo/r27eff51c9c.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r27eff51c9c.jpg",
       "playerLabel": "Duma TV",
       "action": "video:http://185.23.80.23:8080/DumaTV/index.m3u8"
      },
      {
       "title": "Krik-TV",
       "titleFooter": "Новости",
-      "image": "https://vlapozidis.github.io/msx/logo/r6dd3c3ecb1.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r6dd3c3ecb1.jpg",
       "playerLabel": "Krik-TV",
       "action": "video:http://cdn-01.bonus-tv.ru/kriktv_edge/playlist.m3u8"
      },
      {
       "title": "Novorossiya TV",
       "titleFooter": "Новости",
-      "image": "https://vlapozidis.github.io/msx/logo/r3c1fe382ff.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r3c1fe382ff.jpg",
       "playerLabel": "Novorossiya TV",
       "action": "video:http://31.131.139.253:9002/novoros/index.m3u8"
      },
      {
       "title": "Oplot TV",
       "titleFooter": "Новости",
-      "image": "https://vlapozidis.github.io/msx/logo/rba84143e4d.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rba84143e4d.jpg",
       "playerLabel": "Oplot TV",
       "action": "video:http://31.131.139.253:9002/oplot_hd/index.m3u8"
      },
      {
       "title": "Oplot TV Khartsyzsk",
       "titleFooter": "Новости",
-      "image": "https://vlapozidis.github.io/msx/logo/rba84143e4d.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rba84143e4d.jpg",
       "playerLabel": "Oplot TV Khartsyzsk",
       "action": "video:http://31.131.141.195:8000/play/a006/index.m3u8"
      },
      {
       "title": "Sochi24",
       "titleFooter": "Новости",
-      "image": "https://vlapozidis.github.io/msx/logo/r50795408c0.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r50795408c0.jpg",
       "playerLabel": "Sochi24",
       "action": "video:http://serv30.vintera.tv:8081/sochi/sochi24_tv/playlist.m3u8"
      },
      {
       "title": "Tolk",
       "titleFooter": "Новости",
-      "image": "https://vlapozidis.github.io/msx/logo/r9ba0efbac3.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r9ba0efbac3.jpg",
       "playerLabel": "Tolk",
       "action": "video:http://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8"
      },
      {
       "title": "RTVi 2",
       "titleFooter": "Новости",
-      "image": "https://vlapozidis.github.io/msx/logo/r00dae80a6f.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r00dae80a6f.jpg",
       "playerLabel": "RTVi 2",
       "action": "video:https://shift03.isp.bg/RTVi/index.m3u8"
      }
@@ -230,147 +230,147 @@
      {
       "title": "Первый канал",
       "titleFooter": "Новости, шоу, сериалы",
-      "image": "https://vlapozidis.github.io/msx/logo/rf795a400c3.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rf795a400c3.jpg",
       "playerLabel": "Первый канал",
       "action": "video:https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0_v5.m3u8"
      },
      {
       "title": "Россия 1",
       "titleFooter": "Новости, шоу, сериалы",
-      "image": "https://vlapozidis.github.io/msx/logo/rc2620ff590.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
       "playerLabel": "Россия 1",
       "action": "video:https://stream.smotrim.ru/hls2/russia1_plus1/playlist_5.m3u8"
      },
      {
       "title": "НТВ",
       "titleFooter": "Новости и детективы",
-      "image": "https://vlapozidis.github.io/msx/logo/r99def25f25.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r99def25f25.jpg",
       "playerLabel": "НТВ",
       "action": "video:https://cdn.ntv.ru/ntv1/playlist.m3u8"
      },
      {
       "title": "ТВ Центр",
       "titleFooter": "Новости, кино, сериалы",
-      "image": "https://vlapozidis.github.io/msx/logo/r521fec02db.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r521fec02db.jpg",
       "playerLabel": "ТВ Центр",
       "action": "video:https://fs.uplink.kz/tvc/mono.m3u8?token=onlinetv"
      },
      {
       "title": "Звезда",
       "titleFooter": "Военное кино и история",
-      "image": "https://vlapozidis.github.io/msx/logo/r3e1e1eda4a.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r3e1e1eda4a.jpg",
       "playerLabel": "Звезда",
       "action": "video:https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8"
      },
      {
       "title": "Пятница",
       "titleFooter": "Путешествия и шоу",
-      "image": "https://vlapozidis.github.io/msx/logo/r86fa92a2d0.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r86fa92a2d0.jpg",
       "playerLabel": "Пятница",
       "action": "video:https://vod.tuva.ru/friday/index.m3u8"
      },
      {
       "title": "Суббота",
       "titleFooter": "Развлекательные шоу",
-      "image": "https://vlapozidis.github.io/msx/logo/r9b2da97263.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r9b2da97263.jpg",
       "playerLabel": "Суббота",
       "action": "video:https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=2066519758&s=dmUf6BUQzDBTwtQOseAfog&scheme=https"
      },
      {
       "title": "Ю",
       "titleFooter": "Шоу для женщин",
-      "image": "https://vlapozidis.github.io/msx/logo/rf1f4bc6287.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rf1f4bc6287.jpg",
       "playerLabel": "Ю",
       "action": "video:https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=2066519758&s=9cPc1rCGu6M932eqrifRhQ&scheme=https"
      },
      {
       "title": "РТР-Планета",
       "titleFooter": "Россия 1 за рубежом",
-      "image": "https://vlapozidis.github.io/msx/logo/ra2fd4d6863.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/ra2fd4d6863.jpg",
       "playerLabel": "РТР-Планета",
       "action": "video:https://stream.smotrim.ru/hls/planeta_rtr_euro/playlist.m3u8?entity=channel&id=510&sign=5c0ac65d75140fac2fd938d77c92138d"
      },
      {
       "title": "Мир",
       "titleFooter": "Сериалы и передачи СНГ",
-      "image": "https://vlapozidis.github.io/msx/logo/r3d9025b851.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r3d9025b851.jpg",
       "playerLabel": "Мир",
       "action": "video:http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8"
      },
      {
       "title": "Прима",
       "titleFooter": "Красноярск",
-      "image": "https://vlapozidis.github.io/msx/logo/r8d8bb68fe7.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r8d8bb68fe7.jpg",
       "playerLabel": "Прима",
       "action": "video:https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Prima/hls/index.m3u8"
      },
      {
       "title": "Доверие",
       "titleFooter": "Канал для старшего поколения",
-      "image": "https://vlapozidis.github.io/msx/logo/r3a8d2bface.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r3a8d2bface.jpg",
       "playerLabel": "Доверие",
       "action": "video:https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8"
      },
      {
       "title": "NTV Vitrina",
       "titleFooter": "Общий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r1ba6074cbd.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r1ba6074cbd.jpg",
       "playerLabel": "NTV Vitrina",
       "action": "video:https://cdn.ntv.ru/vitrina/index.m3u8"
      },
      {
       "title": "RTR-Planeta",
       "titleFooter": "Общий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/ra2fd4d6863.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/ra2fd4d6863.jpg",
       "playerLabel": "RTR-Planeta",
       "action": "video:https://stream.smotrim.ru/hls/planeta_rtr_sng/playlist.m3u8?entity=channel&id=512&sign=2abaa592de074d65809a10b6bacc4410"
      },
      {
       "title": "Vmeste-RF",
       "titleFooter": "Общий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r38d447b4a6.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r38d447b4a6.jpg",
       "playerLabel": "Vmeste-RF",
       "action": "video:https://qcpdqumitwf.a.trbcdn.net/livemastersrt/pr4mw_lvie-vmesterf-srt.smil/playlist.m3u8"
      },
      {
       "title": "OSN",
       "titleFooter": "Общий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r42e87c576d.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r42e87c576d.jpg",
       "playerLabel": "OSN",
       "action": "video:http://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8"
      },
      {
       "title": "Russia-1",
       "titleFooter": "Общий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/rc2620ff590.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
       "playerLabel": "Russia-1",
       "action": "video:http://edge02.cdn.omxx.net/live/ru/ru/unit/rossiya_1_hd/index.m3u8"
      },
      {
       "title": "Tvoe TV",
       "titleFooter": "Общий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/ra891a65ae6.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/ra891a65ae6.jpg",
       "playerLabel": "Tvoe TV",
       "action": "video:http://tvoetv.space:8080/tvoetv/index.m3u8"
      },
      {
       "title": "Zvezda Plus HD",
       "titleFooter": "Общий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r25b0384552.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r25b0384552.jpg",
       "playerLabel": "Zvezda Plus HD",
       "action": "video:http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8"
      },
      {
       "title": "Channel 5 International",
       "titleFooter": "Общий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r74f516d826.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r74f516d826.jpg",
       "playerLabel": "Channel 5 International",
       "action": "video:https://cdn4.skygo.mn/live/disk1/Channel_5/HLSv3-FTA/Channel_5.m3u8"
      },
      {
       "title": "NTV (Russia) HD",
       "titleFooter": "Общий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r99def25f25.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r99def25f25.jpg",
       "playerLabel": "NTV (Russia) HD",
       "action": "video:https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?e=2077050299&s=HSWg81JrQ3OqmwuWkEIDAQ&scheme=https"
      }
@@ -395,140 +395,140 @@
      {
       "title": "НТВ Сериал",
       "titleFooter": "Сериалы НТВ",
-      "image": "https://vlapozidis.github.io/msx/logo/r61e837ac7e.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r61e837ac7e.jpg",
       "playerLabel": "НТВ Сериал",
       "action": "video:https://cdn.ntv.ru/th_serial/playlist.m3u8"
      },
      {
       "title": "5 минут тишины",
       "titleFooter": "Сериал о спасателях",
-      "image": "https://vlapozidis.github.io/msx/logo/ra7914aab20.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/ra7914aab20.jpg",
       "playerLabel": "5 минут тишины",
       "action": "video:https://cdn-dvr.ntv.ru/5_minut_tishiny/index.m3u8"
      },
      {
       "title": "Балабол",
       "titleFooter": "Детективный сериал",
-      "image": "https://vlapozidis.github.io/msx/logo/r0b558ef81a.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r0b558ef81a.jpg",
       "playerLabel": "Балабол",
       "action": "video:https://cdn-dvr.ntv.ru/Balabol/index.m3u8"
      },
      {
       "title": "Невский",
       "titleFooter": "Детективный сериал",
-      "image": "https://vlapozidis.github.io/msx/logo/ra91b1398f9.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/ra91b1398f9.jpg",
       "playerLabel": "Невский",
       "action": "video:https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8"
      },
      {
       "title": "Первый отдел",
       "titleFooter": "Детективный сериал",
-      "image": "https://vlapozidis.github.io/msx/logo/ra74f60789d.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/ra74f60789d.jpg",
       "playerLabel": "Первый отдел",
       "action": "video:https://cdn-dvr.ntv.ru/Perviy_otdel/index.m3u8"
      },
      {
       "title": "Пёс",
       "titleFooter": "Детективный сериал",
-      "image": "https://vlapozidis.github.io/msx/logo/r06253f7d70.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r06253f7d70.jpg",
       "playerLabel": "Пёс",
       "action": "video:https://cdn-dvr.ntv.ru/Pes/index.m3u8"
      },
      {
       "title": "Шеф",
       "titleFooter": "Детективный сериал",
-      "image": "https://vlapozidis.github.io/msx/logo/r0f377a885e.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r0f377a885e.jpg",
       "playerLabel": "Шеф",
       "action": "video:https://cdn-dvr.ntv.ru/Shef/index.m3u8"
      },
      {
       "title": "Скорая помощь",
       "titleFooter": "Сериал о врачах",
-      "image": "https://vlapozidis.github.io/msx/logo/rf1dd822fb0.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rf1dd822fb0.jpg",
       "playerLabel": "Скорая помощь",
       "action": "video:https://cdn-dvr.ntv.ru/Skoraja_pomosh/index.m3u8"
      },
      {
       "title": "Хорошее кино",
       "titleFooter": "Фильмы",
-      "image": "https://vlapozidis.github.io/msx/logo/r0ecf666e02.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r0ecf666e02.jpg",
       "playerLabel": "Хорошее кино",
       "action": "video:https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8"
      },
      {
       "title": "Классика",
       "titleFooter": "Советская классика",
-      "image": "https://vlapozidis.github.io/msx/logo/r2c19bf529a.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r2c19bf529a.jpg",
       "playerLabel": "Классика",
       "action": "video:https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8"
      },
      {
       "title": "Киностудия Горького",
       "titleFooter": "Советское кино",
-      "image": "https://vlapozidis.github.io/msx/logo/r02193c6018.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r02193c6018.jpg",
       "playerLabel": "Киностудия Горького",
       "action": "video:https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8"
      },
      {
       "title": "Про любовь",
       "titleFooter": "Мелодрамы",
-      "image": "https://vlapozidis.github.io/msx/logo/rc1be3f6538.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc1be3f6538.jpg",
       "playerLabel": "Про любовь",
       "action": "video:https://stream.smotrim.ru/hls2/fasttv01/playlist_2.m3u8"
      },
      {
       "title": "Мужское",
       "titleFooter": "Боевики и сериалы",
-      "image": "https://vlapozidis.github.io/msx/logo/re7f26e4b5c.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re7f26e4b5c.jpg",
       "playerLabel": "Мужское",
       "action": "video:https://stream.smotrim.ru/hls2/fasttv02/playlist_3.m3u8"
      },
      {
       "title": "Сериалы",
       "titleFooter": "Сериалы круглосуточно",
-      "image": "https://vlapozidis.github.io/msx/logo/re839c09432.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re839c09432.jpg",
       "playerLabel": "Сериалы",
       "action": "video:https://stream.smotrim.ru/hls3/fasttv10/playlist_1.m3u8"
      },
      {
       "title": "City Eden KinoMistika",
       "titleFooter": "Фильмы",
-      "image": "https://vlapozidis.github.io/msx/logo/readb5ba32c.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/readb5ba32c.jpg",
       "playerLabel": "City Eden KinoMistika",
       "action": "video:https://cityeden.catcast.tv/content/40783/index.m3u8"
      },
      {
       "title": "Patefona TV",
       "titleFooter": "Фильмы",
-      "image": "https://vlapozidis.github.io/msx/logo/nca988f0416.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/nca988f0416.jpg",
       "playerLabel": "Patefona TV",
       "action": "video:https://tv.patefona.com/tv/live.m3u8"
      },
      {
       "title": "City Eden KinoAction",
       "titleFooter": "Боевики",
-      "image": "https://vlapozidis.github.io/msx/logo/rd711f232ed.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rd711f232ed.jpg",
       "playerLabel": "City Eden KinoAction",
       "action": "video:https://cityeden.catcast.tv/content/41333/index.m3u8"
      },
      {
       "title": "Smotrim Chestnyy Detek…",
       "titleFooter": "Криминал",
-      "image": "https://vlapozidis.github.io/msx/logo/r13b28e8b3c.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r13b28e8b3c.jpg",
       "playerLabel": "Smotrim Chestnyy Detektiv",
       "action": "video:https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8"
      },
      {
       "title": "Kino 1",
       "titleFooter": "Фильмы",
-      "image": "https://vlapozidis.github.io/msx/logo/r7bd80e04d1.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r7bd80e04d1.jpg",
       "playerLabel": "Kino 1",
       "action": "video:http://kino-1.catcast.tv/content/38617/index.m3u8"
      },
      {
       "title": "Tvoye TV Yumor",
       "titleFooter": "Комедии",
-      "image": "https://vlapozidis.github.io/msx/logo/rd082084205.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rd082084205.jpg",
       "playerLabel": "Tvoye TV Yumor",
       "action": "video:http://tvoetv.space:8080/tvoetv_humor/index.m3u8"
      }
@@ -553,35 +553,35 @@
      {
       "title": "Карусель",
       "titleFooter": "Мультфильмы и передачи",
-      "image": "https://vlapozidis.github.io/msx/logo/rcdc43b03cc.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rcdc43b03cc.jpg",
       "playerLabel": "Карусель",
       "action": "video:https://stream.russian-tv.com/stream?channel=karusel"
      },
      {
       "title": "Детское",
       "titleFooter": "Детские передачи",
-      "image": "https://vlapozidis.github.io/msx/logo/rd107840e8a.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rd107840e8a.jpg",
       "playerLabel": "Детское",
       "action": "video:https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8"
      },
      {
       "title": "Смайлик",
       "titleFooter": "Мультфильмы",
-      "image": "https://vlapozidis.github.io/msx/logo/r9a3152adf0.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r9a3152adf0.jpg",
       "playerLabel": "Смайлик",
       "action": "video:https://5d23269b3ec0c.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/playlist.m3u8"
      },
      {
       "title": "Cartoon Classics",
       "titleFooter": "Для детей",
-      "image": "https://vlapozidis.github.io/msx/logo/r66318f5328.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r66318f5328.jpg",
       "playerLabel": "Cartoon Classics",
       "action": "video:http://88.218.242.237:8001/Cartoon_Classics"
      },
      {
       "title": "Tooku",
       "titleFooter": "Для детей",
-      "image": "https://vlapozidis.github.io/msx/logo/rc2f3d19469.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2f3d19469.jpg",
       "playerLabel": "Tooku",
       "action": "video:http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8"
      }
@@ -606,77 +606,77 @@
      {
       "title": "Страна FM",
       "titleFooter": "Музыка",
-      "image": "https://vlapozidis.github.io/msx/logo/r561da911a6.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r561da911a6.jpg",
       "playerLabel": "Страна FM",
       "action": "video:https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8"
      },
      {
       "title": "Музыка кино",
       "titleFooter": "Музыка",
-      "image": "https://vlapozidis.github.io/msx/logo/r2d4f8e4c7d.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r2d4f8e4c7d.jpg",
       "playerLabel": "Музыка кино",
       "action": "video:https://kino-1.catcast.tv/content/37739/index.m3u8"
      },
      {
       "title": "VIVA",
       "titleFooter": "Музыка",
-      "image": "https://vlapozidis.github.io/msx/logo/r233b665089.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r233b665089.jpg",
       "playerLabel": "VIVA",
       "action": "video:https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8"
      },
      {
       "title": "Maidan",
       "titleFooter": "Музыка",
-      "image": "https://vlapozidis.github.io/msx/logo/r389f48d3f5.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r389f48d3f5.jpg",
       "playerLabel": "Maidan",
       "action": "video:https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8"
      },
      {
       "title": "Muzyka 1",
       "titleFooter": "Музыка",
-      "image": "https://vlapozidis.github.io/msx/logo/r38f5531e4c.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r38f5531e4c.jpg",
       "playerLabel": "Muzyka 1",
       "action": "video:https://kino-1.catcast.tv/content/37745/index.m3u8"
      },
      {
       "title": "BRIDGE",
       "titleFooter": "Клипы",
-      "image": "https://vlapozidis.github.io/msx/logo/r2ea2dc8bfd.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r2ea2dc8bfd.jpg",
       "playerLabel": "BRIDGE",
       "action": "video:http://178.134.1.158:8081/BRIDGE/index.m3u8"
      },
      {
       "title": "BRIDGE Rock",
       "titleFooter": "Рок-клипы",
-      "image": "https://vlapozidis.github.io/msx/logo/r8f4ccd8291.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r8f4ccd8291.jpg",
       "playerLabel": "BRIDGE Rock",
       "action": "video:http://178.134.1.158:8081/BRIDGEROCK/index.m3u8"
      },
      {
       "title": "FON Music",
       "titleFooter": "Музыка",
-      "image": "https://vlapozidis.github.io/msx/logo/raee4541016.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/raee4541016.jpg",
       "playerLabel": "FON Music",
       "action": "video:http://185.121.1.163:8083/THTMusic/index.m3u8"
      },
      {
       "title": "Shanson TV SD",
       "titleFooter": "Шансон",
-      "image": "https://vlapozidis.github.io/msx/logo/r69a3ad83bd.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r69a3ad83bd.jpg",
       "playerLabel": "Shanson TV SD",
       "action": "video:http://catchup.videoline.ru/shanson/index.m3u8"
      },
      {
       "title": "RU.TV",
       "titleFooter": "Русские клипы",
-      "image": "https://vlapozidis.github.io/msx/logo/r1999bdfeb1.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r1999bdfeb1.jpg",
       "playerLabel": "RU.TV",
       "action": "video:https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https"
      },
      {
       "title": "DanceHits80",
       "titleFooter": "Танцевальные хиты 80-х",
-      "image": "https://vlapozidis.github.io/msx/logo/r7a6698382c.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r7a6698382c.jpg",
       "playerLabel": "DanceHits80",
       "action": "video:http://dancehits80.denvs.ru:8080/index.m3u8"
      }
@@ -701,35 +701,35 @@
      {
       "title": "Спортивный",
       "titleFooter": "Спортивный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/rf2bf2f968a.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rf2bf2f968a.jpg",
       "playerLabel": "Спортивный",
       "action": "video:https://live-3.otcnet.ru/sportivny/index.m3u8"
      },
      {
       "title": "Волейбол",
       "titleFooter": "Чемпионат России",
-      "image": "https://vlapozidis.github.io/msx/logo/r7c81d847b6.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r7c81d847b6.jpg",
       "playerLabel": "Волейбол",
       "action": "video:https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8"
      },
      {
       "title": "MMA-TV",
       "titleFooter": "Бои без правил",
-      "image": "https://vlapozidis.github.io/msx/logo/r43e1780e2c.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r43e1780e2c.jpg",
       "playerLabel": "MMA-TV",
       "action": "video:https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8"
      },
      {
       "title": "FON TV",
       "titleFooter": "Спортивные передачи",
-      "image": "https://vlapozidis.github.io/msx/logo/rb089821138.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rb089821138.jpg",
       "playerLabel": "FON TV",
       "action": "video:https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8"
      },
      {
       "title": "Астрахань Спорт",
       "titleFooter": "Местный спорт",
-      "image": "https://vlapozidis.github.io/msx/logo/r9a99ab7230.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r9a99ab7230.jpg",
       "playerLabel": "Астрахань Спорт",
       "action": "video:https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8"
      }
@@ -754,49 +754,49 @@
      {
       "title": "Klukva TV",
       "titleFooter": "Развлечения",
-      "image": "https://vlapozidis.github.io/msx/logo/rf7ba9e150d.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rf7ba9e150d.jpg",
       "playerLabel": "Klukva TV",
       "action": "video:https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8"
      },
      {
       "title": "NTV Style",
       "titleFooter": "Развлечения",
-      "image": "https://vlapozidis.github.io/msx/logo/r92d4b73d3e.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r92d4b73d3e.jpg",
       "playerLabel": "NTV Style",
       "action": "video:https://cdn.ntv.ru/th_style/playlist.m3u8"
      },
      {
       "title": "OTV-Prim",
       "titleFooter": "Развлечения",
-      "image": "https://vlapozidis.github.io/msx/logo/r156def011f.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r156def011f.jpg",
       "playerLabel": "OTV-Prim",
       "action": "video:https://jz2lo90hnpy.a.trbcdn.net/livemaster/yo8gr_live-5gorrrfpouq.smil/playlist.m3u8"
      },
      {
       "title": "Otkritiy mir. Zdorove",
       "titleFooter": "Развлечения",
-      "image": "https://vlapozidis.github.io/msx/logo/rd23db99274.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rd23db99274.jpg",
       "playerLabel": "Otkritiy mir. Zdorove",
       "action": "video:https://v4.proofix.ru/0mir/index.m3u8"
      },
      {
       "title": "Smotrim 100% Prazdnik",
       "titleFooter": "Развлечения",
-      "image": "https://vlapozidis.github.io/msx/logo/r85529f5be9.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r85529f5be9.jpg",
       "playerLabel": "Smotrim 100% Prazdnik",
       "action": "video:https://stream.smotrim.ru/hls2/fasttv04/playlist_3.m3u8"
      },
      {
       "title": "Smotrim 100% Talk-show",
       "titleFooter": "Развлечения",
-      "image": "https://vlapozidis.github.io/msx/logo/rba4a665e05.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rba4a665e05.jpg",
       "playerLabel": "Smotrim 100% Talk-show",
       "action": "video:https://stream.smotrim.ru/hls2/fasttv09/playlist_3.m3u8"
      },
      {
       "title": "Smotrim 100% k 1",
       "titleFooter": "Развлечения",
-      "image": "https://vlapozidis.github.io/msx/logo/r2ae30e9220.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r2ae30e9220.jpg",
       "playerLabel": "Smotrim 100% k 1",
       "action": "video:https://stream.smotrim.ru/hls2/fasttv08/playlist_2.m3u8"
      }
@@ -821,63 +821,63 @@
      {
       "title": "Ministerstvo idey",
       "titleFooter": "Познавательный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/rfe45e01881.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rfe45e01881.jpg",
       "playerLabel": "Ministerstvo idey",
       "action": "video:https://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8"
      },
      {
       "title": "RT Documentary Russian",
       "titleFooter": "Познавательный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r3135c2bbe3.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r3135c2bbe3.jpg",
       "playerLabel": "RT Documentary Russian",
       "action": "video:https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8"
      },
      {
       "title": "Smotrim 100% Fakty",
       "titleFooter": "Познавательный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/rd990a6628b.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rd990a6628b.jpg",
       "playerLabel": "Smotrim 100% Fakty",
       "action": "video:https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8"
      },
      {
       "title": "The Explorers",
       "titleFooter": "Познавательный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r5105d6a998.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r5105d6a998.jpg",
       "playerLabel": "The Explorers",
       "action": "video:https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8"
      },
      {
       "title": "ART",
       "titleFooter": "Познавательный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r0775223723.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r0775223723.jpg",
       "playerLabel": "ART",
       "action": "video:http://89.104.114.24:8080/art/index.m3u8"
      },
      {
       "title": "Russia-K HD",
       "titleFooter": "Познавательный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/rb367b6c9aa.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rb367b6c9aa.jpg",
       "playerLabel": "Russia-K HD",
       "action": "video:https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8"
      },
      {
       "title": "Мужской",
       "titleFooter": "Канал для мужчин",
-      "image": "https://vlapozidis.github.io/msx/logo/r1137a9534d.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r1137a9534d.jpg",
       "playerLabel": "Мужской",
       "action": "video:https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8"
      },
      {
       "title": "Наша тема",
       "titleFooter": "Путешествия и природа",
-      "image": "https://vlapozidis.github.io/msx/logo/rafd8b391c5.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rafd8b391c5.jpg",
       "playerLabel": "Наша тема",
       "action": "video:https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8"
      },
      {
       "title": "Конгресс ТВ",
       "titleFooter": "Конференции и лекции",
-      "image": "https://vlapozidis.github.io/msx/logo/rd67032bb0c.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rd67032bb0c.jpg",
       "playerLabel": "Конгресс ТВ",
       "action": "video:https://live-3.otcnet.ru/congresstv/index.m3u8"
      }
@@ -902,504 +902,504 @@
      {
       "title": "86",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/rdb61fb7679.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rdb61fb7679.jpg",
       "playerLabel": "86",
       "action": "video:https://sitv.ru/hls/s86.m3u8"
      },
      {
       "title": "Abaza TV",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r2109d9593c.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r2109d9593c.jpg",
       "playerLabel": "Abaza TV",
       "action": "video:https://public.apsny.camera/tv_abaza_tv_to_site/index.m3u8"
      },
      {
       "title": "Arkhyz 24",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r3f42392a6d.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r3f42392a6d.jpg",
       "playerLabel": "Arkhyz 24",
       "action": "video:https://live.mediacdn.ru/sr1/arhis24/playlist.m3u8"
      },
      {
       "title": "Arktika 24",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r2d6952af8a.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r2d6952af8a.jpg",
       "playerLabel": "Arktika 24",
       "action": "video:https://live-gtrk.smotrim.ru/vgtrk/arhangelsk/arktika24-hd/index.m3u8"
      },
      {
       "title": "Bashkortostan 24",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r3260754e55.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r3260754e55.jpg",
       "playerLabel": "Bashkortostan 24",
       "action": "video:https://live-gtrk.smotrim.ru/vgtrk/ufa/bashkortostan24-hd/index.m3u8"
      },
      {
       "title": "Belgorod 24",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r65e2a4fdac.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r65e2a4fdac.jpg",
       "playerLabel": "Belgorod 24",
       "action": "video:https://belnovosti.cdn.easyhoster.ru:8443/stream.m3u8"
      },
      {
       "title": "Channel 12",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r2b978ab5c5.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r2b978ab5c5.jpg",
       "playerLabel": "Channel 12",
       "action": "video:https://12channel.bonus-tv.ru/cdn/12channel/playlist.m3u8"
      },
      {
       "title": "Dagestan",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r52222cb04d.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r52222cb04d.jpg",
       "playerLabel": "Dagestan",
       "action": "video:https://dagestan.mediacdn.ru/cdn/dagestan/playlist.m3u8"
      },
      {
       "title": "Eurasia",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/rc5d8cf6649.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc5d8cf6649.jpg",
       "playerLabel": "Eurasia",
       "action": "video:https://infochh.trkeurasia.ru/hlsinfoch/infochhd.m3u8"
      },
      {
       "title": "Ingushetia",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r83137c7b33.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r83137c7b33.jpg",
       "playerLabel": "Ingushetia",
       "action": "video:https://ingushetia.mediacdn.ru/cdn/ingushetia/playlist.m3u8"
      },
      {
       "title": "Istoki",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r31cfe32152.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r31cfe32152.jpg",
       "playerLabel": "Istoki",
       "action": "video:https://istoki.tv/live/stream1/playlist.m3u8"
      },
      {
       "title": "Kavkaz 24",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r41d64295c5.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r41d64295c5.jpg",
       "playerLabel": "Kavkaz 24",
       "action": "video:https://live-gtrk.smotrim.ru/vgtrk/stavropol/kavkaz24-hd/index.m3u8"
      },
      {
       "title": "Kuraj-TV",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/rbe06106193.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rbe06106193.jpg",
       "playerLabel": "Kuraj-TV",
       "action": "video:https://bsttv.bonus-tv.ru/cdn/kurai/playlist.m3u8"
      },
      {
       "title": "NST",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/rd0bfeaecd7.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rd0bfeaecd7.jpg",
       "playerLabel": "NST",
       "action": "video:https://vod.tuva.ru/nst/index.m3u8"
      },
      {
       "title": "NTM",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/rf532807642.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rf532807642.jpg",
       "playerLabel": "NTM",
       "action": "video:https://live-ntm13.cdnvideo.ru/ntm13/smil:ntm13.smil/playlist.m3u8"
      },
      {
       "title": "NTS",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r385547e3f5.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r385547e3f5.jpg",
       "playerLabel": "NTS",
       "action": "video:https://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/playlist.m3u8"
      },
      {
       "title": "NTV Law",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r2f1e2a7d75.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r2f1e2a7d75.jpg",
       "playerLabel": "NTV Law",
       "action": "video:https://cdn.ntv.ru/th_pravo/playlist.m3u8"
      },
      {
       "title": "NVK Sakha",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/rd78b400b9c.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rd78b400b9c.jpg",
       "playerLabel": "NVK Sakha",
       "action": "video:https://live-saha.cdnvideo.ru/saha/saha/playlist.m3u8"
      },
      {
       "title": "Nika TV",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r002ec12e1d.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r002ec12e1d.jpg",
       "playerLabel": "Nika TV",
       "action": "video:https://live-nikatv.cdnvideo.ru/nikatv/nikatv.sdp/playlist.m3u8"
      },
      {
       "title": "Prodvizhenie",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r3f5249ca1a.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r3f5249ca1a.jpg",
       "playerLabel": "Prodvizhenie",
       "action": "video:https://streaming.astrakhan.ru/proastrakhanhd/index.m3u8"
      },
      {
       "title": "Radio 1 (Russia)",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r07345c6585.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r07345c6585.jpg",
       "playerLabel": "Radio 1 (Russia)",
       "action": "video:https://stream.radio1.ru/memfs/49dee7fe-77ba-4e6b-8cdc-fa840535b242.m3u8"
      },
      {
       "title": "Radio Rossii",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/rbf1b78de4d.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rbf1b78de4d.jpg",
       "playerLabel": "Radio Rossii",
       "action": "video:https://stream.smotrim.ru/hls2/radio_rus/playlist_4.m3u8"
      },
      {
       "title": "S1",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r372c057685.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r372c057685.jpg",
       "playerLabel": "S1",
       "action": "video:https://sitv.ru/hls/stv.m3u8"
      },
      {
       "title": "Salyam",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r18e2dbb9c3.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r18e2dbb9c3.jpg",
       "playerLabel": "Salyam",
       "action": "video:https://bsttv.bonus-tv.ru/cdn/salyam/playlist.m3u8"
      },
      {
       "title": "Samara 24",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r7d080a3f15.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r7d080a3f15.jpg",
       "playerLabel": "Samara 24",
       "action": "video:https://live-gtrk.smotrim.ru/vgtrk/samara/samara24-hd/index.m3u8"
      },
      {
       "title": "Samara-GIS",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/rbbbc8afe5d.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rbbbc8afe5d.jpg",
       "playerLabel": "Samara-GIS",
       "action": "video:https://tv.samaragis.ru/new/new/tracks-v1a1/mono.m3u8"
      },
      {
       "title": "Sankt-Peterburg HD",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r61cd21102d.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r61cd21102d.jpg",
       "playerLabel": "Sankt-Peterburg HD",
       "action": "video:https://stream.smotrim.ru/hls2/ext_spbtv/playlist_5.m3u8"
      },
      {
       "title": "Sever",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/re7ab10b26f.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re7ab10b26f.jpg",
       "playerLabel": "Sever",
       "action": "video:https://2vko9pchwon.a.trbcdn.net/livemaster/8ilgc_cw63ucn03p.smil/playlist.m3u8"
      },
      {
       "title": "Sibir 24",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r32028afceb.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r32028afceb.jpg",
       "playerLabel": "Sibir 24",
       "action": "video:https://live-gtrk.smotrim.ru/vgtrk/novosibirsk/sibir24-hd/index.m3u8"
      },
      {
       "title": "Sibir 24 KYA",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r32028afceb.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r32028afceb.jpg",
       "playerLabel": "Sibir 24 KYA",
       "action": "video:https://live-gtrk.smotrim.ru/vgtrk/krasnoyarsk/sibir24-hd/index.m3u8"
      },
      {
       "title": "Surgut 24",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r4ab69833c2.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r4ab69833c2.jpg",
       "playerLabel": "Surgut 24",
       "action": "video:https://sitv.ru/vgtrk/stv.m3u8"
      },
      {
       "title": "Svoyo TV",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r6d26edb209.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r6d26edb209.jpg",
       "playerLabel": "Svoyo TV",
       "action": "video:https://svoetv.mediacdn.ru/cdn/svoetv/playlist.m3u8"
      },
      {
       "title": "TNV-Planet",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r9b4a9252aa.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r9b4a9252aa.jpg",
       "playerLabel": "TNV-Planet",
       "action": "video:https://planeta.mediacdn.ru/cdn/tnvplanet/playlist.m3u8"
      },
      {
       "title": "TNV-Tatarstan",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/rdd8333129a.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rdd8333129a.jpg",
       "playerLabel": "TNV-Tatarstan",
       "action": "video:https://user91229.clients-cdnnow.ru/hls/user91229_1.m3u8"
      },
      {
       "title": "Telekanal Krasnodar",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r920dc7386e.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r920dc7386e.jpg",
       "playerLabel": "Telekanal Krasnodar",
       "action": "video:https://live-tvkrasnodar.cdnvideo.ru/tvkrasnodar/tvkrasnodar.sdp/playlist.m3u8"
      },
      {
       "title": "Ugra-TV",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/rccfb7d32bf.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rccfb7d32bf.jpg",
       "playerLabel": "Ugra-TV",
       "action": "video:https://live-ugratv.cdnvideo.ru/ugratv/ugratv/playlist.m3u8"
      },
      {
       "title": "Unknown Russia",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r83bee11698.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r83bee11698.jpg",
       "playerLabel": "Unknown Russia",
       "action": "video:https://cdn.ntv.ru/unknown_russia/playlist.m3u8"
      },
      {
       "title": "Ural 24",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r97facb1cfb.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r97facb1cfb.jpg",
       "playerLabel": "Ural 24",
       "action": "video:https://live-gtrk.smotrim.ru/vgtrk/chelyabinsk/ural24-hd/index.m3u8"
      },
      {
       "title": "Volgograd 24",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r11aeb543b7.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r11aeb543b7.jpg",
       "playerLabel": "Volgograd 24",
       "action": "video:https://live-gtrk.smotrim.ru/vgtrk/volgograd/volgograd24-hd/index.m3u8"
      },
      {
       "title": "Vostok 24",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r22cf434b08.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r22cf434b08.jpg",
       "playerLabel": "Vostok 24",
       "action": "video:https://live-gtrk.smotrim.ru/vgtrk/vladivostok/vostok24-hd/index.m3u8"
      },
      {
       "title": "Zapad 24",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/rc5ba2db591.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc5ba2db591.jpg",
       "playerLabel": "Zapad 24",
       "action": "video:https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/zapad24-hd/index.m3u8"
      },
      {
       "title": "Astrahan.Ru TV",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r1dfde4d19f.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r1dfde4d19f.jpg",
       "playerLabel": "Astrahan.Ru TV",
       "action": "video:https://streaming.astrakhan.ru/astrakhanrulivehd/playlist.m3u8"
      },
      {
       "title": "Groznyj",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r1b9229693d.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r1b9229693d.jpg",
       "playerLabel": "Groznyj",
       "action": "video:https://balancer.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/720-3.m3u8"
      },
      {
       "title": "Nizhniy Novgorod 24",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r98c7803ed3.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r98c7803ed3.jpg",
       "playerLabel": "Nizhniy Novgorod 24",
       "action": "video:https://live-gtrk.smotrim.ru/vgtrk/nigniynovgorod/nigniynovgorod24-hd/index.m3u8"
      },
      {
       "title": "Tavriya",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r8c002f54c6.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r8c002f54c6.jpg",
       "playerLabel": "Tavriya",
       "action": "video:https://streaming.televizor-24-tochka.ru/live/24.m3u8"
      },
      {
       "title": "Telplus",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/re7208ac2e7.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re7208ac2e7.jpg",
       "playerLabel": "Telplus",
       "action": "video:https://streaming.astrakhan.ru/telplushd/playlist.m3u8"
      },
      {
       "title": "Univer TV",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r11959e680b.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r11959e680b.jpg",
       "playerLabel": "Univer TV",
       "action": "video:https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8"
      },
      {
       "title": "AIST TV",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/rdf97c9d943.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rdf97c9d943.jpg",
       "playerLabel": "AIST TV",
       "action": "video:http://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8"
      },
      {
       "title": "Big Asia",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/rc47ae47621.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc47ae47621.jpg",
       "playerLabel": "Big Asia",
       "action": "video:http://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8"
      },
      {
       "title": "Channel-16",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r6e42b2d365.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r6e42b2d365.jpg",
       "playerLabel": "Channel-16",
       "action": "video:http://serv25.vintera.tv:8081/test/k16/playlist.m3u8"
      },
      {
       "title": "Enisey",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r071ee4a7b9.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r071ee4a7b9.jpg",
       "playerLabel": "Enisey",
       "action": "video:http://tshift-1.telecoma.tv/enisei/index.m3u8"
      },
      {
       "title": "Gubernia Samara",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r4c460b8afc.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r4c460b8afc.jpg",
       "playerLabel": "Gubernia Samara",
       "action": "video:http://live.guberniatv.cdnvideo.ru/guberniatv/guberniatv.sdp/playlist.m3u8"
      },
      {
       "title": "MTV Volgograd",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r795176e1e3.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r795176e1e3.jpg",
       "playerLabel": "MTV Volgograd",
       "action": "video:http://hls.volgograd1vtv.cdnvideo.ru/volgograd1vtv/volgograd1vtv.sdp/playlist.m3u8"
      },
      {
       "title": "Mir Belogorya",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r0301ba9bfd.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r0301ba9bfd.jpg",
       "playerLabel": "Mir Belogorya",
       "action": "video:http://mirbelogorya.ru:8080/mirbelogorya/index.m3u8"
      },
      {
       "title": "Mir Kazakhstan",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r3d9025b851.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r3d9025b851.jpg",
       "playerLabel": "Mir Kazakhstan",
       "action": "video:http://tvcdn01.esilnet.kz/tv/mir/index.m3u8"
      },
      {
       "title": "Oplot 2",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r25f0b047ad.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r25f0b047ad.jpg",
       "playerLabel": "Oplot 2",
       "action": "video:http://91.224.16.9:7779/Oplot_2/index.m3u8"
      },
      {
       "title": "Prosveshchenie",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/rfd020de0de.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rfd020de0de.jpg",
       "playerLabel": "Prosveshchenie",
       "action": "video:http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8"
      },
      {
       "title": "Red Line",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r1802b0ff35.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r1802b0ff35.jpg",
       "playerLabel": "Red Line",
       "action": "video:http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8"
      },
      {
       "title": "Shchyolkovskoe TV",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r9b1ae4eb24.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r9b1ae4eb24.jpg",
       "playerLabel": "Shchyolkovskoe TV",
       "action": "video:http://stream0.tv41.ru/live.m3u8"
      },
      {
       "title": "Sochi Live",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r00c2f8fdaf.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r00c2f8fdaf.jpg",
       "playerLabel": "Sochi Live",
       "action": "video:http://serv30.vintera.tv:8081/sochi/sochi_stream/playlist.m3u8"
      },
      {
       "title": "T24",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r369117e2ba.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r369117e2ba.jpg",
       "playerLabel": "T24",
       "action": "video:http://178.134.1.158:8081/t24/index.m3u8"
      },
      {
       "title": "TKR",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r7ea604224b.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r7ea604224b.jpg",
       "playerLabel": "TKR",
       "action": "video:http://live.tkr.cdnvideo.ru/tkr/tkr.sdp/playlist.m3u8"
      },
      {
       "title": "TV BRICS Russian",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r27f2afd701.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r27f2afd701.jpg",
       "playerLabel": "TV BRICS Russian",
       "action": "video:http://185.23.80.23:8080/TVBRICS/index.m3u8"
      },
      {
       "title": "TV PRO",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r68357c3952.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r68357c3952.jpg",
       "playerLabel": "TV PRO",
       "action": "video:http://rtmp.tvpro-online.ru/hls/ch1.m3u8"
      },
      {
       "title": "Unknown Russia HD",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r83bee11698.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r83bee11698.jpg",
       "playerLabel": "Unknown Russia HD",
       "action": "video:http://185.23.80.23:8080/NeizvestnayaRossia/index.m3u8"
      },
      {
       "title": "Vetta 24",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r0c6df15922.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r0c6df15922.jpg",
       "playerLabel": "Vetta 24",
       "action": "video:http://serv24.vintera.tv:8081/vetta/vetta_office/playlist.m3u8"
      },
      {
       "title": "Aris 24",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/rc1e5b0b6b5.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc1e5b0b6b5.jpg",
       "playerLabel": "Aris 24",
       "action": "video:http://serv25.vintera.tv:8081/test/aris/playlist.m3u8"
      },
      {
       "title": "Channel 8 Novosibirsk",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/re0c270256a.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re0c270256a.jpg",
       "playerLabel": "Channel 8 Novosibirsk",
       "action": "video:https://live-8knsk.cdnvideo.ru/8knsk/stream1/playlist.m3u8"
      },
      {
       "title": "Rossiya 1 Vainah",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r16e265a491.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r16e265a491.jpg",
       "playerLabel": "Rossiya 1 Vainah",
       "action": "video:https://live.chechensoft.ru/vainahtv/ngrp:vaynahtv_all/playlist.m3u8"
      },
      {
       "title": "Channel 10 (Russia)",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r5eb20673ce.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r5eb20673ce.jpg",
       "playerLabel": "Channel 10 (Russia)",
       "action": "video:https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?e=2072611029&s=eqlTXebDP9wSWTZgre6BwQ&scheme=https"
      },
      {
       "title": "Channel 8 International",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r0a54b7ce5b.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r0a54b7ce5b.jpg",
       "playerLabel": "Channel 8 International",
       "action": "video:http://live-11cinema.cdnvideo.net/11cinemanet/11cinemanet/playlist.m3u8"
      },
      {
       "title": "BST",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r770f87092b.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r770f87092b.jpg",
       "playerLabel": "BST",
       "action": "video:http://bst.bratsk.ru/hls/bst2/index.m3u8"
      }
@@ -1424,105 +1424,105 @@
      {
       "title": "NTV (Russia) +2",
       "titleFooter": "Другой часовой пояс",
-      "image": "https://vlapozidis.github.io/msx/logo/r99def25f25.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r99def25f25.jpg",
       "playerLabel": "NTV (Russia) +2",
       "action": "video:https://cdn.ntv.ru/ntv2/playlist.m3u8"
      },
      {
       "title": "NTV (Russia) +4",
       "titleFooter": "Другой часовой пояс",
-      "image": "https://vlapozidis.github.io/msx/logo/r99def25f25.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r99def25f25.jpg",
       "playerLabel": "NTV (Russia) +4",
       "action": "video:https://cdn.ntv.ru/ntv4/playlist.m3u8"
      },
      {
       "title": "NTV (Russia) +7",
       "titleFooter": "Другой часовой пояс",
-      "image": "https://vlapozidis.github.io/msx/logo/r99def25f25.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r99def25f25.jpg",
       "playerLabel": "NTV (Russia) +7",
       "action": "video:https://cdn.ntv.ru/ntv7/playlist.m3u8"
      },
      {
       "title": "Russia-1 +2",
       "titleFooter": "Другой часовой пояс",
-      "image": "https://vlapozidis.github.io/msx/logo/rc2620ff590.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
       "playerLabel": "Russia-1 +2",
       "action": "video:https://stream.smotrim.ru/hls2/russia1_plus2/playlist_5.m3u8"
      },
      {
       "title": "Russia-1 +3",
       "titleFooter": "Другой часовой пояс",
-      "image": "https://vlapozidis.github.io/msx/logo/rc2620ff590.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
       "playerLabel": "Russia-1 +3",
       "action": "video:https://stream.smotrim.ru/hls2/russia1_plus3/playlist_5.m3u8"
      },
      {
       "title": "Russia-1 +4",
       "titleFooter": "Другой часовой пояс",
-      "image": "https://vlapozidis.github.io/msx/logo/rc2620ff590.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
       "playerLabel": "Russia-1 +4",
       "action": "video:https://stream.smotrim.ru/hls2/russia1_plus4/playlist_5.m3u8"
      },
      {
       "title": "Russia-1 +5",
       "titleFooter": "Другой часовой пояс",
-      "image": "https://vlapozidis.github.io/msx/logo/rc2620ff590.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
       "playerLabel": "Russia-1 +5",
       "action": "video:https://stream.smotrim.ru/hls2/russia1_plus5/playlist_5.m3u8"
      },
      {
       "title": "Russia-1 +6",
       "titleFooter": "Другой часовой пояс",
-      "image": "https://vlapozidis.github.io/msx/logo/rc2620ff590.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
       "playerLabel": "Russia-1 +6",
       "action": "video:https://stream.smotrim.ru/hls2/russia1_plus6/playlist_5.m3u8"
      },
      {
       "title": "Russia-1 +7",
       "titleFooter": "Другой часовой пояс",
-      "image": "https://vlapozidis.github.io/msx/logo/rc2620ff590.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
       "playerLabel": "Russia-1 +7",
       "action": "video:https://stream.smotrim.ru/hls2/russia1_plus7/playlist_5.m3u8"
      },
      {
       "title": "Russia-1 +8",
       "titleFooter": "Другой часовой пояс",
-      "image": "https://vlapozidis.github.io/msx/logo/rc2620ff590.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
       "playerLabel": "Russia-1 +8",
       "action": "video:https://stream.smotrim.ru/hls2/russia1_plus8/playlist_5.m3u8"
      },
      {
       "title": "Russia-1 +9",
       "titleFooter": "Другой часовой пояс",
-      "image": "https://vlapozidis.github.io/msx/logo/rc2620ff590.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
       "playerLabel": "Russia-1 +9",
       "action": "video:https://stream.smotrim.ru/hls2/russia1_plus9/playlist_5.m3u8"
      },
      {
       "title": "Russia-K +4",
       "titleFooter": "Другой часовой пояс",
-      "image": "https://vlapozidis.github.io/msx/logo/rb367b6c9aa.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rb367b6c9aa.jpg",
       "playerLabel": "Russia-K +4",
       "action": "video:https://stream.smotrim.ru/hls2/russia_k_dubl2/playlist_5.m3u8"
      },
      {
       "title": "Russia-K +7",
       "titleFooter": "Другой часовой пояс",
-      "image": "https://vlapozidis.github.io/msx/logo/rb367b6c9aa.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rb367b6c9aa.jpg",
       "playerLabel": "Russia-K +7",
       "action": "video:https://stream.smotrim.ru/hls2/russia_k_dubl3/playlist_5.m3u8"
      },
      {
       "title": "Carousel +4",
       "titleFooter": "Другой часовой пояс",
-      "image": "https://vlapozidis.github.io/msx/logo/rcdc43b03cc.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rcdc43b03cc.jpg",
       "playerLabel": "Carousel +4",
       "action": "video:http://185.37.150.46/Karusel/index.m3u8"
      },
      {
       "title": "Россия К +2",
       "titleFooter": "Культура, другое время",
-      "image": "https://vlapozidis.github.io/msx/logo/rf501cce122.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rf501cce122.jpg",
       "playerLabel": "Россия К +2",
       "action": "video:https://stream.smotrim.ru/hls2/russia_k_dubl1/playlist_5.m3u8"
      }
@@ -1547,84 +1547,84 @@
      {
       "title": "3ABN Russia",
       "titleFooter": "Религиозный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/rfdb535a2fe.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rfdb535a2fe.jpg",
       "playerLabel": "3ABN Russia",
       "action": "video:https://hls.tv.3angels.ru/stream.m3u8"
      },
      {
       "title": "Angel TV Russian",
       "titleFooter": "Религиозный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/na6bf440692.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/na6bf440692.jpg",
       "playerLabel": "Angel TV Russian",
       "action": "video:https://janya-digimix.akamaized.net/vglive-sk-955415/russia/ngrp:angelrussia_all/playlist.m3u8"
      },
      {
       "title": "Hope Channel Russia",
       "titleFooter": "Религиозный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r9a2f880ccb.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r9a2f880ccb.jpg",
       "playerLabel": "Hope Channel Russia",
       "action": "video:https://live-tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8"
      },
      {
       "title": "Huzur TV",
       "titleFooter": "Религиозный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r3b78817f78.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r3b78817f78.jpg",
       "playerLabel": "Huzur TV",
       "action": "video:https://hls-mycdn08724960135.cdnvideo.ru/mycdn08724960135/stream1/playlist.m3u8"
      },
      {
       "title": "Mana Tserkov' Onlayn",
       "titleFooter": "Религиозный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/n51bbebb8d5.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n51bbebb8d5.jpg",
       "playerLabel": "Mana Tserkov' Onlayn",
       "action": "video:https://w2.manasat.com/tserkov-online/smil:tserkov-online.smil/playlist.m3u8"
      },
      {
       "title": "Muz Soyuz",
       "titleFooter": "Религиозный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r030ab9ca37.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r030ab9ca37.jpg",
       "playerLabel": "Muz Soyuz",
       "action": "video:https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8"
      },
      {
       "title": "Soyuz",
       "titleFooter": "Религиозный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r864567f80b.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r864567f80b.jpg",
       "playerLabel": "Soyuz",
       "action": "video:https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8"
      },
      {
       "title": "Spas",
       "titleFooter": "Религиозный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r04b21edeee.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r04b21edeee.jpg",
       "playerLabel": "Spas",
       "action": "video:https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8"
      },
      {
       "title": "TV Mana Russkiy",
       "titleFooter": "Религиозный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/nd521c2f25d.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/nd521c2f25d.jpg",
       "playerLabel": "TV Mana Russkiy",
       "action": "video:https://w1.manasat.com/tvmana-leste/smil:tvmana-leste.smil/playlist.m3u8"
      },
      {
       "title": "Life TV (Estonia)",
       "titleFooter": "Религиозный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/n626e68c420.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n626e68c420.jpg",
       "playerLabel": "Life TV (Estonia)",
       "action": "video:http://lifetv.bitflip.ee/live/stream1_1/index.m3u8"
      },
      {
       "title": "TBN Baltia",
       "titleFooter": "Религиозный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/nd6c1afc9f7.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/nd6c1afc9f7.jpg",
       "playerLabel": "TBN Baltia",
       "action": "video:http://dc.tbnbaltia.eu:8088/dvr/rewind-21600.m3u8"
      },
      {
       "title": "Tsargrad TV",
       "titleFooter": "Религиозный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r9ad50f4774.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r9ad50f4774.jpg",
       "playerLabel": "Tsargrad TV",
       "action": "video:https://bl.rutube.ru/livestream/91815da4edb167b5bd617bae490e57da/index.m3u8?e=2070278263&s=is_mLq_kjPYLsOJ4qj85tw&scheme=https"
      }
@@ -1649,42 +1649,42 @@
      {
       "title": "Magnat",
       "titleFooter": "Магазин на диване",
-      "image": "https://vlapozidis.github.io/msx/logo/r96b5c6fa09.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r96b5c6fa09.jpg",
       "playerLabel": "Magnat",
       "action": "video:https://s1.tv-nano.com/Magnat_HD_5119705/video.m3u8"
      },
      {
       "title": "Moy mir",
       "titleFooter": "Магазин на диване",
-      "image": "https://vlapozidis.github.io/msx/logo/rce435c1608.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rce435c1608.jpg",
       "playerLabel": "Moy mir",
       "action": "video:https://moymir.ru/hls/onair.m3u8"
      },
      {
       "title": "Shopping Live",
       "titleFooter": "Магазин на диване",
-      "image": "https://vlapozidis.github.io/msx/logo/ra8474a117e.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/ra8474a117e.jpg",
       "playerLabel": "Shopping Live",
       "action": "video:https://nonmirya7cc.a.trbcdn.net/livemaster/tzrz5_sazlypl5ot.smil/playlist.m3u8"
      },
      {
       "title": "Vitrina TV",
       "titleFooter": "Магазин на диване",
-      "image": "https://vlapozidis.github.io/msx/logo/r547b14d0e4.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r547b14d0e4.jpg",
       "playerLabel": "Vitrina TV",
       "action": "video:https://live-11cinema.cdnvideo.ru/11cinema/11cinema/playlist.m3u8"
      },
      {
       "title": "Yuvelirochka",
       "titleFooter": "Магазин на диване",
-      "image": "https://vlapozidis.github.io/msx/logo/r826414ed29.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r826414ed29.jpg",
       "playerLabel": "Yuvelirochka",
       "action": "video:https://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8"
      },
      {
       "title": "Leomax 24",
       "titleFooter": "Магазин на диване",
-      "image": "https://vlapozidis.github.io/msx/logo/r6c430e599e.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r6c430e599e.jpg",
       "playerLabel": "Leomax 24",
       "action": "video:https://tvshops.bonus-tv.ru/cdn/shop24/playlist.m3u8"
      }
@@ -1713,126 +1713,126 @@
      {
       "title": "Belarus-24",
       "titleFooter": "Беларусь",
-      "image": "https://vlapozidis.github.io/msx/logo/n26fd9617c1.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n26fd9617c1.jpg",
       "playerLabel": "Belarus-24",
       "action": "video:http://ott-7.sevstar.net/belarus24/index.m3u8"
      },
      {
       "title": "Moldova 1",
       "titleFooter": "Молдова",
-      "image": "https://vlapozidis.github.io/msx/logo/nf2e443df74.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/nf2e443df74.jpg",
       "playerLabel": "Moldova 1",
       "action": "video:https://v0.trm.md/static/streaming-playlists/hls/9b79338b-1870-4cd7-91d4-0f6ce5cac7ca/master.m3u8"
      },
      {
       "title": "Moldova 2",
       "titleFooter": "Молдова",
-      "image": "https://vlapozidis.github.io/msx/logo/nf5404a3323.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/nf5404a3323.jpg",
       "playerLabel": "Moldova 2",
       "action": "video:https://v0.trm.md/static/streaming-playlists/hls/d5fafab0-9c37-4746-9e7a-b2d6c0427015/master.m3u8"
      },
      {
       "title": "STV (Belarus) HD",
       "titleFooter": "Общий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/n4481746359.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n4481746359.jpg",
       "playerLabel": "STV (Belarus) HD",
       "action": "video:https://ctv.dc.beltelecom.by/ctv/ctv.stream/playlist.m3u8"
      },
      {
       "title": "STV (Belarus)",
       "titleFooter": "Общий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/n4481746359.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n4481746359.jpg",
       "playerLabel": "STV (Belarus)",
       "action": "video:http://86.57.147.236/HLS/ctvby/playlist.m3u8"
      },
      {
       "title": "Balastan",
       "titleFooter": "Для детей",
-      "image": "https://vlapozidis.github.io/msx/logo/ne8b7dd55f7.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/ne8b7dd55f7.jpg",
       "playerLabel": "Balastan",
       "action": "video:https://stream.utrk.kg/tv/balastan/playlist.m3u8"
      },
      {
       "title": "Hit FM",
       "titleFooter": "Музыка",
-      "image": "https://vlapozidis.github.io/msx/logo/nf561986655.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/nf561986655.jpg",
       "playerLabel": "Hit FM",
       "action": "video:https://hitfm.nfthost.net/hls/hitfm/live_all/playlist.m3u8"
      },
      {
       "title": "OTV (Estonia)",
       "titleFooter": "Развлечения",
-      "image": "https://vlapozidis.github.io/msx/logo/n0c396dafce.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n0c396dafce.jpg",
       "playerLabel": "OTV (Estonia)",
       "action": "video:http://88.212.7.14/live/otv/playlist.m3u8"
      },
      {
       "title": "Madaniyat",
       "titleFooter": "Познавательный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/n3e32f43ea1.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n3e32f43ea1.jpg",
       "playerLabel": "Madaniyat",
       "action": "video:https://stream.utrk.kg/tv/madanyat/playlist.m3u8"
      },
      {
       "title": "Apsua TV",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/n8a393201ff.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n8a393201ff.jpg",
       "playerLabel": "Apsua TV",
       "action": "video:https://gcmx3v3owcj.a.trbcdn.net/livemaster/ba7pu_fgej0zelpw.smil/playlist.m3u8?blstid=null"
      },
      {
       "title": "Belarus-4 Gomel",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/nac3b3c757f.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/nac3b3c757f.jpg",
       "playerLabel": "Belarus-4 Gomel",
       "action": "video:https://live.dc.beltelecom.by/trkgomel/trkgomel.stream/playlist.m3u8"
      },
      {
       "title": "Radio Mir",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/n08aeec6178.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n08aeec6178.jpg",
       "playerLabel": "Radio Mir",
       "action": "video:https://stream1.dc.beltelecom.by/radiomir/studio.stream/playlist.m3u8"
      },
      {
       "title": "UTRK",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/n18c4ea7583.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n18c4ea7583.jpg",
       "playerLabel": "UTRK",
       "action": "video:https://stream.utrk.kg/tv/utrk2026/playlist.m3u8"
      },
      {
       "title": "Vitebsk",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/ne803a46870.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/ne803a46870.jpg",
       "playerLabel": "Vitebsk",
       "action": "video:https://live.dc.beltelecom.by/vtv/vitebsk.stream/playlist.m3u8"
      },
      {
       "title": "Jibek Joly HD",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/ncab4d370e9.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/ncab4d370e9.jpg",
       "playerLabel": "Jibek Joly HD",
       "action": "video:https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8"
      },
      {
       "title": "Silk Way",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/nac3925da4b.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/nac3925da4b.jpg",
       "playerLabel": "Silk Way",
       "action": "video:https://hlspackager.akamaized.net/live/DB/SILKWAY/SILKWAY/SILKWAY.m3u8"
      },
      {
       "title": "KTK HD",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/n089c181475.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n089c181475.jpg",
       "playerLabel": "KTK HD",
       "action": "video:http://89.218.30.37/ktklive/live.hq/playlist.m3u8"
      },
      {
       "title": "Turkmenistan",
       "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/n1774581f3e.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n1774581f3e.jpg",
       "playerLabel": "Turkmenistan",
       "action": "video:https://alpha.tv.online.tm/hls/ch007.m3u8"
      }
@@ -1861,343 +1861,343 @@
      {
       "title": "Hellenic Parliament TV",
       "titleFooter": "Парламент Греции",
-      "image": "https://vlapozidis.github.io/msx/logo/gc18be8fac4.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/gc18be8fac4.jpg",
       "playerLabel": "Hellenic Parliament TV",
       "action": "video:https://ert-ucdn.broadpeak-aas.com/bpk-tv/VOULITV/default/index.m3u8"
      },
      {
       "title": "Kriti TV",
       "titleFooter": "Крит",
-      "image": "https://vlapozidis.github.io/msx/logo/g1ed787e54f.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/g1ed787e54f.jpg",
       "playerLabel": "Kriti TV",
       "action": "video:https://cretetvlive.siliconweb.com/cretetv/liveabr/playlist.m3u8"
      },
      {
       "title": "Omega Channel",
       "titleFooter": "Кипр",
-      "image": "https://vlapozidis.github.io/msx/logo/gbc6e09891c.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/gbc6e09891c.jpg",
       "playerLabel": "Omega Channel",
       "action": "video:https://l1.cloudskep.com/omegatv/omcy/playlist.m3u8"
      },
      {
       "title": "Euronews Greek",
       "titleFooter": "Мировые новости",
-      "image": "https://vlapozidis.github.io/msx/logo/g2afb88de4e.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/g2afb88de4e.jpg",
       "playerLabel": "Euronews Greek",
       "action": "video:https://cdn-euronews.akamaized.net/live/eds/euronews-el/25068/index.m3u8"
      },
      {
       "title": "Naftemporiki TV",
       "titleFooter": "Деловые новости",
-      "image": "https://vlapozidis.github.io/msx/logo/ged25a34874.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/ged25a34874.jpg",
       "playerLabel": "Naftemporiki TV",
       "action": "video:https://telmaco.ascdn.broadpeak.io/nafteboriki/default/index.m3u8"
      },
      {
       "title": "Vergina TV",
       "titleFooter": "Салоники",
-      "image": "https://vlapozidis.github.io/msx/logo/gdd728135f7.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/gdd728135f7.jpg",
       "playerLabel": "Vergina TV",
       "action": "video:https://verginanews.gr:8443/hls_live/stream1.m3u8"
      },
      {
       "title": "Action 24",
       "titleFooter": "Новости и кино",
-      "image": "https://vlapozidis.github.io/msx/logo/ga95fbdd1f5.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/ga95fbdd1f5.jpg",
       "playerLabel": "Action 24",
       "action": "video:http://actionlive.siliconweb.com/actionabr/actiontv/playlist.m3u8"
      },
      {
       "title": "Skai TV",
       "titleFooter": "Новости, шоу, сериалы",
-      "image": "https://vlapozidis.github.io/msx/logo/gac4ffb61ba.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/gac4ffb61ba.jpg",
       "playerLabel": "Skai TV",
       "action": "video:http://skai-live-back.siliconweb.com/media/cambria4/index.m3u8"
      },
      {
       "title": "Mega News",
       "titleFooter": "Новости Греции",
-      "image": "https://vlapozidis.github.io/msx/logo/ga3bd2e43be.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/ga3bd2e43be.jpg",
       "playerLabel": "Mega News",
       "action": "video:https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8"
      },
      {
       "title": "ANT1 Cyprus",
       "titleFooter": "Кипр",
-      "image": "https://vlapozidis.github.io/msx/logo/gaa8ceac10a.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/gaa8ceac10a.jpg",
       "playerLabel": "ANT1 Cyprus",
       "action": "video:http://l2.cloudskep.com/ant1cm2/abr/playlist.m3u8"
      },
      {
       "title": "ERT News HD",
       "titleFooter": "Новости Греции",
-      "image": "https://vlapozidis.github.io/msx/logo/g621c9361f9.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/g621c9361f9.jpg",
       "playerLabel": "ERT News HD",
       "action": "video:https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.m3u8"
      },
      {
       "title": "Kos TV",
       "titleFooter": "Остров Кос",
-      "image": "https://vlapozidis.github.io/msx/logo/g086a20f76b.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/g086a20f76b.jpg",
       "playerLabel": "Kos TV",
       "action": "video:https://eu1.streams.gr:8081/kostv/index.m3u8"
      },
      {
       "title": "RIK Sat",
       "titleFooter": "Кипр",
-      "image": "https://vlapozidis.github.io/msx/logo/g1deaed119b.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/g1deaed119b.jpg",
       "playerLabel": "RIK Sat",
       "action": "video:https://l3.cloudskep.com/cybcsat/abr/playlist.m3u8"
      },
      {
       "title": "TV 100",
       "titleFooter": "Салоники",
-      "image": "https://vlapozidis.github.io/msx/logo/ged0c5c1a9c.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/ged0c5c1a9c.jpg",
       "playerLabel": "TV 100",
       "action": "video:https://gwebstream.net/hls/master.m3u8"
      },
      {
       "title": "Mad TV",
       "titleFooter": "Музыка",
-      "image": "https://vlapozidis.github.io/msx/logo/ge21df4f8eb.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/ge21df4f8eb.jpg",
       "playerLabel": "Mad TV",
       "action": "video:http://edge02.cdn.omxx.net/live/gr/gr/unit/mad_hd/index.m3u8"
      },
      {
       "title": "TV Creta",
       "titleFooter": "Крит",
-      "image": "https://vlapozidis.github.io/msx/logo/gd3e370470e.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/gd3e370470e.jpg",
       "playerLabel": "TV Creta",
       "action": "video:http://live.streams.ovh:1935/tvcreta/tvcreta/playlist.m3u8"
      },
      {
       "title": "Open TV HD",
       "titleFooter": "Новости, шоу, сериалы",
-      "image": "https://vlapozidis.github.io/msx/logo/g490c13654c.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/g490c13654c.jpg",
       "playerLabel": "Open TV HD",
       "action": "video:https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8"
      },
      {
       "title": "Ecclesia TV",
       "titleFooter": "Церковный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/g2c03913ef1.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/g2c03913ef1.jpg",
       "playerLabel": "Ecclesia TV",
       "action": "video:https://liveopen.siliconweb.com/openTvLive/openEcclessia/playlist.m3u8"
      },
      {
       "title": "Star Channel Internati…",
       "titleFooter": "Шоу и новости",
-      "image": "https://vlapozidis.github.io/msx/logo/g69e4261ce8.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/g69e4261ce8.jpg",
       "playerLabel": "Star Channel International",
       "action": "video:https://livestar.siliconweb.com/starvod/star_int/star_int.m3u8"
      },
      {
       "title": "Kontra Channel",
       "titleFooter": "Новости и политика",
-      "image": "https://vlapozidis.github.io/msx/logo/g2a2a1369aa.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/g2a2a1369aa.jpg",
       "playerLabel": "Kontra Channel",
       "action": "video:https://kontralive.siliconweb.com/live/kontratv/playlist.m3u8"
      },
      {
       "title": "Euro TV",
       "titleFooter": "Греческий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/g3631e3cfe1.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/g3631e3cfe1.jpg",
       "playerLabel": "Euro TV",
       "action": "video:https://183.giatvcdn.com/ssh101/ssh101/eurotvlive/playlist.m3u8"
      },
      {
       "title": "Groovy TV",
       "titleFooter": "Греческий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/g768f2c2220.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/g768f2c2220.jpg",
       "playerLabel": "Groovy TV",
       "action": "video:http://web.onair-radio.eu:1935/groovytv/groovytv/playlist.m3u8"
      },
      {
       "title": "Montreal Greek TV",
       "titleFooter": "Греческий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/g1be32680e6.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/g1be32680e6.jpg",
       "playerLabel": "Montreal Greek TV",
       "action": "video:http://live.greektv.ca/hls1/greektv.m3u8"
      },
      {
       "title": "Acheloos TV",
       "titleFooter": "Греческий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/ga6d0e4bec3.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/ga6d0e4bec3.jpg",
       "playerLabel": "Acheloos TV",
       "action": "video:https://acheloostv.streamings.gr/live/stream/index.m3u8"
      },
      {
       "title": "Astra TV",
       "titleFooter": "Греческий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/g0636acbe4c.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/g0636acbe4c.jpg",
       "playerLabel": "Astra TV",
       "action": "video:https://server.gointernet.gr/live/livestream.m3u8"
      },
      {
       "title": "Choice",
       "titleFooter": "Греческий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/g2fe9838840.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/g2fe9838840.jpg",
       "playerLabel": "Choice",
       "action": "video:https://eu1.streams.gr:8081/choicetv/index.m3u8"
      },
      {
       "title": "Lepanto TV",
       "titleFooter": "Греческий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/g108a7661c5.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/g108a7661c5.jpg",
       "playerLabel": "Lepanto TV",
       "action": "video:https://fr.crystalweb.net:1936/lepantotv/lepantotv/playlist.m3u8"
      },
      {
       "title": "High TV",
       "titleFooter": "Греческий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/gad7f76905f.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/gad7f76905f.jpg",
       "playerLabel": "High TV",
       "action": "video:http://live.streams.ovh:1935/hightv/hightv/playlist.m3u8"
      },
      {
       "title": "NRG 91",
       "titleFooter": "Греческий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/gd2a1bc0a45.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/gd2a1bc0a45.jpg",
       "playerLabel": "NRG 91",
       "action": "video:http://tv.nrg91.gr:1935/onweb/live/master.m3u8"
      },
      {
       "title": "Alfa Dramas",
       "titleFooter": "Греческий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/g1ca5a84cfb.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/g1ca5a84cfb.jpg",
       "playerLabel": "Alfa Dramas",
       "action": "video:https://av.hellasnet.tv/rst/alf/index.m3u8"
      },
      {
       "title": "BTL TV",
       "titleFooter": "Греческий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/g4af192237b.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/g4af192237b.jpg",
       "playerLabel": "BTL TV",
       "action": "video:https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8"
      },
      {
       "title": "Epiloges TV",
       "titleFooter": "Греческий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/g91e0d10b50.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/g91e0d10b50.jpg",
       "playerLabel": "Epiloges TV",
       "action": "video:https://gra1.crystalweb.net:1936/epilogestv/epilogestv/playlist.m3u8"
      },
      {
       "title": "Faros TV2",
       "titleFooter": "Греческий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/g972f661ac3.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/g972f661ac3.jpg",
       "playerLabel": "Faros TV2",
       "action": "video:https://s1.cystream.net/live/faros2/playlist.m3u8"
      },
      {
       "title": "Star Kentrikis Elladas",
       "titleFooter": "Греческий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/g04944d517b.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/g04944d517b.jpg",
       "playerLabel": "Star Kentrikis Elladas",
       "action": "video:https://telmaco-cdn.akamaized.net/starcgr/default/index.m3u8"
      },
      {
       "title": "TRT",
       "titleFooter": "Греческий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/gc5a5d1221c.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/gc5a5d1221c.jpg",
       "playerLabel": "TRT",
       "action": "video:https://av.hellasnet.tv/rst/trt/main_stream.m3u8"
      },
      {
       "title": "Play TV",
       "titleFooter": "Греческий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/g95c76c68f4.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/g95c76c68f4.jpg",
       "playerLabel": "Play TV",
       "action": "video:http://web.onair-radio.eu:1935/Alpha-Host/Alpha-Host/playlist.m3u8"
      },
      {
       "title": "Epsilon TV",
       "titleFooter": "Греческий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/g7b4f732838.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/g7b4f732838.jpg",
       "playerLabel": "Epsilon TV",
       "action": "video:https://neon.streams.gr:8081/epsilontv/index.m3u8"
      },
      {
       "title": "Zougla TV",
       "titleFooter": "Греческий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/g6524af6730.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/g6524af6730.jpg",
       "playerLabel": "Zougla TV",
       "action": "video:https://zouglacam-mdc-secure.akamaized.net/zouglalive/backup/playlist.m3u8"
      },
      {
       "title": "Pella TV",
       "titleFooter": "Греческий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/g2ce9b22b40.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/g2ce9b22b40.jpg",
       "playerLabel": "Pella TV",
       "action": "video:https://video.streams.ovh:1936/pellatv/pellatv/master.m3u8"
      },
      {
       "title": "Baraza TV Relaxing",
       "titleFooter": "Греческий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/g54a92cd2de.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/g54a92cd2de.jpg",
       "playerLabel": "Baraza TV Relaxing",
       "action": "video:https://rtmp.streams.ovh:1936/barazarelax/barazarelax/playlist.m3u8"
      },
      {
       "title": "Ellinikos FM",
       "titleFooter": "Греческий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/g90ec80e393.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/g90ec80e393.jpg",
       "playerLabel": "Ellinikos FM",
       "action": "video:https://rtmp.win:3603/live/ellinikosfmlive.m3u8"
      },
      {
       "title": "TV Rodopi",
       "titleFooter": "Греческий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/g656aafb86b.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/g656aafb86b.jpg",
       "playerLabel": "TV Rodopi",
       "action": "video:https://fr.crystalweb.net:1936/tvrodopi/tvrodopi/playlist.m3u8"
      },
      {
       "title": "ENA Channel",
       "titleFooter": "Греческий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/g59f26f4128.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/g59f26f4128.jpg",
       "playerLabel": "ENA Channel",
       "action": "video:https://cdn5.smart-tv-data.com/ena/ena_channel/playlist.m3u8"
      },
      {
       "title": "Hellenic TV",
       "titleFooter": "Греческий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/gbf55924f99.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/gbf55924f99.jpg",
       "playerLabel": "Hellenic TV",
       "action": "video:https://l5.cloudskep.com/hellenictv/htv/playlist.m3u8"
      },
      {
       "title": "Nea TV",
       "titleFooter": "Греческий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/g93f7ee207d.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/g93f7ee207d.jpg",
       "playerLabel": "Nea TV",
       "action": "video:https://live.neatv.gr:8888/hls/neatv.m3u8"
      },
      {
       "title": "Aigaio TV",
       "titleFooter": "Греческий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/g5d526934e2.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/g5d526934e2.jpg",
       "playerLabel": "Aigaio TV",
       "action": "video:https://fr.crystalweb.net:1936/aigaiotv/aigaiotv/playlist.m3u8"
      },
      {
       "title": "Channel 8",
       "titleFooter": "Греческий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/g2f35e3b9d0.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/g2f35e3b9d0.jpg",
       "playerLabel": "Channel 8",
       "action": "video:https://gra1.crystalweb.net:1936/channel8/channel8/playlist.m3u8"
      },
      {
       "title": "Center TV",
       "titleFooter": "Греческий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/g6ee774c7a3.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/g6ee774c7a3.jpg",
       "playerLabel": "Center TV",
       "action": "video:https://eu1.streams.gr:8081/centertv/index.m3u8"
      },
      {
       "title": "Best TV",
       "titleFooter": "Греческий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/g0643cead8a.jpg",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/g0643cead8a.jpg",
       "playerLabel": "Best TV",
       "action": "video:http://push-int.siliconweb.com/bestTV/stream/playlist.m3u8"
      }
