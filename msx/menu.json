@@ -1,0 +1,340 @@
+{
+ "headline": "ТВ",
+ "menu": [
+  {
+   "icon": "fiber-new",
+   "label": "Новости",
+   "data": {
+    "type": "list",
+    "headline": "Новости",
+    "template": {
+     "type": "button",
+     "layout": "0,0,4,1",
+     "color": "msx-glass"
+    },
+    "items": [
+     {
+      "label": "Euronews",
+      "playerLabel": "Euronews",
+      "action": "video:https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8"
+     },
+     {
+      "label": "Москва 24",
+      "playerLabel": "Москва 24",
+      "action": "video:https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58"
+     },
+     {
+      "label": "Дождь",
+      "playerLabel": "Дождь",
+      "action": "video:https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8"
+     },
+     {
+      "label": "Настоящее Время",
+      "playerLabel": "Настоящее Время",
+      "action": "video:https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/master.m3u8"
+     },
+     {
+      "label": "360° Новости",
+      "playerLabel": "360° Новости",
+      "action": "video:https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8"
+     },
+     {
+      "label": "RTVi",
+      "playerLabel": "RTVi",
+      "action": "video:https://amg17233-amg17233c1-wisptv-us-6409.playouts.now.amagi.tv/playlist.m3u8"
+     },
+     {
+      "label": "Известия",
+      "playerLabel": "Известия",
+      "action": "video:http://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8"
+     },
+     {
+      "label": "Мир 24",
+      "playerLabel": "Мир 24",
+      "action": "video:http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8"
+     },
+     {
+      "label": "РБК",
+      "playerLabel": "РБК",
+      "action": "video:http://online-video.rbc.ru/online2/rbctv.m3u8"
+     },
+     {
+      "label": "CGTN",
+      "playerLabel": "CGTN",
+      "action": "video:https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8"
+     }
+    ]
+   }
+  },
+  {
+   "icon": "tv",
+   "label": "Основные",
+   "data": {
+    "type": "list",
+    "headline": "Основные",
+    "template": {
+     "type": "button",
+     "layout": "0,0,4,1",
+     "color": "msx-glass"
+    },
+    "items": [
+     {
+      "label": "Первый канал",
+      "playerLabel": "Первый канал",
+      "action": "video:https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0_v5.m3u8"
+     },
+     {
+      "label": "Россия 1",
+      "playerLabel": "Россия 1",
+      "action": "video:https://stream.smotrim.ru/hls2/russia1_plus1/playlist_5.m3u8"
+     },
+     {
+      "label": "НТВ",
+      "playerLabel": "НТВ",
+      "action": "video:https://cdn.ntv.ru/ntv1/playlist.m3u8"
+     },
+     {
+      "label": "ТВ Центр",
+      "playerLabel": "ТВ Центр",
+      "action": "video:https://fs.uplink.kz/tvc/mono.m3u8?token=onlinetv"
+     },
+     {
+      "label": "Звезда",
+      "playerLabel": "Звезда",
+      "action": "video:https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8"
+     },
+     {
+      "label": "Пятница",
+      "playerLabel": "Пятница",
+      "action": "video:https://vod.tuva.ru/friday/index.m3u8"
+     },
+     {
+      "label": "Суббота",
+      "playerLabel": "Суббота",
+      "action": "video:https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=2066519758&s=dmUf6BUQzDBTwtQOseAfog&scheme=https"
+     },
+     {
+      "label": "Ю",
+      "playerLabel": "Ю",
+      "action": "video:https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=2066519758&s=9cPc1rCGu6M932eqrifRhQ&scheme=https"
+     },
+     {
+      "label": "РТР-Планета",
+      "playerLabel": "РТР-Планета",
+      "action": "video:https://stream.smotrim.ru/hls/planeta_rtr_euro/playlist.m3u8?entity=channel&id=510&sign=5c0ac65d75140fac2fd938d77c92138d"
+     },
+     {
+      "label": "Мир",
+      "playerLabel": "Мир",
+      "action": "video:http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8"
+     },
+     {
+      "label": "Прима",
+      "playerLabel": "Прима",
+      "action": "video:https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Prima/hls/index.m3u8"
+     },
+     {
+      "label": "Доверие",
+      "playerLabel": "Доверие",
+      "action": "video:https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8"
+     }
+    ]
+   }
+  },
+  {
+   "icon": "movie",
+   "label": "Кино и сериалы",
+   "data": {
+    "type": "list",
+    "headline": "Кино и сериалы",
+    "template": {
+     "type": "button",
+     "layout": "0,0,4,1",
+     "color": "msx-glass"
+    },
+    "items": [
+     {
+      "label": "НТВ Сериал",
+      "playerLabel": "НТВ Сериал",
+      "action": "video:https://cdn.ntv.ru/th_serial/playlist.m3u8"
+     },
+     {
+      "label": "Хорошее кино",
+      "playerLabel": "Хорошее кино",
+      "action": "video:https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8"
+     },
+     {
+      "label": "Классика",
+      "playerLabel": "Классика",
+      "action": "video:https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8"
+     },
+     {
+      "label": "Киностудия Горького",
+      "playerLabel": "Киностудия Горького",
+      "action": "video:https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8"
+     },
+     {
+      "label": "Про любовь",
+      "playerLabel": "Про любовь",
+      "action": "video:https://stream.smotrim.ru/hls2/fasttv01/playlist_2.m3u8"
+     },
+     {
+      "label": "Мужское",
+      "playerLabel": "Мужское",
+      "action": "video:https://stream.smotrim.ru/hls2/fasttv02/playlist_3.m3u8"
+     },
+     {
+      "label": "Сериалы",
+      "playerLabel": "Сериалы",
+      "action": "video:https://stream.smotrim.ru/hls3/fasttv10/playlist_1.m3u8"
+     },
+     {
+      "label": "Комедии",
+      "playerLabel": "Комедии",
+      "action": "video:https://live.antenna-tv.com/komedii/index.m3u8"
+     },
+     {
+      "label": "Семейное кино",
+      "playerLabel": "Семейное кино",
+      "action": "video:https://live.antenna-tv.com/dlya-semi/index.m3u8"
+     },
+     {
+      "label": "Приключения",
+      "playerLabel": "Приключения",
+      "action": "video:https://live.antenna-tv.com/priklyucheniya/index.m3u8"
+     },
+     {
+      "label": "Детективы",
+      "playerLabel": "Детективы",
+      "action": "video:https://live.antenna-tv.com/detektivy/index.m3u8"
+     },
+     {
+      "label": "Классика Голливуда",
+      "playerLabel": "Классика Голливуда",
+      "action": "video:https://live.antenna-tv.com/gollivud-klassika/index.m3u8"
+     },
+     {
+      "label": "Фантастика",
+      "playerLabel": "Фантастика",
+      "action": "video:https://live.antenna-tv.com/fentezi/index.m3u8"
+     },
+     {
+      "label": "Военное кино",
+      "playerLabel": "Военное кино",
+      "action": "video:https://live.antenna-tv.com/voennye/index.m3u8"
+     },
+     {
+      "label": "Кино 80-х",
+      "playerLabel": "Кино 80-х",
+      "action": "video:https://live.antenna-tv.com/80s/index.m3u8"
+     }
+    ]
+   }
+  },
+  {
+   "icon": "child-care",
+   "label": "Детские",
+   "data": {
+    "type": "list",
+    "headline": "Детские",
+    "template": {
+     "type": "button",
+     "layout": "0,0,4,1",
+     "color": "msx-glass"
+    },
+    "items": [
+     {
+      "label": "Карусель",
+      "playerLabel": "Карусель",
+      "action": "video:https://stream.russian-tv.com/stream?channel=karusel"
+     },
+     {
+      "label": "Детское",
+      "playerLabel": "Детское",
+      "action": "video:https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8"
+     },
+     {
+      "label": "Смайлик",
+      "playerLabel": "Смайлик",
+      "action": "video:https://5d23269b3ec0c.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/playlist.m3u8"
+     },
+     {
+      "label": "Мультфильмы",
+      "playerLabel": "Мультфильмы",
+      "action": "video:https://live.antenna-tv.com/multfilmy/index.m3u8"
+     },
+     {
+      "label": "Детское кино",
+      "playerLabel": "Детское кино",
+      "action": "video:https://live.antenna-tv.com/detskoe/index.m3u8"
+     },
+     {
+      "label": "Аниме",
+      "playerLabel": "Аниме",
+      "action": "video:https://live.antenna-tv.com/anime/index.m3u8"
+     }
+    ]
+   }
+  },
+  {
+   "icon": "music-note",
+   "label": "Музыка",
+   "data": {
+    "type": "list",
+    "headline": "Музыка",
+    "template": {
+     "type": "button",
+     "layout": "0,0,4,1",
+     "color": "msx-glass"
+    },
+    "items": [
+     {
+      "label": "Страна FM",
+      "playerLabel": "Страна FM",
+      "action": "video:https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8"
+     },
+     {
+      "label": "Hit FM",
+      "playerLabel": "Hit FM",
+      "action": "video:https://hitfm.nfthost.net/hls/hitfm/live_all/playlist.m3u8"
+     },
+     {
+      "label": "Музыка кино",
+      "playerLabel": "Музыка кино",
+      "action": "video:https://kino-1.catcast.tv/content/37739/index.m3u8"
+     },
+     {
+      "label": "VIVA",
+      "playerLabel": "VIVA",
+      "action": "video:https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8"
+     }
+    ]
+   }
+  },
+  {
+   "icon": "sports-soccer",
+   "label": "Спорт",
+   "data": {
+    "type": "list",
+    "headline": "Спорт",
+    "template": {
+     "type": "button",
+     "layout": "0,0,4,1",
+     "color": "msx-glass"
+    },
+    "items": [
+     {
+      "label": "MMA-TV",
+      "playerLabel": "MMA-TV",
+      "action": "video:https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8"
+     },
+     {
+      "label": "Астрахань Спорт",
+      "playerLabel": "Астрахань Спорт",
+      "action": "video:https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8"
+     }
+    ]
+   }
+  }
+ ]
+}
