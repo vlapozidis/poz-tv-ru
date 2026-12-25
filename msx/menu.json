@@ -215,7 +215,7 @@
   {
    "icon": "tv",
    "label": "Основные",
-   "extensionLabel": "22",
+   "extensionLabel": "21",
    "data": {
     "type": "list",
     "headline": "Основные",
@@ -366,13 +366,6 @@
       "image": "https://vlapozidis.github.io/msx/logo/r74f516d826.jpg",
       "playerLabel": "Channel 5 International",
       "action": "video:https://cdn4.skygo.mn/live/disk1/Channel_5/HLSv3-FTA/Channel_5.m3u8"
-     },
-     {
-      "title": "Domashniy",
-      "titleFooter": "Мелодрамы и сериалы",
-      "image": "https://vlapozidis.github.io/msx/logo/r1c0fcf32f5.jpg",
-      "playerLabel": "Domashniy",
-      "action": "video:https://streaming.televizor-24-tochka.ru/live/17.m3u8"
      },
      {
       "title": "NTV (Russia) HD",
@@ -894,7 +887,7 @@
   {
    "icon": "place",
    "label": "Региональные",
-   "extensionLabel": "75",
+   "extensionLabel": "72",
    "data": {
     "type": "list",
     "headline": "Региональные",
@@ -1236,13 +1229,6 @@
       "action": "video:https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8"
      },
      {
-      "title": "555",
-      "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r92e2fef90b.jpg",
-      "playerLabel": "555",
-      "action": "video:http://trk555.tv:8888/live"
-     },
-     {
       "title": "AIST TV",
       "titleFooter": "Местный канал",
       "image": "https://vlapozidis.github.io/msx/logo/rdf97c9d943.jpg",
@@ -1404,25 +1390,11 @@
       "action": "video:https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?e=2072611029&s=eqlTXebDP9wSWTZgre6BwQ&scheme=https"
      },
      {
-      "title": "6 TV Gorlovka",
-      "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/r5649cd9d31.jpg",
-      "playerLabel": "6 TV Gorlovka",
-      "action": "video:http://91.214.48.158:4022/udp/224.2.2.4:10000"
-     },
-     {
       "title": "Channel 8 International",
       "titleFooter": "Местный канал",
       "image": "https://vlapozidis.github.io/msx/logo/r0a54b7ce5b.jpg",
       "playerLabel": "Channel 8 International",
       "action": "video:http://live-11cinema.cdnvideo.net/11cinemanet/11cinemanet/playlist.m3u8"
-     },
-     {
-      "title": "TVRUS",
-      "titleFooter": "Местный канал",
-      "image": "https://vlapozidis.github.io/msx/logo/n72e3716a4e.jpg",
-      "playerLabel": "TVRUS",
-      "action": "video:http://213.91.179.28:8000/play/a082"
      },
      {
       "title": "BST",
@@ -1726,7 +1698,7 @@
   {
    "icon": "public",
    "label": "Беларусь, Казахстан…",
-   "extensionLabel": "20",
+   "extensionLabel": "18",
    "data": {
     "type": "list",
     "headline": "Беларусь, Казахстан…",
@@ -1786,20 +1758,6 @@
       "image": "https://vlapozidis.github.io/msx/logo/nf561986655.jpg",
       "playerLabel": "Hit FM",
       "action": "video:https://hitfm.nfthost.net/hls/hitfm/live_all/playlist.m3u8"
-     },
-     {
-      "title": "First Music Channel",
-      "titleFooter": "Музыка",
-      "image": "https://vlapozidis.github.io/msx/logo/nc4c3bcd323.jpg",
-      "playerLabel": "First Music Channel",
-      "action": "video:http://rtmp.one.by:1300"
-     },
-     {
-      "title": "First Music Channel Ru…",
-      "titleFooter": "Музыка",
-      "image": "https://vlapozidis.github.io/msx/logo/n97d13f55d1.jpg",
-      "playerLabel": "First Music Channel Russia",
-      "action": "video:http://rtmp.one.by:2300"
      },
      {
       "title": "OTV (Estonia)",
@@ -1888,7 +1846,7 @@
   {
    "icon": "flag",
    "label": "Греческие",
-   "extensionLabel": "50",
+   "extensionLabel": "49",
    "data": {
     "type": "list",
     "headline": "Греческие",
@@ -2214,13 +2172,6 @@
       "image": "https://vlapozidis.github.io/msx/logo/g93f7ee207d.jpg",
       "playerLabel": "Nea TV",
       "action": "video:https://live.neatv.gr:8888/hls/neatv.m3u8"
-     },
-     {
-      "title": "Egnatia TV",
-      "titleFooter": "Греческий канал",
-      "image": "https://vlapozidis.github.io/msx/logo/g0f07d7089c.jpg",
-      "playerLabel": "Egnatia TV",
-      "action": "video:https://video.streams.ovh:1936/egnatiatv/egnatiatv/index.m3u8"
      },
      {
       "title": "Aigaio TV",
