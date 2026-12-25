@@ -1,0 +1,53 @@
+name: What is on now
+on:
+  schedule:
+    - cron: "7 * * * *"
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - id: slot
+        run: echo "slot=$(date -u +%Y%m%d)-$(( 10#$(date -u +%H) / 6 ))" >> "$GITHUB_OUTPUT"
+      # the guides are downloaded only four times a day, to go easy on the free servers
+      - uses: actions/cache@v6
+        with:
+          path: guides
+          key: guides-${{ steps.slot.outputs.slot }}
+          restore-keys: guides-
+      - name: Download the guides
+        run: |
+          mkdir -p guides
+          ok=yes
+          get() {
+            if [ "$(cat guides/slot 2>/dev/null)" = "${{ steps.slot.outputs.slot }}" ] && [ -s "guides/$1" ]; then return; fi
+            if curl -fsSL --retry 2 -m 120 -o "$1.new" "$2" && gzip -t "$1.new"; then mv "$1.new" "guides/$1"; else echo "::warning::$1 was not downloaded"; ok=no; fi
+          }
+          get ru.xml.gz https://iptvx.one/epg/epg_lite.xml.gz
+          get gr.xml.gz https://epgshare01.online/epgshare01/epg_ripper_GR1.xml.gz
+          if [ $ok = yes ]; then echo "${{ steps.slot.outputs.slot }}" > guides/slot; fi
+      - name: Build the page
+        run: |
+          mkdir _site
+          cp -r index.html .nojekyll msx _site/
+          python3 tools/now.py msx/menu.json tools/guide.json guides _site/msx/menu.json
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v5
