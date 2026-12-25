@@ -387,7 +387,7 @@
   {
    "icon": "movie",
    "label": "Кино и сериалы",
-   "extensionLabel": "40",
+   "extensionLabel": "47",
    "data": {
     "type": "list",
     "headline": "Кино и сериалы",
@@ -405,6 +405,55 @@
       "image": "https://vlapozidis.github.io/msx/logo/r61e837ac7e.jpg",
       "playerLabel": "НТВ Сериал",
       "action": "video:https://cdn.ntv.ru/th_serial/playlist.m3u8"
+     },
+     {
+      "title": "5 минут тишины",
+      "titleFooter": "Сериал о спасателях",
+      "image": "https://vlapozidis.github.io/msx/logo/ra7914aab20.jpg",
+      "playerLabel": "5 минут тишины",
+      "action": "video:https://cdn-dvr.ntv.ru/5_minut_tishiny/index.m3u8"
+     },
+     {
+      "title": "Балабол",
+      "titleFooter": "Детективный сериал",
+      "image": "https://vlapozidis.github.io/msx/logo/r0b558ef81a.jpg",
+      "playerLabel": "Балабол",
+      "action": "video:https://cdn-dvr.ntv.ru/Balabol/index.m3u8"
+     },
+     {
+      "title": "Невский",
+      "titleFooter": "Детективный сериал",
+      "image": "https://vlapozidis.github.io/msx/logo/ra91b1398f9.jpg",
+      "playerLabel": "Невский",
+      "action": "video:https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8"
+     },
+     {
+      "title": "Первый отдел",
+      "titleFooter": "Детективный сериал",
+      "image": "https://vlapozidis.github.io/msx/logo/ra74f60789d.jpg",
+      "playerLabel": "Первый отдел",
+      "action": "video:https://cdn-dvr.ntv.ru/Perviy_otdel/index.m3u8"
+     },
+     {
+      "title": "Пёс",
+      "titleFooter": "Детективный сериал",
+      "image": "https://vlapozidis.github.io/msx/logo/r06253f7d70.jpg",
+      "playerLabel": "Пёс",
+      "action": "video:https://cdn-dvr.ntv.ru/Pes/index.m3u8"
+     },
+     {
+      "title": "Шеф",
+      "titleFooter": "Детективный сериал",
+      "image": "https://vlapozidis.github.io/msx/logo/r0f377a885e.jpg",
+      "playerLabel": "Шеф",
+      "action": "video:https://cdn-dvr.ntv.ru/Shef/index.m3u8"
+     },
+     {
+      "title": "Скорая помощь",
+      "titleFooter": "Сериал о врачах",
+      "image": "https://vlapozidis.github.io/msx/logo/rf1dd822fb0.jpg",
+      "playerLabel": "Скорая помощь",
+      "action": "video:https://cdn-dvr.ntv.ru/Skoraja_pomosh/index.m3u8"
      },
      {
       "title": "Хорошее кино",
@@ -854,7 +903,7 @@
   {
    "icon": "sports-soccer",
    "label": "Спорт",
-   "extensionLabel": "4",
+   "extensionLabel": "5",
    "data": {
     "type": "list",
     "headline": "Спорт",
@@ -866,6 +915,13 @@
      "imageWidth": 1.6
     },
     "items": [
+     {
+      "title": "Спортивный",
+      "titleFooter": "Спортивный канал",
+      "image": "https://vlapozidis.github.io/msx/logo/rf2bf2f968a.jpg",
+      "playerLabel": "Спортивный",
+      "action": "video:https://live-3.otcnet.ru/sportivny/index.m3u8"
+     },
      {
       "title": "Волейбол",
       "titleFooter": "Чемпионат России",
@@ -967,7 +1023,7 @@
   {
    "icon": "school",
    "label": "Познавательные",
-   "extensionLabel": "6",
+   "extensionLabel": "9",
    "data": {
     "type": "list",
     "headline": "Познавательные",
@@ -1020,6 +1076,27 @@
       "image": "https://vlapozidis.github.io/msx/logo/rb367b6c9aa.jpg",
       "playerLabel": "Russia-K HD",
       "action": "video:https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8"
+     },
+     {
+      "title": "Мужской",
+      "titleFooter": "Канал для мужчин",
+      "image": "https://vlapozidis.github.io/msx/logo/r1137a9534d.jpg",
+      "playerLabel": "Мужской",
+      "action": "video:https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8"
+     },
+     {
+      "title": "Наша тема",
+      "titleFooter": "Путешествия и природа",
+      "image": "https://vlapozidis.github.io/msx/logo/rafd8b391c5.jpg",
+      "playerLabel": "Наша тема",
+      "action": "video:https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8"
+     },
+     {
+      "title": "Конгресс ТВ",
+      "titleFooter": "Конференции и лекции",
+      "image": "https://vlapozidis.github.io/msx/logo/rd67032bb0c.jpg",
+      "playerLabel": "Конгресс ТВ",
+      "action": "video:https://live-3.otcnet.ru/congresstv/index.m3u8"
      }
     ]
    }
@@ -1570,7 +1647,7 @@
   {
    "icon": "schedule",
    "label": "Другое время",
-   "extensionLabel": "14",
+   "extensionLabel": "15",
    "data": {
     "type": "list",
     "headline": "Другое время",
@@ -1679,6 +1756,13 @@
       "image": "https://vlapozidis.github.io/msx/logo/rcdc43b03cc.jpg",
       "playerLabel": "Carousel +4",
       "action": "video:http://185.37.150.46/Karusel/index.m3u8"
+     },
+     {
+      "title": "Россия К +2",
+      "titleFooter": "Культура, другое время",
+      "image": "https://vlapozidis.github.io/msx/logo/rf501cce122.jpg",
+      "playerLabel": "Россия К +2",
+      "action": "video:https://stream.smotrim.ru/hls2/russia_k_dubl1/playlist_5.m3u8"
      }
     ]
    }
@@ -2375,6 +2459,476 @@
       "image": "https://vlapozidis.github.io/msx/logo/g0643cead8a.jpg",
       "playerLabel": "Best TV",
       "action": "video:http://push-int.siliconweb.com/bestTV/stream/playlist.m3u8"
+     }
+    ]
+   }
+  },
+  {
+   "type": "separator",
+   "label": "НЕ РАБОТАЮТ"
+  },
+  {
+   "icon": "tv-off",
+   "label": "Сейчас не работают",
+   "extensionLabel": "64",
+   "data": {
+    "type": "list",
+    "headline": "Сейчас не работают",
+    "template": {
+     "type": "default",
+     "layout": "0,0,6,1",
+     "color": "msx-glass",
+     "imageFiller": "cover",
+     "imageWidth": 1.6
+    },
+    "items": [
+     {
+      "title": "+TV",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/n5bedfe385b.jpg",
+      "playerLabel": "+TV",
+      "action": "video:https://stream.plustv.by/plustv-web/plustv/playlist.m3u8"
+     },
+     {
+      "title": "15+ Music",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/rbfdfc96deb.jpg",
+      "playerLabel": "15+ Music",
+      "action": "video:https://live.15plusmg.ru/memfs/ce3366b1-bf25-4e24-96bb-1adf0d44bd3d.m3u8"
+     },
+     {
+      "title": "Afontovo",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/rd2e7955f4b.jpg",
+      "playerLabel": "Afontovo",
+      "action": "video:https://stream.afontovo.ru/hd.m3u8"
+     },
+     {
+      "title": "Ala-Too 24",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/n20e0a1a8d7.jpg",
+      "playerLabel": "Ala-Too 24",
+      "action": "video:https://st2.mediabay.tv/KG_KTRK-Ala-too/playlist.m3u8"
+     },
+     {
+      "title": "alpha Cinema",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/r1e2e85b623.jpg",
+      "playerLabel": "alpha Cinema",
+      "action": "video:https://live.15plusmg.ru/memfs/b389173a-df4e-4171-8904-e249893e71eb.m3u8"
+     },
+     {
+      "title": "Belarus-1",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/n9c8de6d86c.jpg",
+      "playerLabel": "Belarus-1",
+      "action": "video:https://ngtrk.dc.beltelecom.by/ngtrk/_definst_/smil:belarus1.smil/playlist.m3u8"
+     },
+     {
+      "title": "Belarus-1 HD",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/n7336e25061.jpg",
+      "playerLabel": "Belarus-1 HD",
+      "action": "video:https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus1.smil/playlist.m3u8"
+     },
+     {
+      "title": "Belarus-2 HD",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/nfc4c2ad604.jpg",
+      "playerLabel": "Belarus-2 HD",
+      "action": "video:https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus2.smil/playlist.m3u8"
+     },
+     {
+      "title": "Belarus-24 HD",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/nd3d3f123a7.jpg",
+      "playerLabel": "Belarus-24 HD",
+      "action": "video:https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8"
+     },
+     {
+      "title": "Belarus-3 HD",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/n8b0d1ae777.jpg",
+      "playerLabel": "Belarus-3 HD",
+      "action": "video:https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus3.smil/playlist.m3u8"
+     },
+     {
+      "title": "Belarus-4 Vitebsk",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/n0cd3f3cefb.jpg",
+      "playerLabel": "Belarus-4 Vitebsk",
+      "action": "video:https://ngtrk.dc.beltelecom.by/vtv/bt4.stream/playlist.m3u8"
+     },
+     {
+      "title": "Belarus-5",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/n7ce63e2142.jpg",
+      "playerLabel": "Belarus-5",
+      "action": "video:https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8"
+     },
+     {
+      "title": "Belarus-5 Internet",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/n420345cbdf.jpg",
+      "playerLabel": "Belarus-5 Internet",
+      "action": "video:https://edge59.dc.beltelecom.by/ngtrk/smil:belarus5int.smil/playlist.m3u8"
+     },
+     {
+      "title": "BRIDGE Dance",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/r5cfafebbf7.jpg",
+      "playerLabel": "BRIDGE Dance",
+      "action": "video:https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff09f290affe00013a80a9/720p.m3u8"
+     },
+     {
+      "title": "BRIDGE Jazz",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/r7815e00ae3.jpg",
+      "playerLabel": "BRIDGE Jazz",
+      "action": "video:https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0a0390affe00013a80aa/720p.m3u8"
+     },
+     {
+      "title": "BRIDGE Rap",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/r3c9a22811d.jpg",
+      "playerLabel": "BRIDGE Rap",
+      "action": "video:https://bridgemedia-hls.cdnvideo.ru/hls/live/6affed9990affe00013a80b1/720p.m3u8"
+     },
+     {
+      "title": "BRIDGE RNB",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/r2e3b63375a.jpg",
+      "playerLabel": "BRIDGE RNB",
+      "action": "video:https://bridgemedia-hls.cdnvideo.ru/hls/live/6affedb990affe00013a80b2/720p.m3u8"
+     },
+     {
+      "title": "BRIDGE Soul",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/r6f4fd956e5.jpg",
+      "playerLabel": "BRIDGE Soul",
+      "action": "video:https://bridgemedia-hls.cdnvideo.ru/hls/live/6affed7590affe00013a80b0/720p.m3u8"
+     },
+     {
+      "title": "BRIDGE Symphony",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/rbc3a1bbb22.jpg",
+      "playerLabel": "BRIDGE Symphony",
+      "action": "video:https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0d2a81d78600017e02c2/720p.m3u8"
+     },
+     {
+      "title": "BRIDGE Vostok",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/rc2e352591d.jpg",
+      "playerLabel": "BRIDGE Vostok",
+      "action": "video:https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff1b6881d78600017e02c5/720p.m3u8"
+     },
+     {
+      "title": "Channel 4",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/r9be67eb57c.jpg",
+      "playerLabel": "Channel 4",
+      "action": "video:https://river-3-370.rtbcdn.ru/stream/genetta-316.m9.rutube.ru/60Ro5OWl7WWOswbVMQlqFw/1795975765/c6f66b644424c117f41e48062719ceed/576p_stream.m3u8"
+     },
+     {
+      "title": "Cinema",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/r7b7a33279d.jpg",
+      "playerLabel": "Cinema",
+      "action": "video:http://catchup.videoline.ru/cinema/playlist.m3u8"
+     },
+     {
+      "title": "Don 24",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/rf8117346a6.jpg",
+      "playerLabel": "Don 24",
+      "action": "video:https://donmedia.bonus-tv.ru/cdn/donmedia/playlist.m3u8"
+     },
+     {
+      "title": "ETV+",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/n729cfec8b4.jpg",
+      "playerLabel": "ETV+",
+      "action": "video:https://sb.err.ee/live/etvpluss.m3u8"
+     },
+     {
+      "title": "Gorodskoy telekanal",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/ref09a29d48.jpg",
+      "playerLabel": "Gorodskoy telekanal",
+      "action": "video:https://gtk.tv/hls/gtyar.m3u8"
+     },
+     {
+      "title": "Kuban 24",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/r65572fde16.jpg",
+      "playerLabel": "Kuban 24",
+      "action": "video:http://dmi3y-tv.online/hls/zabava/region/MAYK/CH_MAYKOP.m3u8"
+     },
+     {
+      "title": "Kuban 24 SD",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/rd13022c6f7.jpg",
+      "playerLabel": "Kuban 24 SD",
+      "action": "video:https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R04_KUBAN24/variant.m3u8"
+     },
+     {
+      "title": "Legendarnyy 24",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/r30cfe73640.jpg",
+      "playerLabel": "Legendarnyy 24",
+      "action": "video:https://sevas.1tvcrimea.ru/legendarniy24.m3u8"
+     },
+     {
+      "title": "LenTV24",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/r563931b5fc.jpg",
+      "playerLabel": "LenTV24",
+      "action": "video:https://player.smotrim.ru/iframe/stream/live_id/3e95d201-f87d-4ac1-8897-db2c66bb9657"
+     },
+     {
+      "title": "Millet",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/r4fbc1071a6.jpg",
+      "playerLabel": "Millet",
+      "action": "video:https://live1.1tvcrimea.ru/milletlive.m3u8"
+     },
+     {
+      "title": "Mini Disco",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/ree36e70ac5.jpg",
+      "playerLabel": "Mini Disco",
+      "action": "video:https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff1c3190affe00013a80ac/720p.m3u8"
+     },
+     {
+      "title": "Mir +2",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/r14e3b15304.jpg",
+      "playerLabel": "Mir +2",
+      "action": "video:http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv2_2500/playlist.m3u8"
+     },
+     {
+      "title": "Mir +7",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/rbb083772d7.jpg",
+      "playerLabel": "Mir +7",
+      "action": "video:http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv7_2500/playlist.m3u8"
+     },
+     {
+      "title": "MTRK",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/n35d8969552.jpg",
+      "playerLabel": "MTRK",
+      "action": "video:https://tvcdn01.esilnet.kz/tv/mtrk/index.m3u8"
+     },
+     {
+      "title": "Music",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/n5fe5f7bc69.jpg",
+      "playerLabel": "Music",
+      "action": "video:https://st2.mediabay.tv/KG_KTRK-Muzika/index.m3u8"
+     },
+     {
+      "title": "MuzzOne",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/n7acab6f2f0.jpg",
+      "playerLabel": "MuzzOne",
+      "action": "video:https://streams.adapto.kz/hls/live/muzzone/main_stream.m3u8"
+     },
+     {
+      "title": "NovgorOblTV",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/r5100d2ac3f.jpg",
+      "playerLabel": "NovgorOblTV",
+      "action": "video:https://rt-nw-novg-htlive.cdn.ngenix.net/hls/CH_R02_NOVGORODTV/variant.m3u8"
+     },
+     {
+      "title": "NTK 21",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/r7b3b14b555.jpg",
+      "playerLabel": "NTK 21",
+      "action": "video:https://s97982.cdn.ngenix.net/hls/CH_R79_OTT_DV_HVSK_NTK/variant.m3u8"
+     },
+     {
+      "title": "Osetiya-Iryston",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/r77aff2fe4b.jpg",
+      "playerLabel": "Osetiya-Iryston",
+      "action": "video:https://osir.mediacdn.ru/cdn/osetia/playlist.m3u8"
+     },
+     {
+      "title": "Patriot",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/rbfef7d5515.jpg",
+      "playerLabel": "Patriot",
+      "action": "video:https://stream.smotrim.ru/hls2/static/playlist_4.m3u8"
+     },
+     {
+      "title": "Perviy Informationniy …",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/n5655fd967b.jpg",
+      "playerLabel": "Perviy Informationniy …",
+      "action": "video:https://ngtrk.dc.beltelecom.by/ngtrk/smil:informacionnyy.smil/playlist.m3u8"
+     },
+     {
+      "title": "Perviy Krymskiy",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/rd042aefcfb.jpg",
+      "playerLabel": "Perviy Krymskiy",
+      "action": "video:https://live1.1tvcrimea.ru/1tvcrimea.m3u8"
+     },
+     {
+      "title": "Qonaev Media",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/n05e564913f.jpg",
+      "playerLabel": "Qonaev Media",
+      "action": "video:https://s.qonaevtv.kz/live/qonaev/playlist.m3u8"
+     },
+     {
+      "title": "Radio Shanson",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/rcfedbdbfbd.jpg",
+      "playerLabel": "Radio Shanson",
+      "action": "video:http://chanson-video.hostingradio.ru:8080/hls/chansonabr/live.m3u8"
+     },
+     {
+      "title": "Rika TV",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/n51884d8552.jpg",
+      "playerLabel": "Rika TV",
+      "action": "video:https://live-rikatv.cdnvideo.ru/rikatv/rikatv_tcode.sdp/playlist.m3u8"
+     },
+     {
+      "title": "RU.TV Kids",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/re856f2f742.jpg",
+      "playerLabel": "RU.TV Kids",
+      "action": "video:https://rutvkids.ru/live/efir/index.m3u8"
+     },
+     {
+      "title": "Russia-24",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/r7d8a55ae90.jpg",
+      "playerLabel": "Russia-24",
+      "action": "video:https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8"
+     },
+     {
+      "title": "RZD TV",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/r8db570e9b3.jpg",
+      "playerLabel": "RZD TV",
+      "action": "video:http://hls.tva.cdnvideo.ru/tva/tvahd.sdp/playlist.m3u8"
+     },
+     {
+      "title": "Silk Way Cinema",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/n8670c072ed.jpg",
+      "playerLabel": "Silk Way Cinema",
+      "action": "video:https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8"
+     },
+     {
+      "title": "Simferopol 24",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/r2a17d6d0bc.jpg",
+      "playerLabel": "Simferopol 24",
+      "action": "video:https://simf.1tvcrimea.ru/simferopol24.m3u8"
+     },
+     {
+      "title": "Solovyov Live",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/rb58c2c44ee.jpg",
+      "playerLabel": "Solovyov Live",
+      "action": "video:https://stream.smotrim.ru/hls2/solovievlive/playlist_6.m3u8"
+     },
+     {
+      "title": "SONGTV Russia",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/r88838825c2.jpg",
+      "playerLabel": "SONGTV Russia",
+      "action": "video:https://songtv.hls.iptvdc.com/web-russia/playlist.m3u8"
+     },
+     {
+      "title": "Soyuzny",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/r57a628eb31.jpg",
+      "playerLabel": "Soyuzny",
+      "action": "video:https://souzny.mediacdn.ru/cdn/souzny/playlist.m3u8"
+     },
+     {
+      "title": "Sport",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/n916ac88056.jpg",
+      "playerLabel": "Sport",
+      "action": "video:https://st2.mediabay.tv/KG_KTRK-Sport/index.m3u8"
+     },
+     {
+      "title": "Start Triumf",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/r04aeeb886a.jpg",
+      "playerLabel": "Start Triumf",
+      "action": "video:https://bl.webcaster.pro/media/playlist/free_fe8dc1b768a84b8b0333db826471f17e_hd/33_85479982/1080p/8666c3e935faf6ef47ffd601e8e48868/4821408969.m3u8"
+     },
+     {
+      "title": "TDK 42",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/n422f20ff77.jpg",
+      "playerLabel": "TDK 42",
+      "action": "video:https://live-tdk42kz.cdnvideo.ru/tdk42kz/tdk42kz_720.smil/playlist.m3u8"
+     },
+     {
+      "title": "TeleDom",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/r5423ef3f6b.jpg",
+      "playerLabel": "TeleDom",
+      "action": "video:https://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8"
+     },
+     {
+      "title": "TSV",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/neaa96c43c9.jpg",
+      "playerLabel": "TSV",
+      "action": "video:https://tsv.md/stream/hls/tsv-online/index.m3u8"
+     },
+     {
+      "title": "TVK",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/r9c93e5c35c.jpg",
+      "playerLabel": "TVK",
+      "action": "video:https://air.tvk6.ru/tvk24/playlist.m3u8"
+     },
+     {
+      "title": "Ulytau",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/nb363cfba39.jpg",
+      "playerLabel": "Ulytau",
+      "action": "video:https://ulytau.tv/hls/master.m3u8"
+     },
+     {
+      "title": "Vera 24",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/r6c0c6c0b4c.jpg",
+      "playerLabel": "Vera 24",
+      "action": "video:https://5f05e059699ae.streamlock.net/WEB_Vera24/ngrp:Vera24.stream-adaptive/playlist.m3u8"
+     },
+     {
+      "title": "Verba",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/rda1d911e01.jpg",
+      "playerLabel": "Verba",
+      "action": "video:https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0d0f81d78600017e02c1/720p.m3u8"
+     },
+     {
+      "title": "Volga",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/r91c0afe9bd.jpg",
+      "playerLabel": "Volga",
+      "action": "video:http://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Volga/hls/1920x1080@4504/playlist.m3u8"
+     },
+     {
+      "title": "YaPervyy",
+      "titleFooter": "Сейчас не показывает",
+      "image": "https://vlapozidis.github.io/msx/logo/rd04927e470.jpg",
+      "playerLabel": "YaPervyy",
+      "action": "video:https://yaroslavl.mediacdn.ru/cdn/pervyaroslavsk/playlist.m3u8"
      }
     ]
    }
