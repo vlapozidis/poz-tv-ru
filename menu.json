@@ -710,11 +710,11 @@
   },
   {
    "icon": "local-movies",
-   "label": "Зарубежные фильмы",
+   "label": "Фильмы на русском",
    "extensionLabel": "34",
    "data": {
     "type": "list",
-    "headline": "Зарубежные фильмы",
+    "headline": "Фильмы на русском",
     "template": {
      "type": "default",
      "layout": "0,0,6,1",
@@ -752,7 +752,7 @@
       "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=VsLyFNnlZaE"
      },
      {
-      "title": "Секретный агент на задании",
+      "title": "Секретный агент",
       "titleFooter": "Боевик · 1 ч 25 мин",
       "image": "https://i.ytimg.com/vi/BInEsSBtJlo/mqdefault.jpg",
       "playerLabel": "Секретный агент на задании",
@@ -766,63 +766,63 @@
       "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=DJ7lc89CP9o"
      },
      {
-      "title": "Атака рептилоидов начинается",
+      "title": "Атака рептилоидов",
       "titleFooter": "Боевик · 1 ч 27 мин",
       "image": "https://i.ytimg.com/vi/eaWIuJkSRRQ/mqdefault.jpg",
       "playerLabel": "Атака рептилоидов начинается",
       "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=eaWIuJkSRRQ"
      },
      {
-      "title": "Гигантские крокодилы атакуют…",
+      "title": "Гигантские крокодилы",
       "titleFooter": "Боевик · 1 ч 22 мин",
       "image": "https://i.ytimg.com/vi/yDuQn9S-tRE/mqdefault.jpg",
       "playerLabel": "Гигантские крокодилы атакуют…",
       "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=yDuQn9S-tRE"
      },
      {
-      "title": "День сурка по американски",
+      "title": "Американский сурок",
       "titleFooter": "Боевик · 1 ч 44 мин",
       "image": "https://i.ytimg.com/vi/P74vxBdY_W8/mqdefault.jpg",
       "playerLabel": "День сурка по американски",
       "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=P74vxBdY_W8"
      },
      {
-      "title": "Мир на пороге ядерной войны",
+      "title": "На пороге войны",
       "titleFooter": "Боевик · 1 ч 25 мин",
       "image": "https://i.ytimg.com/vi/VGlE7TYEBMw/mqdefault.jpg",
       "playerLabel": "Мир на пороге ядерной войны",
       "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=VGlE7TYEBMw"
      },
      {
-      "title": "Извержение вулкана застало их…",
+      "title": "Извержение вулкана",
       "titleFooter": "Фильм · 1 ч 32 мин",
       "image": "https://i.ytimg.com/vi/ZOgBHLok7mA/mqdefault.jpg",
       "playerLabel": "Извержение вулкана застало их…",
       "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ZOgBHLok7mA"
      },
      {
-      "title": "Невероятные приключения людей с…",
+      "title": "Люди с небес",
       "titleFooter": "Фильм · 1 ч 37 мин",
       "image": "https://i.ytimg.com/vi/QXUp3scc59k/mqdefault.jpg",
       "playerLabel": "Невероятные приключения людей с…",
       "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=QXUp3scc59k"
      },
      {
-      "title": "Они смогли посмотреть сегодня в…",
+      "title": "Завтрашний день",
       "titleFooter": "Фантастика · 1 ч 41 мин",
       "image": "https://i.ytimg.com/vi/qYUxeRS-sQk/mqdefault.jpg",
       "playerLabel": "Они смогли посмотреть сегодня в…",
       "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=qYUxeRS-sQk"
      },
      {
-      "title": "Храбрые солдаты сражаются с…",
+      "title": "Доисторический хищник",
       "titleFooter": "Боевик · 1 ч 22 мин",
       "image": "https://i.ytimg.com/vi/2vFkYsML36M/mqdefault.jpg",
       "playerLabel": "Храбрые солдаты сражаются с…",
       "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=2vFkYsML36M"
      },
      {
-      "title": "Они пробудили Мумию",
+      "title": "Пробуждение мумии",
       "titleFooter": "Фильм · 1 ч 19 мин",
       "image": "https://i.ytimg.com/vi/8vaM9ylbeg4/mqdefault.jpg",
       "playerLabel": "Они пробудили Мумию",
@@ -836,7 +836,7 @@
       "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=AHdX4mqc-yI"
      },
      {
-      "title": "Невероятные приключения",
+      "title": "Сокровища пещеры",
       "titleFooter": "Боевик · 1 ч 37 мин",
       "image": "https://i.ytimg.com/vi/b_XPPKPgB2U/mqdefault.jpg",
       "playerLabel": "Невероятные приключения",
@@ -850,14 +850,14 @@
       "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=5qAFmeIG-3o"
      },
      {
-      "title": "Самолет спасает от ядерной…",
+      "title": "Ядерная катастрофа",
       "titleFooter": "Боевик · 1 ч 18 мин",
       "image": "https://i.ytimg.com/vi/F3AWrM_GQQE/mqdefault.jpg",
       "playerLabel": "Самолет спасает от ядерной…",
       "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=F3AWrM_GQQE"
      },
      {
-      "title": "Военные взяли под контроль то,…",
+      "title": "Остатки человечества",
       "titleFooter": "Фантастика · 1 ч 25 мин",
       "image": "https://i.ytimg.com/vi/Si4YMee8hZg/mqdefault.jpg",
       "playerLabel": "Военные взяли под контроль то,…",
@@ -878,7 +878,7 @@
       "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=zMl77Uk2xC8"
      },
      {
-      "title": "Сильный триллер на реальных…",
+      "title": "На реальных событиях",
       "titleFooter": "Триллер · 1 ч 32 мин",
       "image": "https://i.ytimg.com/vi/bTh4csNDN5o/mqdefault.jpg",
       "playerLabel": "Сильный триллер на реальных…",
@@ -892,14 +892,14 @@
       "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=QUoxOza7ceQ"
      },
      {
-      "title": "Мощный фильм советуем посмотреть",
+      "title": "Ужасы и триллер",
       "titleFooter": "Ужасы · 1 ч 38 мин",
       "image": "https://i.ytimg.com/vi/hQoG9a8z1Ak/mqdefault.jpg",
       "playerLabel": "Мощный фильм советуем посмотреть",
       "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=hQoG9a8z1Ak"
      },
      {
-      "title": "Мощнейший боевик на канале",
+      "title": "Мощный боевик",
       "titleFooter": "Боевик · 1 ч 34 мин",
       "image": "https://i.ytimg.com/vi/bVgom7VW1ec/mqdefault.jpg",
       "playerLabel": "Мощнейший боевик на канале",
@@ -913,7 +913,7 @@
       "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=SHaiDvIdOwE"
      },
      {
-      "title": "Невероятная фантастика. Ученые…",
+      "title": "Чёрная дыра",
       "titleFooter": "Триллер · 1 ч 28 мин",
       "image": "https://i.ytimg.com/vi/rk7Ce6XVJak/mqdefault.jpg",
       "playerLabel": "Невероятная фантастика. Ученые…",
@@ -934,7 +934,7 @@
       "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=AxDuf5TcqBk"
      },
      {
-      "title": "Скотт Эдкинс и Стю Беннет в…",
+      "title": "Эдкинс и Беннет",
       "titleFooter": "Боевик · 1 ч 34 мин",
       "image": "https://i.ytimg.com/vi/3xOKeFJ_fIE/mqdefault.jpg",
       "playerLabel": "Скотт Эдкинс и Стю Беннет в…",
@@ -955,7 +955,7 @@
       "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=MrLwl0he2lM"
      },
      {
-      "title": "Они испытывают самую стращную…",
+      "title": "Опасные испытания",
       "titleFooter": "Фантастика · 1 ч 27 мин",
       "image": "https://i.ytimg.com/vi/MXRZLBYNVYQ/mqdefault.jpg",
       "playerLabel": "Они испытывают самую стращную…",
