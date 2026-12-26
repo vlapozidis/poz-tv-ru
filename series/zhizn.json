@@ -1,0 +1,55 @@
+{
+ "type": "list",
+ "headline": "Моя жизнь",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "2 ч 15 мин",
+   "image": "https://i.ytimg.com/vi/BMgHa7ndIP4/mqdefault.jpg",
+   "playerLabel": "Моя жизнь · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=BMgHa7ndIP4"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "2 ч 23 мин",
+   "image": "https://i.ytimg.com/vi/0ltsi-FhUZs/mqdefault.jpg",
+   "playerLabel": "Моя жизнь · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=0ltsi-FhUZs"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "2 ч",
+   "image": "https://i.ytimg.com/vi/37Rpur9X3pk/mqdefault.jpg",
+   "playerLabel": "Моя жизнь · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=37Rpur9X3pk"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "2 ч 4 мин",
+   "image": "https://i.ytimg.com/vi/iPhLOtGjMEU/mqdefault.jpg",
+   "playerLabel": "Моя жизнь · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=iPhLOtGjMEU"
+  },
+  {
+   "title": "5 серия",
+   "titleFooter": "2 ч 3 мин",
+   "image": "https://i.ytimg.com/vi/U8Srryza3Dw/mqdefault.jpg",
+   "playerLabel": "Моя жизнь · 5 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=U8Srryza3Dw"
+  },
+  {
+   "title": "6 серия",
+   "titleFooter": "2 ч",
+   "image": "https://i.ytimg.com/vi/R4phOnw11SQ/mqdefault.jpg",
+   "playerLabel": "Моя жизнь · 6 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=R4phOnw11SQ"
+  }
+ ]
+}

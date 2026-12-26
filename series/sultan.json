@@ -1,0 +1,76 @@
+{
+ "type": "list",
+ "headline": "Султан моего сердца",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "2 ч 20 мин",
+   "image": "https://i.ytimg.com/vi/MZT3LMbm4NU/mqdefault.jpg",
+   "playerLabel": "Султан моего сердца · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=MZT3LMbm4NU"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "2 ч 15 мин",
+   "image": "https://i.ytimg.com/vi/7SRe6CQI3dc/mqdefault.jpg",
+   "playerLabel": "Султан моего сердца · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=7SRe6CQI3dc"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "1 ч 45 мин",
+   "image": "https://i.ytimg.com/vi/-Fd0rgnaDnY/mqdefault.jpg",
+   "playerLabel": "Султан моего сердца · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=-Fd0rgnaDnY"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "2 ч 5 мин",
+   "image": "https://i.ytimg.com/vi/iKIDK5fiH50/mqdefault.jpg",
+   "playerLabel": "Султан моего сердца · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=iKIDK5fiH50"
+  },
+  {
+   "title": "5 серия",
+   "titleFooter": "1 ч 54 мин",
+   "image": "https://i.ytimg.com/vi/dfCdcjq9NLU/mqdefault.jpg",
+   "playerLabel": "Султан моего сердца · 5 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=dfCdcjq9NLU"
+  },
+  {
+   "title": "6 серия",
+   "titleFooter": "1 ч 50 мин",
+   "image": "https://i.ytimg.com/vi/laR2mIM95QM/mqdefault.jpg",
+   "playerLabel": "Султан моего сердца · 6 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=laR2mIM95QM"
+  },
+  {
+   "title": "7 серия",
+   "titleFooter": "2 ч 14 мин",
+   "image": "https://i.ytimg.com/vi/ezD1bQyEYmQ/mqdefault.jpg",
+   "playerLabel": "Султан моего сердца · 7 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ezD1bQyEYmQ"
+  },
+  {
+   "title": "8 серия",
+   "titleFooter": "2 ч 19 мин",
+   "image": "https://i.ytimg.com/vi/0-_2mVDl30A/mqdefault.jpg",
+   "playerLabel": "Султан моего сердца · 8 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=0-_2mVDl30A"
+  },
+  {
+   "title": "9 серия",
+   "titleFooter": "2 ч 19 мин",
+   "image": "https://i.ytimg.com/vi/cLvlouqo8Ss/mqdefault.jpg",
+   "playerLabel": "Султан моего сердца · 9 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=cLvlouqo8Ss"
+  }
+ ]
+}

@@ -1,0 +1,209 @@
+{
+ "type": "list",
+ "headline": "Душа не слышит",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "40 мин",
+   "image": "https://i.ytimg.com/vi/Bo6tqV90y2U/mqdefault.jpg",
+   "playerLabel": "Душа не слышит · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Bo6tqV90y2U"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "42 мин",
+   "image": "https://i.ytimg.com/vi/-aoJaM6_AME/mqdefault.jpg",
+   "playerLabel": "Душа не слышит · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=-aoJaM6_AME"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "42 мин",
+   "image": "https://i.ytimg.com/vi/0X_2iSVgmoI/mqdefault.jpg",
+   "playerLabel": "Душа не слышит · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=0X_2iSVgmoI"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "41 мин",
+   "image": "https://i.ytimg.com/vi/MjTqyNlcsFk/mqdefault.jpg",
+   "playerLabel": "Душа не слышит · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=MjTqyNlcsFk"
+  },
+  {
+   "title": "5 серия",
+   "titleFooter": "43 мин",
+   "image": "https://i.ytimg.com/vi/YPg6H7LPsos/mqdefault.jpg",
+   "playerLabel": "Душа не слышит · 5 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=YPg6H7LPsos"
+  },
+  {
+   "title": "6 серия",
+   "titleFooter": "41 мин",
+   "image": "https://i.ytimg.com/vi/zexQe8-TOJk/mqdefault.jpg",
+   "playerLabel": "Душа не слышит · 6 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=zexQe8-TOJk"
+  },
+  {
+   "title": "7 серия",
+   "titleFooter": "40 мин",
+   "image": "https://i.ytimg.com/vi/aRc3_yoJ7CU/mqdefault.jpg",
+   "playerLabel": "Душа не слышит · 7 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=aRc3_yoJ7CU"
+  },
+  {
+   "title": "8 серия",
+   "titleFooter": "38 мин",
+   "image": "https://i.ytimg.com/vi/MPfJ35f-JF8/mqdefault.jpg",
+   "playerLabel": "Душа не слышит · 8 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=MPfJ35f-JF8"
+  },
+  {
+   "title": "9 серия",
+   "titleFooter": "39 мин",
+   "image": "https://i.ytimg.com/vi/OaEZ-e_paYY/mqdefault.jpg",
+   "playerLabel": "Душа не слышит · 9 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=OaEZ-e_paYY"
+  },
+  {
+   "title": "10 серия",
+   "titleFooter": "44 мин",
+   "image": "https://i.ytimg.com/vi/03IUQlWVaXM/mqdefault.jpg",
+   "playerLabel": "Душа не слышит · 10 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=03IUQlWVaXM"
+  },
+  {
+   "title": "11 серия",
+   "titleFooter": "41 мин",
+   "image": "https://i.ytimg.com/vi/H7EcrEI9EH4/mqdefault.jpg",
+   "playerLabel": "Душа не слышит · 11 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=H7EcrEI9EH4"
+  },
+  {
+   "title": "12 серия",
+   "titleFooter": "40 мин",
+   "image": "https://i.ytimg.com/vi/dziL-Cwez8o/mqdefault.jpg",
+   "playerLabel": "Душа не слышит · 12 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=dziL-Cwez8o"
+  },
+  {
+   "title": "13 серия",
+   "titleFooter": "40 мин",
+   "image": "https://i.ytimg.com/vi/aParBSUaahw/mqdefault.jpg",
+   "playerLabel": "Душа не слышит · 13 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=aParBSUaahw"
+  },
+  {
+   "title": "14 серия",
+   "titleFooter": "39 мин",
+   "image": "https://i.ytimg.com/vi/7n0IJ2yIoIo/mqdefault.jpg",
+   "playerLabel": "Душа не слышит · 14 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=7n0IJ2yIoIo"
+  },
+  {
+   "title": "15 серия",
+   "titleFooter": "41 мин",
+   "image": "https://i.ytimg.com/vi/GMSOGPgWPIc/mqdefault.jpg",
+   "playerLabel": "Душа не слышит · 15 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=GMSOGPgWPIc"
+  },
+  {
+   "title": "16 серия",
+   "titleFooter": "44 мин",
+   "image": "https://i.ytimg.com/vi/UpcAlLCpeB0/mqdefault.jpg",
+   "playerLabel": "Душа не слышит · 16 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=UpcAlLCpeB0"
+  },
+  {
+   "title": "17 серия",
+   "titleFooter": "42 мин",
+   "image": "https://i.ytimg.com/vi/FSge2XwiwSA/mqdefault.jpg",
+   "playerLabel": "Душа не слышит · 17 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=FSge2XwiwSA"
+  },
+  {
+   "title": "18 серия",
+   "titleFooter": "42 мин",
+   "image": "https://i.ytimg.com/vi/-LmHHmJ7CRA/mqdefault.jpg",
+   "playerLabel": "Душа не слышит · 18 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=-LmHHmJ7CRA"
+  },
+  {
+   "title": "19 серия",
+   "titleFooter": "43 мин",
+   "image": "https://i.ytimg.com/vi/hbACFtEcpbU/mqdefault.jpg",
+   "playerLabel": "Душа не слышит · 19 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=hbACFtEcpbU"
+  },
+  {
+   "title": "20 серия",
+   "titleFooter": "39 мин",
+   "image": "https://i.ytimg.com/vi/55gQ_oQMctA/mqdefault.jpg",
+   "playerLabel": "Душа не слышит · 20 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=55gQ_oQMctA"
+  },
+  {
+   "title": "21 серия",
+   "titleFooter": "39 мин",
+   "image": "https://i.ytimg.com/vi/Egu3q5T9B5I/mqdefault.jpg",
+   "playerLabel": "Душа не слышит · 21 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Egu3q5T9B5I"
+  },
+  {
+   "title": "22 серия",
+   "titleFooter": "37 мин",
+   "image": "https://i.ytimg.com/vi/EPaVT1F04Ho/mqdefault.jpg",
+   "playerLabel": "Душа не слышит · 22 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=EPaVT1F04Ho"
+  },
+  {
+   "title": "23 серия",
+   "titleFooter": "40 мин",
+   "image": "https://i.ytimg.com/vi/bwlkJ-yFkXg/mqdefault.jpg",
+   "playerLabel": "Душа не слышит · 23 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=bwlkJ-yFkXg"
+  },
+  {
+   "title": "24 серия",
+   "titleFooter": "38 мин",
+   "image": "https://i.ytimg.com/vi/1ASNmFD9n30/mqdefault.jpg",
+   "playerLabel": "Душа не слышит · 24 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=1ASNmFD9n30"
+  },
+  {
+   "title": "25 серия",
+   "titleFooter": "43 мин",
+   "image": "https://i.ytimg.com/vi/RFfus2z5ZzA/mqdefault.jpg",
+   "playerLabel": "Душа не слышит · 25 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=RFfus2z5ZzA"
+  },
+  {
+   "title": "26 серия",
+   "titleFooter": "37 мин",
+   "image": "https://i.ytimg.com/vi/AVbxhfuzHrY/mqdefault.jpg",
+   "playerLabel": "Душа не слышит · 26 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=AVbxhfuzHrY"
+  },
+  {
+   "title": "27 серия",
+   "titleFooter": "39 мин",
+   "image": "https://i.ytimg.com/vi/bzgknLmf7ug/mqdefault.jpg",
+   "playerLabel": "Душа не слышит · 27 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=bzgknLmf7ug"
+  },
+  {
+   "title": "28 серия",
+   "titleFooter": "44 мин",
+   "image": "https://i.ytimg.com/vi/VKn0naWJzzg/mqdefault.jpg",
+   "playerLabel": "Душа не слышит · 28 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=VKn0naWJzzg"
+  }
+ ]
+}

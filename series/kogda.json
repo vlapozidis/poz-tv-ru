@@ -1,0 +1,55 @@
+{
+ "type": "list",
+ "headline": "Возможно когда-нибудь",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "1 ч 58 мин",
+   "image": "https://i.ytimg.com/vi/hXIvbAe4IN8/mqdefault.jpg",
+   "playerLabel": "Возможно когда-нибудь · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=hXIvbAe4IN8"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "2 ч 6 мин",
+   "image": "https://i.ytimg.com/vi/s0l80_TQ-Ew/mqdefault.jpg",
+   "playerLabel": "Возможно когда-нибудь · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=s0l80_TQ-Ew"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "2 ч 11 мин",
+   "image": "https://i.ytimg.com/vi/5l8bg34nY1U/mqdefault.jpg",
+   "playerLabel": "Возможно когда-нибудь · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=5l8bg34nY1U"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "2 ч 5 мин",
+   "image": "https://i.ytimg.com/vi/RlY5fGOOlhE/mqdefault.jpg",
+   "playerLabel": "Возможно когда-нибудь · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=RlY5fGOOlhE"
+  },
+  {
+   "title": "5 серия",
+   "titleFooter": "1 ч 43 мин",
+   "image": "https://i.ytimg.com/vi/LPszLixOPro/mqdefault.jpg",
+   "playerLabel": "Возможно когда-нибудь · 5 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=LPszLixOPro"
+  },
+  {
+   "title": "6 серия",
+   "titleFooter": "2 ч 27 мин",
+   "image": "https://i.ytimg.com/vi/i1CTRiVBPAs/mqdefault.jpg",
+   "playerLabel": "Возможно когда-нибудь · 6 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=i1CTRiVBPAs"
+  }
+ ]
+}

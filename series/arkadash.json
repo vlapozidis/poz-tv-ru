@@ -1,0 +1,223 @@
+{
+ "type": "list",
+ "headline": "Аркадашлар Ийидир",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "40 мин",
+   "image": "https://i.ytimg.com/vi/IFLAaZ_vy7I/mqdefault.jpg",
+   "playerLabel": "Аркадашлар Ийидир · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=IFLAaZ_vy7I"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "41 мин",
+   "image": "https://i.ytimg.com/vi/kSb9mTjX5yM/mqdefault.jpg",
+   "playerLabel": "Аркадашлар Ийидир · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=kSb9mTjX5yM"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "35 мин",
+   "image": "https://i.ytimg.com/vi/3nNFjTs4hVM/mqdefault.jpg",
+   "playerLabel": "Аркадашлар Ийидир · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=3nNFjTs4hVM"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "44 мин",
+   "image": "https://i.ytimg.com/vi/9X6_MkXnFAY/mqdefault.jpg",
+   "playerLabel": "Аркадашлар Ийидир · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=9X6_MkXnFAY"
+  },
+  {
+   "title": "5 серия",
+   "titleFooter": "44 мин",
+   "image": "https://i.ytimg.com/vi/cDntjLhTydo/mqdefault.jpg",
+   "playerLabel": "Аркадашлар Ийидир · 5 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=cDntjLhTydo"
+  },
+  {
+   "title": "6 серия",
+   "titleFooter": "40 мин",
+   "image": "https://i.ytimg.com/vi/r7RkpMPzgbA/mqdefault.jpg",
+   "playerLabel": "Аркадашлар Ийидир · 6 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=r7RkpMPzgbA"
+  },
+  {
+   "title": "7 серия",
+   "titleFooter": "41 мин",
+   "image": "https://i.ytimg.com/vi/FNMq_MlDiik/mqdefault.jpg",
+   "playerLabel": "Аркадашлар Ийидир · 7 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=FNMq_MlDiik"
+  },
+  {
+   "title": "8 серия",
+   "titleFooter": "39 мин",
+   "image": "https://i.ytimg.com/vi/s8jmXnfZJXM/mqdefault.jpg",
+   "playerLabel": "Аркадашлар Ийидир · 8 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=s8jmXnfZJXM"
+  },
+  {
+   "title": "9 серия",
+   "titleFooter": "45 мин",
+   "image": "https://i.ytimg.com/vi/Km-ydcPTZys/mqdefault.jpg",
+   "playerLabel": "Аркадашлар Ийидир · 9 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Km-ydcPTZys"
+  },
+  {
+   "title": "10 серия",
+   "titleFooter": "42 мин",
+   "image": "https://i.ytimg.com/vi/jOF3tTIFhAY/mqdefault.jpg",
+   "playerLabel": "Аркадашлар Ийидир · 10 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=jOF3tTIFhAY"
+  },
+  {
+   "title": "11 серия",
+   "titleFooter": "40 мин",
+   "image": "https://i.ytimg.com/vi/zbXZJBGNsvk/mqdefault.jpg",
+   "playerLabel": "Аркадашлар Ийидир · 11 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=zbXZJBGNsvk"
+  },
+  {
+   "title": "12 серия",
+   "titleFooter": "41 мин",
+   "image": "https://i.ytimg.com/vi/D8pHtZscB6I/mqdefault.jpg",
+   "playerLabel": "Аркадашлар Ийидир · 12 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=D8pHtZscB6I"
+  },
+  {
+   "title": "13 серия",
+   "titleFooter": "41 мин",
+   "image": "https://i.ytimg.com/vi/WR2GISKD0Jg/mqdefault.jpg",
+   "playerLabel": "Аркадашлар Ийидир · 13 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=WR2GISKD0Jg"
+  },
+  {
+   "title": "14 серия",
+   "titleFooter": "40 мин",
+   "image": "https://i.ytimg.com/vi/AmNDMy0c3Wg/mqdefault.jpg",
+   "playerLabel": "Аркадашлар Ийидир · 14 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=AmNDMy0c3Wg"
+  },
+  {
+   "title": "15 серия",
+   "titleFooter": "54 мин",
+   "image": "https://i.ytimg.com/vi/nm49Pocc8AQ/mqdefault.jpg",
+   "playerLabel": "Аркадашлар Ийидир · 15 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=nm49Pocc8AQ"
+  },
+  {
+   "title": "16 серия",
+   "titleFooter": "43 мин",
+   "image": "https://i.ytimg.com/vi/ba9LZUhXQ00/mqdefault.jpg",
+   "playerLabel": "Аркадашлар Ийидир · 16 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ba9LZUhXQ00"
+  },
+  {
+   "title": "17 серия",
+   "titleFooter": "41 мин",
+   "image": "https://i.ytimg.com/vi/AAfvCjmyoLI/mqdefault.jpg",
+   "playerLabel": "Аркадашлар Ийидир · 17 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=AAfvCjmyoLI"
+  },
+  {
+   "title": "18 серия",
+   "titleFooter": "53 мин",
+   "image": "https://i.ytimg.com/vi/QBX_Px7vNf4/mqdefault.jpg",
+   "playerLabel": "Аркадашлар Ийидир · 18 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=QBX_Px7vNf4"
+  },
+  {
+   "title": "19 серия",
+   "titleFooter": "46 мин",
+   "image": "https://i.ytimg.com/vi/ePGmqNXBQ6g/mqdefault.jpg",
+   "playerLabel": "Аркадашлар Ийидир · 19 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ePGmqNXBQ6g"
+  },
+  {
+   "title": "20 серия",
+   "titleFooter": "52 мин",
+   "image": "https://i.ytimg.com/vi/s7OfM3UfCdo/mqdefault.jpg",
+   "playerLabel": "Аркадашлар Ийидир · 20 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=s7OfM3UfCdo"
+  },
+  {
+   "title": "21 серия",
+   "titleFooter": "48 мин",
+   "image": "https://i.ytimg.com/vi/mXM9kpO2Xu8/mqdefault.jpg",
+   "playerLabel": "Аркадашлар Ийидир · 21 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=mXM9kpO2Xu8"
+  },
+  {
+   "title": "22 серия",
+   "titleFooter": "46 мин",
+   "image": "https://i.ytimg.com/vi/a5Iu42ACmFY/mqdefault.jpg",
+   "playerLabel": "Аркадашлар Ийидир · 22 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=a5Iu42ACmFY"
+  },
+  {
+   "title": "23 серия",
+   "titleFooter": "43 мин",
+   "image": "https://i.ytimg.com/vi/8jzQwsZI6zw/mqdefault.jpg",
+   "playerLabel": "Аркадашлар Ийидир · 23 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=8jzQwsZI6zw"
+  },
+  {
+   "title": "24 серия",
+   "titleFooter": "45 мин",
+   "image": "https://i.ytimg.com/vi/fYocM6pl1QI/mqdefault.jpg",
+   "playerLabel": "Аркадашлар Ийидир · 24 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=fYocM6pl1QI"
+  },
+  {
+   "title": "25 серия",
+   "titleFooter": "40 мин",
+   "image": "https://i.ytimg.com/vi/vQMRVe-NEns/mqdefault.jpg",
+   "playerLabel": "Аркадашлар Ийидир · 25 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=vQMRVe-NEns"
+  },
+  {
+   "title": "26 серия",
+   "titleFooter": "43 мин",
+   "image": "https://i.ytimg.com/vi/yP_hIyQYxec/mqdefault.jpg",
+   "playerLabel": "Аркадашлар Ийидир · 26 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=yP_hIyQYxec"
+  },
+  {
+   "title": "27 серия",
+   "titleFooter": "49 мин",
+   "image": "https://i.ytimg.com/vi/57Th7AUTLLY/mqdefault.jpg",
+   "playerLabel": "Аркадашлар Ийидир · 27 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=57Th7AUTLLY"
+  },
+  {
+   "title": "28 серия",
+   "titleFooter": "44 мин",
+   "image": "https://i.ytimg.com/vi/zcS15PWAbXY/mqdefault.jpg",
+   "playerLabel": "Аркадашлар Ийидир · 28 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=zcS15PWAbXY"
+  },
+  {
+   "title": "29 серия",
+   "titleFooter": "45 мин",
+   "image": "https://i.ytimg.com/vi/9proY2ldfIQ/mqdefault.jpg",
+   "playerLabel": "Аркадашлар Ийидир · 29 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=9proY2ldfIQ"
+  },
+  {
+   "title": "30 серия",
+   "titleFooter": "40 мин",
+   "image": "https://i.ytimg.com/vi/geuFwMzr9oU/mqdefault.jpg",
+   "playerLabel": "Аркадашлар Ийидир · 30 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=geuFwMzr9oU"
+  }
+ ]
+}

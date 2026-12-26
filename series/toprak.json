@@ -1,0 +1,55 @@
+{
+ "type": "list",
+ "headline": "Топрак и Фидан",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 часть",
+   "titleFooter": "10 ч 33 мин",
+   "image": "https://i.ytimg.com/vi/bmS1UA990Pg/mqdefault.jpg",
+   "playerLabel": "Топрак и Фидан · 1 часть",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=bmS1UA990Pg"
+  },
+  {
+   "title": "2 часть",
+   "titleFooter": "10 ч 11 мин",
+   "image": "https://i.ytimg.com/vi/emBntUJ4W9I/mqdefault.jpg",
+   "playerLabel": "Топрак и Фидан · 2 часть",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=emBntUJ4W9I"
+  },
+  {
+   "title": "3 часть",
+   "titleFooter": "9 ч 55 мин",
+   "image": "https://i.ytimg.com/vi/Ssw_ml6_IA0/mqdefault.jpg",
+   "playerLabel": "Топрак и Фидан · 3 часть",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Ssw_ml6_IA0"
+  },
+  {
+   "title": "4 часть",
+   "titleFooter": "11 ч 45 мин",
+   "image": "https://i.ytimg.com/vi/ALrQGKMD9U8/mqdefault.jpg",
+   "playerLabel": "Топрак и Фидан · 4 часть",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ALrQGKMD9U8"
+  },
+  {
+   "title": "5 часть",
+   "titleFooter": "10 ч 28 мин",
+   "image": "https://i.ytimg.com/vi/_dbuYxXvSrs/mqdefault.jpg",
+   "playerLabel": "Топрак и Фидан · 5 часть",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=_dbuYxXvSrs"
+  },
+  {
+   "title": "6 часть",
+   "titleFooter": "6 ч 55 мин",
+   "image": "https://i.ytimg.com/vi/ol0XAWYHsS8/mqdefault.jpg",
+   "playerLabel": "Топрак и Фидан · 6 часть",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ol0XAWYHsS8"
+  }
+ ]
+}

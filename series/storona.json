@@ -1,0 +1,97 @@
+{
+ "type": "list",
+ "headline": "Моя левая сторона",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "2 ч 4 мин",
+   "image": "https://i.ytimg.com/vi/CZI4FQoVU3k/mqdefault.jpg",
+   "playerLabel": "Моя левая сторона · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=CZI4FQoVU3k"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "2 ч 5 мин",
+   "image": "https://i.ytimg.com/vi/A6Dpkhq9sMk/mqdefault.jpg",
+   "playerLabel": "Моя левая сторона · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=A6Dpkhq9sMk"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "2 ч 15 мин",
+   "image": "https://i.ytimg.com/vi/4Q4U-jlUQ5U/mqdefault.jpg",
+   "playerLabel": "Моя левая сторона · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=4Q4U-jlUQ5U"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "2 ч 19 мин",
+   "image": "https://i.ytimg.com/vi/KOBcxWkJ6KI/mqdefault.jpg",
+   "playerLabel": "Моя левая сторона · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=KOBcxWkJ6KI"
+  },
+  {
+   "title": "5 серия",
+   "titleFooter": "2 ч 21 мин",
+   "image": "https://i.ytimg.com/vi/u-iF2-rKQQE/mqdefault.jpg",
+   "playerLabel": "Моя левая сторона · 5 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=u-iF2-rKQQE"
+  },
+  {
+   "title": "6 серия",
+   "titleFooter": "2 ч 26 мин",
+   "image": "https://i.ytimg.com/vi/PsLpdgxehG4/mqdefault.jpg",
+   "playerLabel": "Моя левая сторона · 6 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=PsLpdgxehG4"
+  },
+  {
+   "title": "7 серия",
+   "titleFooter": "2 ч 10 мин",
+   "image": "https://i.ytimg.com/vi/UvRB8e-ahPQ/mqdefault.jpg",
+   "playerLabel": "Моя левая сторона · 7 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=UvRB8e-ahPQ"
+  },
+  {
+   "title": "8 серия",
+   "titleFooter": "2 ч 15 мин",
+   "image": "https://i.ytimg.com/vi/CV0NaHOpr3k/mqdefault.jpg",
+   "playerLabel": "Моя левая сторона · 8 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=CV0NaHOpr3k"
+  },
+  {
+   "title": "9 серия",
+   "titleFooter": "2 ч 23 мин",
+   "image": "https://i.ytimg.com/vi/2uHXC6EMqBI/mqdefault.jpg",
+   "playerLabel": "Моя левая сторона · 9 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=2uHXC6EMqBI"
+  },
+  {
+   "title": "10 серия",
+   "titleFooter": "2 ч 23 мин",
+   "image": "https://i.ytimg.com/vi/qlTWEsyIhn0/mqdefault.jpg",
+   "playerLabel": "Моя левая сторона · 10 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=qlTWEsyIhn0"
+  },
+  {
+   "title": "11 серия",
+   "titleFooter": "2 ч 30 мин",
+   "image": "https://i.ytimg.com/vi/UgMhnmdDQUk/mqdefault.jpg",
+   "playerLabel": "Моя левая сторона · 11 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=UgMhnmdDQUk"
+  },
+  {
+   "title": "12 серия",
+   "titleFooter": "2 ч 23 мин",
+   "image": "https://i.ytimg.com/vi/JPK9f72J6rE/mqdefault.jpg",
+   "playerLabel": "Моя левая сторона · 12 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=JPK9f72J6rE"
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "type": "list",
+ "headline": "Ранняя пташка",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "2 ч 12 мин",
+   "image": "https://i.ytimg.com/vi/Qonar488Rek/mqdefault.jpg",
+   "playerLabel": "Ранняя пташка · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Qonar488Rek"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "2 ч 12 мин",
+   "image": "https://i.ytimg.com/vi/weA6r4Ko3FQ/mqdefault.jpg",
+   "playerLabel": "Ранняя пташка · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=weA6r4Ko3FQ"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "2 ч 14 мин",
+   "image": "https://i.ytimg.com/vi/WwONWkp6xBE/mqdefault.jpg",
+   "playerLabel": "Ранняя пташка · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=WwONWkp6xBE"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "2 ч 14 мин",
+   "image": "https://i.ytimg.com/vi/41bqk5e1I6Q/mqdefault.jpg",
+   "playerLabel": "Ранняя пташка · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=41bqk5e1I6Q"
+  },
+  {
+   "title": "5 серия",
+   "titleFooter": "2 ч 10 мин",
+   "image": "https://i.ytimg.com/vi/hvBpkNYWzCM/mqdefault.jpg",
+   "playerLabel": "Ранняя пташка · 5 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=hvBpkNYWzCM"
+  },
+  {
+   "title": "6 серия",
+   "titleFooter": "2 ч 16 мин",
+   "image": "https://i.ytimg.com/vi/Cgwg5LfrZkQ/mqdefault.jpg",
+   "playerLabel": "Ранняя пташка · 6 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Cgwg5LfrZkQ"
+  },
+  {
+   "title": "7 серия",
+   "titleFooter": "2 ч 4 мин",
+   "image": "https://i.ytimg.com/vi/H5jd7Cif1fc/mqdefault.jpg",
+   "playerLabel": "Ранняя пташка · 7 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=H5jd7Cif1fc"
+  },
+  {
+   "title": "8 серия",
+   "titleFooter": "2 ч 18 мин",
+   "image": "https://i.ytimg.com/vi/u22HM27ox44/mqdefault.jpg",
+   "playerLabel": "Ранняя пташка · 8 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=u22HM27ox44"
+  },
+  {
+   "title": "9 серия",
+   "titleFooter": "2 ч 6 мин",
+   "image": "https://i.ytimg.com/vi/L3oFRNDlSuM/mqdefault.jpg",
+   "playerLabel": "Ранняя пташка · 9 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=L3oFRNDlSuM"
+  },
+  {
+   "title": "10 серия",
+   "titleFooter": "2 ч 14 мин",
+   "image": "https://i.ytimg.com/vi/ENMxkHrb-_Q/mqdefault.jpg",
+   "playerLabel": "Ранняя пташка · 10 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ENMxkHrb-_Q"
+  },
+  {
+   "title": "11 серия",
+   "titleFooter": "2 ч 12 мин",
+   "image": "https://i.ytimg.com/vi/OcrkelKoE18/mqdefault.jpg",
+   "playerLabel": "Ранняя пташка · 11 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=OcrkelKoE18"
+  },
+  {
+   "title": "12 серия",
+   "titleFooter": "2 ч 16 мин",
+   "image": "https://i.ytimg.com/vi/PJfXYuYMSuY/mqdefault.jpg",
+   "playerLabel": "Ранняя пташка · 12 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=PJfXYuYMSuY"
+  },
+  {
+   "title": "13 серия",
+   "titleFooter": "2 ч 13 мин",
+   "image": "https://i.ytimg.com/vi/-QjFthKsWuw/mqdefault.jpg",
+   "playerLabel": "Ранняя пташка · 13 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=-QjFthKsWuw"
+  },
+  {
+   "title": "14 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/zT6xdUSR5qg/mqdefault.jpg",
+   "playerLabel": "Ранняя пташка · 14 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=zT6xdUSR5qg"
+  },
+  {
+   "title": "15 серия",
+   "titleFooter": "2 ч 18 мин",
+   "image": "https://i.ytimg.com/vi/0NDOl8nlUuI/mqdefault.jpg",
+   "playerLabel": "Ранняя пташка · 15 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=0NDOl8nlUuI"
+  },
+  {
+   "title": "16 серия",
+   "titleFooter": "2 ч 17 мин",
+   "image": "https://i.ytimg.com/vi/w775kExJtss/mqdefault.jpg",
+   "playerLabel": "Ранняя пташка · 16 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=w775kExJtss"
+  },
+  {
+   "title": "17 серия",
+   "titleFooter": "2 ч 15 мин",
+   "image": "https://i.ytimg.com/vi/aA_uQDnUQCo/mqdefault.jpg",
+   "playerLabel": "Ранняя пташка · 17 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=aA_uQDnUQCo"
+  },
+  {
+   "title": "18 серия",
+   "titleFooter": "2 ч 9 мин",
+   "image": "https://i.ytimg.com/vi/7Nn8knq4kaM/mqdefault.jpg",
+   "playerLabel": "Ранняя пташка · 18 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=7Nn8knq4kaM"
+  }
+ ]
+}

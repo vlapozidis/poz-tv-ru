@@ -1,0 +1,55 @@
+{
+ "type": "list",
+ "headline": "Таинственный сад",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "2 ч 14 мин",
+   "image": "https://i.ytimg.com/vi/k7vEBNjYheg/mqdefault.jpg",
+   "playerLabel": "Таинственный сад · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=k7vEBNjYheg"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "2 ч 9 мин",
+   "image": "https://i.ytimg.com/vi/UTf3ducbpTU/mqdefault.jpg",
+   "playerLabel": "Таинственный сад · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=UTf3ducbpTU"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "2 ч 5 мин",
+   "image": "https://i.ytimg.com/vi/ujyIXg4frNQ/mqdefault.jpg",
+   "playerLabel": "Таинственный сад · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ujyIXg4frNQ"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "2 ч 23 мин",
+   "image": "https://i.ytimg.com/vi/q7iQvSi8Gmo/mqdefault.jpg",
+   "playerLabel": "Таинственный сад · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=q7iQvSi8Gmo"
+  },
+  {
+   "title": "5 серия",
+   "titleFooter": "2 ч 5 мин",
+   "image": "https://i.ytimg.com/vi/0msgK16rwIA/mqdefault.jpg",
+   "playerLabel": "Таинственный сад · 5 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=0msgK16rwIA"
+  },
+  {
+   "title": "6 серия",
+   "titleFooter": "2 ч 12 мин",
+   "image": "https://i.ytimg.com/vi/9XDSm1ixedE/mqdefault.jpg",
+   "playerLabel": "Таинственный сад · 6 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=9XDSm1ixedE"
+  }
+ ]
+}

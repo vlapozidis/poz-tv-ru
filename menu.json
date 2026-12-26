@@ -573,7 +573,7 @@
   {
    "icon": "favorite",
    "label": "Турецкие сериалы",
-   "extensionLabel": "20",
+   "extensionLabel": "63",
    "data": {
     "type": "list",
     "headline": "Турецкие сериалы",
@@ -587,8 +587,8 @@
     "items": [
      {
       "title": "Стамбульская невеста",
-      "titleFooter": "Русская озвучка · 26 серий",
-      "image": "https://i.ytimg.com/vi/P32d7qJMo7Y/mqdefault.jpg",
+      "titleFooter": "Русская озвучка · 86 серий",
+      "image": "https://i.ytimg.com/vi/T0Xi5YJ0M4Q/mqdefault.jpg",
       "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/istanbul.json"
      },
      {
@@ -617,8 +617,8 @@
      },
      {
       "title": "Бумажный дом",
-      "titleFooter": "Русская озвучка · 7 серий",
-      "image": "https://i.ytimg.com/vi/RmlP5G5ynBg/mqdefault.jpg",
+      "titleFooter": "Русская озвучка · 24 серии",
+      "image": "https://i.ytimg.com/vi/4p1ewI3TDZE/mqdefault.jpg",
       "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/bumazhny-dom.json"
      },
      {
@@ -629,8 +629,8 @@
      },
      {
       "title": "Гений",
-      "titleFooter": "Русская озвучка · 10 серий",
-      "image": "https://i.ytimg.com/vi/F_Uy8o1RmDo/mqdefault.jpg",
+      "titleFooter": "Русская озвучка · 93 серии",
+      "image": "https://i.ytimg.com/vi/hdY0bbzNV4E/mqdefault.jpg",
       "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/geniy.json"
      },
      {
@@ -704,6 +704,660 @@
       "titleFooter": "Русская озвучка · все серии",
       "image": "https://i.ytimg.com/vi/n4kZ3CtSZis/mqdefault.jpg",
       "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/zhemchuzhina.json"
+     },
+     {
+      "title": "Эзель",
+      "titleFooter": "Русская озвучка · 21 серия",
+      "image": "https://i.ytimg.com/vi/MY5V4GCnjQg/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/ezel.json"
+     },
+     {
+      "title": "Чукур",
+      "titleFooter": "Русская озвучка · 141 серия",
+      "image": "https://i.ytimg.com/vi/AJefc-lyBTA/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/chukur.json"
+     },
+     {
+      "title": "Любовь напрокат",
+      "titleFooter": "Русская озвучка · 202 серии",
+      "image": "https://i.ytimg.com/vi/1RqbXoDoWKw/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/naprokat.json"
+     },
+     {
+      "title": "Номер 309",
+      "titleFooter": "Русская озвучка · 65 серий",
+      "image": "https://i.ytimg.com/vi/k2Xt1sNSKEQ/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/nomer309.json"
+     },
+     {
+      "title": "Дикий",
+      "titleFooter": "Русская озвучка · 51 серия",
+      "image": "https://i.ytimg.com/vi/w6wLEvuIOd4/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/dikiy.json"
+     },
+     {
+      "title": "Последнее лето",
+      "titleFooter": "Русская озвучка · 25 серий",
+      "image": "https://i.ytimg.com/vi/qdwaglhkwgQ/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/leto.json"
+     },
+     {
+      "title": "Услышь меня",
+      "titleFooter": "Русская озвучка · 20 серий",
+      "image": "https://i.ytimg.com/vi/EheNXGa0mGc/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/uslysh.json"
+     },
+     {
+      "title": "Спрячь меня",
+      "titleFooter": "Русская озвучка · 26 серий",
+      "image": "https://i.ytimg.com/vi/Ao8_Gnmc73o/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/spryach.json"
+     },
+     {
+      "title": "Любовь и наказание",
+      "titleFooter": "Русская озвучка · 62 серии",
+      "image": "https://i.ytimg.com/vi/EY3trCVQ_GU/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/nakazanie.json"
+     },
+     {
+      "title": "Прости меня",
+      "titleFooter": "Русская озвучка · 46 серий",
+      "image": "https://i.ytimg.com/vi/bSo2lZuVt9g/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/prosti.json"
+     },
+     {
+      "title": "Дети сестёр",
+      "titleFooter": "Русская озвучка · 21 серия",
+      "image": "https://i.ytimg.com/vi/vo_V_klGQ0Y/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/sestry.json"
+     },
+     {
+      "title": "Сон",
+      "titleFooter": "Русская озвучка · 10 серий",
+      "image": "https://i.ytimg.com/vi/2EGd18GtDis/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/son.json"
+     },
+     {
+      "title": "Любовь против судьбы",
+      "titleFooter": "Русская озвучка · 50 серий",
+      "image": "https://i.ytimg.com/vi/XriVrcItvdk/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/protiv.json"
+     },
+     {
+      "title": "Ядовитый плющ",
+      "titleFooter": "Русская озвучка · 9 серий",
+      "image": "https://i.ytimg.com/vi/XVnzSLC9_Kg/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/plush.json"
+     },
+     {
+      "title": "Цена жизни",
+      "titleFooter": "Русская озвучка · 40 серий",
+      "image": "https://i.ytimg.com/vi/NeTWHaehQTA/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/cena.json"
+     },
+     {
+      "title": "Весной прошлого года",
+      "titleFooter": "Русская озвучка · 20 серий",
+      "image": "https://i.ytimg.com/vi/BhYdHTfyvz8/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/vesna.json"
+     },
+     {
+      "title": "Разбитые сердца",
+      "titleFooter": "Русская озвучка · 11 серий",
+      "image": "https://i.ytimg.com/vi/V74C5LTrtss/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/serdca.json"
+     },
+     {
+      "title": "Моя сладкая ложь",
+      "titleFooter": "Русская озвучка · 28 серий",
+      "image": "https://i.ytimg.com/vi/obgt-RBU-fE/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/lozh.json"
+     },
+     {
+      "title": "Ранняя пташка",
+      "titleFooter": "Русская озвучка · 18 серий",
+      "image": "https://i.ytimg.com/vi/Qonar488Rek/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/ptashka.json"
+     },
+     {
+      "title": "Моя левая сторона",
+      "titleFooter": "Русская озвучка · 12 серий",
+      "image": "https://i.ytimg.com/vi/CZI4FQoVU3k/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/storona.json"
+     },
+     {
+      "title": "Лунное затмение",
+      "titleFooter": "Русская озвучка · 26 серий",
+      "image": "https://i.ytimg.com/vi/LcaGmJ9iHbg/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/zatmenie.json"
+     },
+     {
+      "title": "Запыхавшись",
+      "titleFooter": "Русская озвучка · 10 серий",
+      "image": "https://i.ytimg.com/vi/fImw69q1a7I/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/zapyh.json"
+     },
+     {
+      "title": "Султан моего сердца",
+      "titleFooter": "Русская озвучка · 9 серий",
+      "image": "https://i.ytimg.com/vi/MZT3LMbm4NU/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/sultan.json"
+     },
+     {
+      "title": "Полярная звезда",
+      "titleFooter": "Русская озвучка · 12 серий",
+      "image": "https://i.ytimg.com/vi/H7Gylbsmf2o/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/zvezda.json"
+     },
+     {
+      "title": "Маленькие женщины",
+      "titleFooter": "Русская озвучка · 25 серий",
+      "image": "https://i.ytimg.com/vi/YPLdyoFo_f0/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/zhenshiny.json"
+     },
+     {
+      "title": "Моя жизнь",
+      "titleFooter": "Русская озвучка · 6 серий",
+      "image": "https://i.ytimg.com/vi/BMgHa7ndIP4/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/zhizn.json"
+     },
+     {
+      "title": "Иногда жизнь прекрасна",
+      "titleFooter": "Русская озвучка · 24 серии",
+      "image": "https://i.ytimg.com/vi/DlVxHZqRiak/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/inogda.json"
+     },
+     {
+      "title": "Маленькие тайны",
+      "titleFooter": "Русская озвучка · 18 серий",
+      "image": "https://i.ytimg.com/vi/jMC_TONND-s/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/tayny.json"
+     },
+     {
+      "title": "Сердце ветра",
+      "titleFooter": "Русская озвучка · 9 серий",
+      "image": "https://i.ytimg.com/vi/IG5ocjEs6pA/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/veter.json"
+     },
+     {
+      "title": "Прекраснее тебя",
+      "titleFooter": "Русская озвучка · 14 серий",
+      "image": "https://i.ytimg.com/vi/TEWgZBJnxtU/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/prekrasnee.json"
+     },
+     {
+      "title": "Возможно когда-нибудь",
+      "titleFooter": "Русская озвучка · 6 серий",
+      "image": "https://i.ytimg.com/vi/hXIvbAe4IN8/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/kogda.json"
+     },
+     {
+      "title": "Нажива",
+      "titleFooter": "Русская озвучка · 18 серий",
+      "image": "https://i.ytimg.com/vi/7jlsQH_WgM4/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/nazhiva.json"
+     },
+     {
+      "title": "4N1K Первая любовь",
+      "titleFooter": "Русская озвучка · 33 серии",
+      "image": "https://i.ytimg.com/vi/cdyDFhPOaoI/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/4n1k.json"
+     },
+     {
+      "title": "Ферхат и Ширин",
+      "titleFooter": "Русская озвучка · 18 серий",
+      "image": "https://i.ytimg.com/vi/cXfK5WAypuM/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/ferhat.json"
+     },
+     {
+      "title": "Душа не слышит",
+      "titleFooter": "Русская озвучка · 28 серий",
+      "image": "https://i.ytimg.com/vi/Bo6tqV90y2U/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/dusha.json"
+     },
+     {
+      "title": "Таинственный сад",
+      "titleFooter": "Русская озвучка · 6 серий",
+      "image": "https://i.ytimg.com/vi/k7vEBNjYheg/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/sad.json"
+     },
+     {
+      "title": "Я открою тебе тайну",
+      "titleFooter": "Русская озвучка · 8 серий",
+      "image": "https://i.ytimg.com/vi/Q3vvFSpshuY/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/tayna.json"
+     },
+     {
+      "title": "Её имя Зехра",
+      "titleFooter": "Русская озвучка · 7 серий",
+      "image": "https://i.ytimg.com/vi/J7sOTO-4MtM/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/zehra.json"
+     },
+     {
+      "title": "Одинокие сердца",
+      "titleFooter": "Русская озвучка · 5 серий",
+      "image": "https://i.ytimg.com/vi/Lq2iiEYfLnw/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/odinokie.json"
+     },
+     {
+      "title": "Аркадашлар Ийидир",
+      "titleFooter": "Русская озвучка · 30 серий",
+      "image": "https://i.ytimg.com/vi/IFLAaZ_vy7I/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/arkadash.json"
+     },
+     {
+      "title": "Зимородок",
+      "titleFooter": "Русская озвучка · все серии",
+      "image": "https://i.ytimg.com/vi/hZW8pMDALQ0/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/zimorodok.json"
+     },
+     {
+      "title": "Топрак и Фидан",
+      "titleFooter": "Русская озвучка · все серии",
+      "image": "https://i.ytimg.com/vi/bmS1UA990Pg/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/toprak.json"
+     },
+     {
+      "title": "Скорпион",
+      "titleFooter": "Русская озвучка · все серии",
+      "image": "https://i.ytimg.com/vi/aH0utJH2gso/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/skorpion.json"
+     }
+    ]
+   }
+  },
+  {
+   "icon": "favorite",
+   "label": "Турецкие фильмы",
+   "extensionLabel": "63",
+   "data": {
+    "type": "list",
+    "headline": "Турецкие фильмы",
+    "template": {
+     "type": "default",
+     "layout": "0,0,6,1",
+     "color": "msx-glass",
+     "imageFiller": "cover",
+     "imageWidth": 1.6
+    },
+    "items": [
+     {
+      "title": "Три молитвы",
+      "titleFooter": "Турецкий фильм · 1 ч 23 мин",
+      "image": "https://i.ytimg.com/vi/sC0FoOoqhxc/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=sC0FoOoqhxc"
+     },
+     {
+      "title": "Игра судьбы",
+      "titleFooter": "Турецкий фильм · 1 ч 31 мин",
+      "image": "https://i.ytimg.com/vi/6ZECIsjznDE/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=6ZECIsjznDE"
+     },
+     {
+      "title": "История сироты",
+      "titleFooter": "Турецкий фильм · 1 ч 23 мин",
+      "image": "https://i.ytimg.com/vi/_6QR9b97yzM/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=_6QR9b97yzM"
+     },
+     {
+      "title": "В свете веры",
+      "titleFooter": "Турецкий фильм · 1 ч 38 мин",
+      "image": "https://i.ytimg.com/vi/CfIp9YBvF78/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=CfIp9YBvF78"
+     },
+     {
+      "title": "Путь истины",
+      "titleFooter": "Турецкий фильм · 1 ч 26 мин",
+      "image": "https://i.ytimg.com/vi/MFpW6ZEuBMU/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=MFpW6ZEuBMU"
+     },
+     {
+      "title": "Как он верил",
+      "titleFooter": "Турецкий фильм · 1 ч 24 мин",
+      "image": "https://i.ytimg.com/vi/XYKvo-AU3wM/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=XYKvo-AU3wM"
+     },
+     {
+      "title": "Рабия аль-Адавия",
+      "titleFooter": "Турецкий фильм · 1 ч 26 мин",
+      "image": "https://i.ytimg.com/vi/bGdvsYbQbWw/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=bGdvsYbQbWw"
+     },
+     {
+      "title": "Путь добра",
+      "titleFooter": "Турецкий фильм · 1 ч 26 мин",
+      "image": "https://i.ytimg.com/vi/NJuPY1J5OXw/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=NJuPY1J5OXw"
+     },
+     {
+      "title": "Увейс аль-Карани",
+      "titleFooter": "Турецкий фильм · 1 ч 32 мин",
+      "image": "https://i.ytimg.com/vi/5lrRxKDckd8/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=5lrRxKDckd8"
+     },
+     {
+      "title": "Билал: Первый азан",
+      "titleFooter": "Турецкий фильм · 1 ч 18 мин",
+      "image": "https://i.ytimg.com/vi/PWNYoEnykq0/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=PWNYoEnykq0"
+     },
+     {
+      "title": "На пути в Медину",
+      "titleFooter": "Турецкий фильм · 1 ч 37 мин",
+      "image": "https://i.ytimg.com/vi/UgiNDcdXNak/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=UgiNDcdXNak"
+     },
+     {
+      "title": "Молчаливая девушка",
+      "titleFooter": "Турецкий фильм · 1 ч 25 мин",
+      "image": "https://i.ytimg.com/vi/3cB0i4-ls_k/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=3cB0i4-ls_k"
+     },
+     {
+      "title": "Непокорная любовь",
+      "titleFooter": "Турецкий фильм · 1 ч 19 мин",
+      "image": "https://i.ytimg.com/vi/dgZI4LCI06Y/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=dgZI4LCI06Y"
+     },
+     {
+      "title": "Клятва мести",
+      "titleFooter": "Турецкий фильм · 1 ч 15 мин",
+      "image": "https://i.ytimg.com/vi/g4LG8KDvK08/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=g4LG8KDvK08"
+     },
+     {
+      "title": "Мать",
+      "titleFooter": "Турецкий фильм · 1 ч 31 мин",
+      "image": "https://i.ytimg.com/vi/K02lSXRcZOE/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=K02lSXRcZOE"
+     },
+     {
+      "title": "Таинственная девушка",
+      "titleFooter": "Турецкий фильм · 1 ч 17 мин",
+      "image": "https://i.ytimg.com/vi/p9lsWa65bXs/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=p9lsWa65bXs"
+     },
+     {
+      "title": "Отсутствие матери",
+      "titleFooter": "Турецкий фильм · 1 ч 27 мин",
+      "image": "https://i.ytimg.com/vi/5r6FdEkqdoU/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=5r6FdEkqdoU"
+     },
+     {
+      "title": "Между двумя любовями",
+      "titleFooter": "Турецкий фильм · 1 ч 17 мин",
+      "image": "https://i.ytimg.com/vi/dkN43Ma34UQ/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=dkN43Ma34UQ"
+     },
+     {
+      "title": "Отчий дом",
+      "titleFooter": "Турецкий фильм · 1 ч 26 мин",
+      "image": "https://i.ytimg.com/vi/XBOqsrFxNSo/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=XBOqsrFxNSo"
+     },
+     {
+      "title": "Потерянные годы",
+      "titleFooter": "Турецкий фильм · 1 ч 29 мин",
+      "image": "https://i.ytimg.com/vi/mo5BwyprcT4/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=mo5BwyprcT4"
+     },
+     {
+      "title": "Слеза матери",
+      "titleFooter": "Турецкий фильм · 1 ч 4 мин",
+      "image": "https://i.ytimg.com/vi/qKtwJenFuhg/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=qKtwJenFuhg"
+     },
+     {
+      "title": "Закон любви",
+      "titleFooter": "Турецкий фильм · 1 ч 13 мин",
+      "image": "https://i.ytimg.com/vi/sEHRtpSfp00/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=sEHRtpSfp00"
+     },
+     {
+      "title": "Остров братства",
+      "titleFooter": "Турецкий фильм · 1 ч 27 мин",
+      "image": "https://i.ytimg.com/vi/03RHGW7hMwI/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=03RHGW7hMwI"
+     },
+     {
+      "title": "Игра любви",
+      "titleFooter": "Турецкий фильм · 1 ч 22 мин",
+      "image": "https://i.ytimg.com/vi/G0SNRol7iBg/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=G0SNRol7iBg"
+     },
+     {
+      "title": "Любовь к внукам",
+      "titleFooter": "Турецкий фильм · 1 ч 22 мин",
+      "image": "https://i.ytimg.com/vi/bWsofkmC4gw/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=bWsofkmC4gw"
+     },
+     {
+      "title": "Богатая и бедный",
+      "titleFooter": "Турецкий фильм · 1 ч 29 мин",
+      "image": "https://i.ytimg.com/vi/jnzrgdLJ9-k/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=jnzrgdLJ9-k"
+     },
+     {
+      "title": "Тоска по ребёнку",
+      "titleFooter": "Турецкий фильм · 1 ч 20 мин",
+      "image": "https://i.ytimg.com/vi/m-c6OasOuik/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=m-c6OasOuik"
+     },
+     {
+      "title": "Материнское право",
+      "titleFooter": "Турецкий фильм · 1 ч 26 мин",
+      "image": "https://i.ytimg.com/vi/BPCax7MbV4A/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=BPCax7MbV4A"
+     },
+     {
+      "title": "Страдания двух братьев",
+      "titleFooter": "Турецкий фильм · 1 ч 19 мин",
+      "image": "https://i.ytimg.com/vi/qyQ1TViwVFE/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=qyQ1TViwVFE"
+     },
+     {
+      "title": "Братство",
+      "titleFooter": "Турецкий фильм · 1 ч 28 мин",
+      "image": "https://i.ytimg.com/vi/n82Cjq6mcy4/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=n82Cjq6mcy4"
+     },
+     {
+      "title": "Ты в моём сердце",
+      "titleFooter": "Турецкий фильм · 1 ч 17 мин",
+      "image": "https://i.ytimg.com/vi/e3dRlKXtA18/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=e3dRlKXtA18"
+     },
+     {
+      "title": "Неразрушимая любовь",
+      "titleFooter": "Турецкий фильм · 1 ч 28 мин",
+      "image": "https://i.ytimg.com/vi/DHZCpJNAUSc/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=DHZCpJNAUSc"
+     },
+     {
+      "title": "На берегу любви",
+      "titleFooter": "Турецкий фильм · 1 ч 21 мин",
+      "image": "https://i.ytimg.com/vi/kCkau__RXp8/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=kCkau__RXp8"
+     },
+     {
+      "title": "Одержимость",
+      "titleFooter": "Турецкий фильм · 1 ч 9 мин",
+      "image": "https://i.ytimg.com/vi/A5Dlozuivzc/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=A5Dlozuivzc"
+     },
+     {
+      "title": "Мать Юсуфа",
+      "titleFooter": "Турецкий фильм · 1 ч 30 мин",
+      "image": "https://i.ytimg.com/vi/osqy-jwrlC0/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=osqy-jwrlC0"
+     },
+     {
+      "title": "Скрытая любовь",
+      "titleFooter": "Турецкий фильм · 1 ч 30 мин",
+      "image": "https://i.ytimg.com/vi/rwBS7kO-rng/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=rwBS7kO-rng"
+     },
+     {
+      "title": "Владелец моего сердца",
+      "titleFooter": "Турецкий фильм · 1 ч 25 мин",
+      "image": "https://i.ytimg.com/vi/WEeHhHwzgA0/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=WEeHhHwzgA0"
+     },
+     {
+      "title": "Вне времени любовь",
+      "titleFooter": "Турецкий фильм · 1 ч 24 мин",
+      "image": "https://i.ytimg.com/vi/EOEsLT-4Th4/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=EOEsLT-4Th4"
+     },
+     {
+      "title": "Суррогатная мать",
+      "titleFooter": "Турецкий фильм · 1 ч 28 мин",
+      "image": "https://i.ytimg.com/vi/NcYbXG91H_Q/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=NcYbXG91H_Q"
+     },
+     {
+      "title": "Изгнание любви",
+      "titleFooter": "Турецкий фильм · 1 ч 1 мин",
+      "image": "https://i.ytimg.com/vi/44FX45Zh1VY/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=44FX45Zh1VY"
+     },
+     {
+      "title": "Судьба",
+      "titleFooter": "Турецкий фильм · 1 ч 21 мин",
+      "image": "https://i.ytimg.com/vi/y_4qf8ajF8o/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=y_4qf8ajF8o"
+     },
+     {
+      "title": "Быть братом и сестрой",
+      "titleFooter": "Турецкий фильм · 1 ч 17 мин",
+      "image": "https://i.ytimg.com/vi/BN3BDgKwS2g/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=BN3BDgKwS2g"
+     },
+     {
+      "title": "Безымянная любовь",
+      "titleFooter": "Турецкий фильм · 1 ч 21 мин",
+      "image": "https://i.ytimg.com/vi/R53edotkQkA/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=R53edotkQkA"
+     },
+     {
+      "title": "Тупик сердца",
+      "titleFooter": "Турецкий фильм · 1 ч 29 мин",
+      "image": "https://i.ytimg.com/vi/j1-6Ici2G_U/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=j1-6Ici2G_U"
+     },
+     {
+      "title": "Двуличная любовь",
+      "titleFooter": "Турецкий фильм · 1 ч 25 мин",
+      "image": "https://i.ytimg.com/vi/2WgUEOUv_cs/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=2WgUEOUv_cs"
+     },
+     {
+      "title": "На берегу тоски",
+      "titleFooter": "Турецкий фильм · 1 ч 3 мин",
+      "image": "https://i.ytimg.com/vi/he8Gb-pHgL4/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=he8Gb-pHgL4"
+     },
+     {
+      "title": "Любовь из ненависти",
+      "titleFooter": "Турецкий фильм · 1 ч 29 мин",
+      "image": "https://i.ytimg.com/vi/7tG_Cv8EdIM/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=7tG_Cv8EdIM"
+     },
+     {
+      "title": "В погоне за местью",
+      "titleFooter": "Турецкий фильм · 1 ч 31 мин",
+      "image": "https://i.ytimg.com/vi/DXY1BTeiJy0/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=DXY1BTeiJy0"
+     },
+     {
+      "title": "Испытание любви",
+      "titleFooter": "Турецкий фильм · 1 ч 16 мин",
+      "image": "https://i.ytimg.com/vi/GVM4MloyTF8/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=GVM4MloyTF8"
+     },
+     {
+      "title": "Запретная любовь",
+      "titleFooter": "Турецкий фильм · 1 ч 28 мин",
+      "image": "https://i.ytimg.com/vi/8HA7hf6QCzk/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=8HA7hf6QCzk"
+     },
+     {
+      "title": "Любовь из пепла",
+      "titleFooter": "Турецкий фильм · 1 ч 42 мин",
+      "image": "https://i.ytimg.com/vi/Ko2jHmbtNOo/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Ko2jHmbtNOo"
+     },
+     {
+      "title": "На последнем вздохе",
+      "titleFooter": "Турецкий фильм · 1 ч 30 мин",
+      "image": "https://i.ytimg.com/vi/yqgQVTrB40k/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=yqgQVTrB40k"
+     },
+     {
+      "title": "Первая и последняя",
+      "titleFooter": "Турецкий фильм · 2 ч 38 мин",
+      "image": "https://i.ytimg.com/vi/gLbXBPoLsNE/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=gLbXBPoLsNE"
+     },
+     {
+      "title": "Клятва любви",
+      "titleFooter": "Турецкий фильм · 2 ч 50 мин",
+      "image": "https://i.ytimg.com/vi/PiIeWKgQo5o/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=PiIeWKgQo5o"
+     },
+     {
+      "title": "Игра сердца",
+      "titleFooter": "Турецкий фильм · 2 ч 25 мин",
+      "image": "https://i.ytimg.com/vi/ZhVmnXiSlmw/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ZhVmnXiSlmw"
+     },
+     {
+      "title": "Враг внутри тебя",
+      "titleFooter": "Турецкий фильм · 1 ч 26 мин",
+      "image": "https://i.ytimg.com/vi/GkeaUxxU9Vo/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=GkeaUxxU9Vo"
+     },
+     {
+      "title": "Любовь в тени",
+      "titleFooter": "Турецкий фильм · 2 ч 41 мин",
+      "image": "https://i.ytimg.com/vi/9n9QrOpZgAc/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=9n9QrOpZgAc"
+     },
+     {
+      "title": "История любви",
+      "titleFooter": "Турецкий фильм · 2 ч 20 мин",
+      "image": "https://i.ytimg.com/vi/akl5apYozs4/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=akl5apYozs4"
+     },
+     {
+      "title": "Бесконечное милосердие",
+      "titleFooter": "Турецкий фильм · 1 ч 27 мин",
+      "image": "https://i.ytimg.com/vi/4LP4ksSOBJY/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=4LP4ksSOBJY"
+     },
+     {
+      "title": "Любовь и ненависть",
+      "titleFooter": "Турецкий фильм · 2 ч 42 мин",
+      "image": "https://i.ytimg.com/vi/0SO9w-0Bh0Q/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=0SO9w-0Bh0Q"
+     },
+     {
+      "title": "Милостыня",
+      "titleFooter": "Турецкий фильм · 1 ч 26 мин",
+      "image": "https://i.ytimg.com/vi/K5se5vXeFmM/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=K5se5vXeFmM"
+     },
+     {
+      "title": "Два брата, одна любовь",
+      "titleFooter": "Турецкий фильм · 1 ч 23 мин",
+      "image": "https://i.ytimg.com/vi/H-v7tfMJOck/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=H-v7tfMJOck"
+     },
+     {
+      "title": "Любви нужно сердце",
+      "titleFooter": "Турецкий фильм · 2 ч 41 мин",
+      "image": "https://i.ytimg.com/vi/bxaurr4XUTg/mqdefault.jpg",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=bxaurr4XUTg"
      }
     ]
    }
@@ -1041,7 +1695,7 @@
   {
    "icon": "music-note",
    "label": "Музыка",
-   "extensionLabel": "12",
+   "extensionLabel": "24",
    "data": {
     "type": "list",
     "headline": "Музыка",
@@ -1136,6 +1790,90 @@
       "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r7a6698382c.jpg",
       "playerLabel": "DanceHits80",
       "action": "video:http://dancehits80.denvs.ru:8080/index.m3u8"
+     },
+     {
+      "title": "Vantage Base",
+      "titleFooter": "Зарубежные клипы",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n4370e3b103.jpg",
+      "playerLabel": "Vantage Base",
+      "action": "video:https://hls.lulzy.eu/vbase_1080/index.m3u8"
+     },
+     {
+      "title": "Vantage Classic",
+      "titleFooter": "Зарубежная классика",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/nbcd7344fa5.jpg",
+      "playerLabel": "Vantage Classic",
+      "action": "video:https://hls.vantagetv.ee/vclassic_stream/index.m3u8"
+     },
+     {
+      "title": "Vantage Dance",
+      "titleFooter": "Танцевальная музыка",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/nc86d0afdee.jpg",
+      "playerLabel": "Vantage Dance",
+      "action": "video:https://hls.vantagetv.ee/vdance_stream/main_stream.m3u8"
+     },
+     {
+      "title": "Vantage Music",
+      "titleFooter": "Зарубежные клипы",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n0a8ae9619a.jpg",
+      "playerLabel": "Vantage Music",
+      "action": "video:https://hls.lulzy.eu/vmusic_1080/index.m3u8"
+     },
+     {
+      "title": "Vantage Rock",
+      "titleFooter": "Рок",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/nbad88dad14.jpg",
+      "playerLabel": "Vantage Rock",
+      "action": "video:https://hls.lulzy.eu/vrock_1080/index.m3u8"
+     },
+     {
+      "title": "Best of Dance TV",
+      "titleFooter": "Танцевальная музыка",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n9ab3d81655.jpg",
+      "playerLabel": "Best of Dance TV",
+      "action": "video:https://m1b2.worldcast.tv/dancetelevisionone/dancetelevisionone.m3u8"
+     },
+     {
+      "title": "DanceTV Algorhythm",
+      "titleFooter": "Электронная музыка",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/ne718664b00.jpg",
+      "playerLabel": "DanceTV Algorhythm",
+      "action": "video:https://m2b2.worldcast.tv:7443/dancetelevisionfour/dancetelevisionfour.m3u8"
+     },
+     {
+      "title": "DanceTV Deep House",
+      "titleFooter": "Дип-хаус",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/nba78105aed.jpg",
+      "playerLabel": "DanceTV Deep House",
+      "action": "video:https://m1b2.worldcast.tv/dancetelevisiontwo/dancetelevisiontwo.m3u8"
+     },
+     {
+      "title": "DanceTV House Floor",
+      "titleFooter": "Хаус",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n0e1a7650e4.jpg",
+      "playerLabel": "DanceTV House Floor",
+      "action": "video:https://m2b2.worldcast.tv:7443/dancetelevisionfive/dancetelevisionfive.m3u8"
+     },
+     {
+      "title": "DanceTV Techno",
+      "titleFooter": "Техно",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/nadf583a7a2.jpg",
+      "playerLabel": "DanceTV Techno",
+      "action": "video:https://m2b2.worldcast.tv:7443/dancetelevisionthree/dancetelevisionthree.m3u8"
+     },
+     {
+      "title": "Power Hit Radio",
+      "titleFooter": "Хиты · Литва",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n5c24f40c1d.jpg",
+      "playerLabel": "Power Hit Radio",
+      "action": "video:https://cdnlb.tvplayhome.lt/live/eds/PWR_LTU_Live/GO3_LIVE_HLS/PWR_LTU_Live.m3u8"
+     },
+     {
+      "title": "M-1",
+      "titleFooter": "Хиты · Литва",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n90318d17fc.jpg",
+      "playerLabel": "M-1",
+      "action": "video:https://m-1.data.lt/m-1/smil:m-1.smil/playlist.m3u8"
      }
     ]
    }
@@ -1196,7 +1934,7 @@
   {
    "icon": "theater-comedy",
    "label": "Развлечения",
-   "extensionLabel": "10",
+   "extensionLabel": "11",
    "data": {
     "type": "list",
     "headline": "Развлечения",
@@ -1277,6 +2015,13 @@
       "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r2ae30e9220.jpg",
       "playerLabel": "Smotrim 100% k 1",
       "action": "video:https://stream.smotrim.ru/hls2/fasttv08/playlist_2.m3u8"
+     },
+     {
+      "title": "FashionTV",
+      "titleFooter": "Мода и стиль",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n44662b0a71.jpg",
+      "playerLabel": "FashionTV",
+      "action": "video:http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8"
      }
     ]
    }
@@ -1372,7 +2117,7 @@
   {
    "icon": "place",
    "label": "Региональные",
-   "extensionLabel": "77",
+   "extensionLabel": "78",
    "data": {
     "type": "list",
     "headline": "Региональные",
@@ -1922,6 +2667,13 @@
       "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc59c4777c7.jpg",
       "playerLabel": "Якутия 24",
       "action": "video:https://live-saha.cdnvideo.ru/saha2/yak24rtmp_live.smil/playlist.m3u8"
+     },
+     {
+      "title": "4 канал",
+      "titleFooter": "Екатеринбург",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n684c64283e.jpg",
+      "playerLabel": "4 канал",
+      "action": "video:http://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_EKB1/hls/1024x576@2024/playlist.m3u8"
      }
     ]
    }
@@ -3416,7 +4168,7 @@
   {
    "icon": "public",
    "label": "Беларусь, Казахстан…",
-   "extensionLabel": "18",
+   "extensionLabel": "25",
    "data": {
     "type": "list",
     "headline": "Беларусь, Казахстан…",
@@ -3553,6 +4305,474 @@
       "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n1774581f3e.jpg",
       "playerLabel": "Turkmenistan",
       "action": "video:https://alpha.tv.online.tm/hls/ch007.m3u8"
+     },
+     {
+      "title": "Рика ТВ",
+      "titleFooter": "Казахстан · Актобе",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n51884d8552.jpg",
+      "playerLabel": "Рика ТВ",
+      "action": "video:https://live-rikatv.cdnvideo.ru/rikatv/rikatv_tcode.sdp/playlist.m3u8"
+     },
+     {
+      "title": "ТДК 42",
+      "titleFooter": "Казахстан · Уральск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n422f20ff77.jpg",
+      "playerLabel": "ТДК 42",
+      "action": "video:https://live-tdk42kz.cdnvideo.ru/tdk42kz/tdk42kz_720.smil/playlist.m3u8"
+     },
+     {
+      "title": "Улытау",
+      "titleFooter": "Казахстан",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/nb363cfba39.jpg",
+      "playerLabel": "Улытау",
+      "action": "video:https://ulytau.tv/hls/master.m3u8"
+     },
+     {
+      "title": "Qazaqstan",
+      "titleFooter": "Казахстан · на казахском",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/nbaa88677fc.jpg",
+      "playerLabel": "Qazaqstan",
+      "action": "video:https://fs.uplink.kz/qazaqstan/mono.m3u8?token=onlinetv"
+     },
+     {
+      "title": "Balapan",
+      "titleFooter": "Детский · на казахском",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/na54f62125f.jpg",
+      "playerLabel": "Balapan",
+      "action": "video:https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8"
+     },
+     {
+      "title": "Новое телевидение",
+      "titleFooter": "Казахстан · Караганда",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n059ceca5d9.jpg",
+      "playerLabel": "Новое телевидение",
+      "action": "video:https://live.zhanafm.kz:8181/memfs/fd715789-382f-4ec6-b4ba-d8e2fde59c7b.m3u8"
+     },
+     {
+      "title": "МТРК",
+      "titleFooter": "Казахстан",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n3e88854b57.jpg",
+      "playerLabel": "МТРК",
+      "action": "video:https://tvcdn01.oktv.kz/tv/mtrk/playlist.m3u8"
+     }
+    ]
+   }
+  },
+  {
+   "icon": "public",
+   "label": "Грузия",
+   "extensionLabel": "9",
+   "data": {
+    "type": "list",
+    "headline": "Грузия",
+    "template": {
+     "type": "default",
+     "layout": "0,0,6,1",
+     "color": "msx-glass",
+     "imageFiller": "cover",
+     "imageWidth": 1.6
+    },
+    "items": [
+     {
+      "title": "1TV",
+      "titleFooter": "Первый канал Грузии",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n9ab76fdcc8.jpg",
+      "playerLabel": "1TV",
+      "action": "video:https://tv.cdn.xsg.ge/gpb-1tv/index.m3u8"
+     },
+     {
+      "title": "2 TV",
+      "titleFooter": "Грузия",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n70680f7242.jpg",
+      "playerLabel": "2 TV",
+      "action": "video:https://tv.cdn.xsg.ge/gpb-2tv/index.m3u8"
+     },
+     {
+      "title": "Formula",
+      "titleFooter": "Новости · Грузия",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/nca5b6217af.jpg",
+      "playerLabel": "Formula",
+      "action": "video:https://c4635.cdn.xsg.ge/c4635/TVFormula/index.m3u8"
+     },
+     {
+      "title": "Imedi TV",
+      "titleFooter": "Грузия",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n7be3261b1c.jpg",
+      "playerLabel": "Imedi TV",
+      "action": "video:https://tv.cdn.xsg.ge/imedihd/index.m3u8"
+     },
+     {
+      "title": "Palitra News",
+      "titleFooter": "Новости · Грузия",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/na5082ba72e.jpg",
+      "playerLabel": "Palitra News",
+      "action": "video:https://live.palitranews.ge/hls/palitratv/index.m3u8"
+     },
+     {
+      "title": "BMG TV",
+      "titleFooter": "Бизнес · Грузия",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n26899d4503.jpg",
+      "playerLabel": "BMG TV",
+      "action": "video:https://tv.nucast.tv/lb/ge/bmg/index.m3u8"
+     },
+     {
+      "title": "Эртсуловнеба",
+      "titleFooter": "Религия · Грузия",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n7dbeeacc77.jpg",
+      "playerLabel": "Эртсуловнеба",
+      "action": "video:https://stream.sstv.ge/live/sstv/playlist.m3u8"
+     },
+     {
+      "title": "Rioni TV",
+      "titleFooter": "Кутаиси",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n68d8c56e2b.jpg",
+      "playerLabel": "Rioni TV",
+      "action": "video:https://video.rionitv.com/hls/live/rioni.m3u8"
+     },
+     {
+      "title": "Rioni TV 2",
+      "titleFooter": "Кутаиси",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n4769a2fabf.jpg",
+      "playerLabel": "Rioni TV 2",
+      "action": "video:https://video.rionitv.com/hls/live2/rioni2.m3u8"
+     }
+    ]
+   }
+  },
+  {
+   "icon": "public",
+   "label": "Молдова",
+   "extensionLabel": "10",
+   "data": {
+    "type": "list",
+    "headline": "Молдова",
+    "template": {
+     "type": "default",
+     "layout": "0,0,6,1",
+     "color": "msx-glass",
+     "imageFiller": "cover",
+     "imageWidth": 1.6
+    },
+    "items": [
+     {
+      "title": "Agro TV",
+      "titleFooter": "Молдова",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n6d68643bb0.jpg",
+      "playerLabel": "Agro TV",
+      "action": "video:https://live.agrotv.md/hls/agrotv/index.m3u8"
+     },
+     {
+      "title": "Busuioc TV",
+      "titleFooter": "Народная музыка",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n5b20ad42ee.jpg",
+      "playerLabel": "Busuioc TV",
+      "action": "video:https://live.busuioctv.md/hls/busuioctv/index.m3u8"
+     },
+     {
+      "title": "Moldova TV",
+      "titleFooter": "Молдова",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/ndb70e15acd.jpg",
+      "playerLabel": "Moldova TV",
+      "action": "video:https://moldovatv.ro/live-tv/live.m3u8"
+     },
+     {
+      "title": "Noroc TV",
+      "titleFooter": "Музыка · Молдова",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n16d243db07.jpg",
+      "playerLabel": "Noroc TV",
+      "action": "video:https://media.noroc.tv/noroc/bitrate_1080p.m3u8"
+     },
+     {
+      "title": "Privesc.Eu",
+      "titleFooter": "Прямые эфиры",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n86362b04eb.jpg",
+      "playerLabel": "Privesc.Eu",
+      "action": "video:https://cachestar.privesc.eu/liniar/moldova/playlist.m3u8"
+     },
+     {
+      "title": "Realitatea TV",
+      "titleFooter": "Новости · Молдова",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/nf640d671ef.jpg",
+      "playerLabel": "Realitatea TV",
+      "action": "video:https://realitatealive.md/tv/rlive.m3u8"
+     },
+     {
+      "title": "Tezaur TV",
+      "titleFooter": "Народная музыка",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/nef3abc7abb.jpg",
+      "playerLabel": "Tezaur TV",
+      "action": "video:https://tezaurtv.md/stream/index.m3u8"
+     },
+     {
+      "title": "TVR Moldova",
+      "titleFooter": "Молдова",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n7efecda31a.jpg",
+      "playerLabel": "TVR Moldova",
+      "action": "video:https://tvr-moldova.lg.mncdn.com/tvrmoldova/smil:tvrmoldova.smil/playlist.m3u8"
+     },
+     {
+      "title": "UNU TV",
+      "titleFooter": "Молдова",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n6fcb2e90c4.jpg",
+      "playerLabel": "UNU TV",
+      "action": "video:https://live.unutv.md/hls/unutv/index.m3u8"
+     },
+     {
+      "title": "Vocea Basarabiei",
+      "titleFooter": "Молдова",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n1f6cefc889.jpg",
+      "playerLabel": "Vocea Basarabiei",
+      "action": "video:https://media.voceabasarabiei.md/vocea/bitrate_1080p.m3u8"
+     }
+    ]
+   }
+  },
+  {
+   "icon": "public",
+   "label": "Азербайджан",
+   "extensionLabel": "8",
+   "data": {
+    "type": "list",
+    "headline": "Азербайджан",
+    "template": {
+     "type": "default",
+     "layout": "0,0,6,1",
+     "color": "msx-glass",
+     "imageFiller": "cover",
+     "imageWidth": 1.6
+    },
+    "items": [
+     {
+      "title": "ARB 24",
+      "titleFooter": "Новости · Азербайджан",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/ne3fc50e701.jpg",
+      "playerLabel": "ARB 24",
+      "action": "video:https://operativmm.az/tvs/arb24/stream/index.m3u8"
+     },
+     {
+      "title": "Ayaz TV",
+      "titleFooter": "Азербайджан",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n3a37c61de3.jpg",
+      "playerLabel": "Ayaz TV",
+      "action": "video:https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8"
+     },
+     {
+      "title": "ATV Azad",
+      "titleFooter": "Азербайджан",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/ndb62ba0ab5.jpg",
+      "playerLabel": "ATV Azad",
+      "action": "video:https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8"
+     },
+     {
+      "title": "AzTV",
+      "titleFooter": "Первый канал",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n2c9e5a7d1d.jpg",
+      "playerLabel": "AzTV",
+      "action": "video:https://operativmm.az/tvs/az/stream9/index.m3u8"
+     },
+     {
+      "title": "Baku TV",
+      "titleFooter": "Новости · Баку",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/nbdb553c2e4.jpg",
+      "playerLabel": "Baku TV",
+      "action": "video:https://rtmp.baku.tv/hls/bakutv.m3u8"
+     },
+     {
+      "title": "EL TV",
+      "titleFooter": "Азербайджан",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n53b71927b6.jpg",
+      "playerLabel": "EL TV",
+      "action": "video:https://live.eltv.az/live/eltv/playlist.m3u8"
+     },
+     {
+      "title": "Kanal S",
+      "titleFooter": "Азербайджан",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/ne6e590d87d.jpg",
+      "playerLabel": "Kanal S",
+      "action": "video:https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8"
+     },
+     {
+      "title": "Show Plus TV",
+      "titleFooter": "Азербайджан",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n16f17e69d0.jpg",
+      "playerLabel": "Show Plus TV",
+      "action": "video:https://rtmp.showplus.tv/hls/myshow.m3u8"
+     }
+    ]
+   }
+  },
+  {
+   "icon": "public",
+   "label": "Туркменистан",
+   "extensionLabel": "7",
+   "data": {
+    "type": "list",
+    "headline": "Туркменистан",
+    "template": {
+     "type": "default",
+     "layout": "0,0,6,1",
+     "color": "msx-glass",
+     "imageFiller": "cover",
+     "imageWidth": 1.6
+    },
+    "items": [
+     {
+      "title": "Алтын Асыр",
+      "titleFooter": "Туркменистан",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n663d3d856d.jpg",
+      "playerLabel": "Алтын Асыр",
+      "action": "video:https://alpha.tv.online.tm/hls/ch001.m3u8"
+     },
+     {
+      "title": "Аркадаг",
+      "titleFooter": "Туркменистан",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n579ec2df8b.jpg",
+      "playerLabel": "Аркадаг",
+      "action": "video:https://alpha.tv.online.tm/hls/ch000.m3u8"
+     },
+     {
+      "title": "Ашхабад",
+      "titleFooter": "Туркменистан",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/ne196f78ac5.jpg",
+      "playerLabel": "Ашхабад",
+      "action": "video:https://alpha.tv.online.tm/hls/ch006.m3u8"
+     },
+     {
+      "title": "Мирас",
+      "titleFooter": "Культура",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n6b8714d2c4.jpg",
+      "playerLabel": "Мирас",
+      "action": "video:https://alpha.tv.online.tm/hls/ch003.m3u8"
+     },
+     {
+      "title": "Туркменистан Спорт",
+      "titleFooter": "Спорт",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/nf58e863636.jpg",
+      "playerLabel": "Туркменистан Спорт",
+      "action": "video:https://alpha.tv.online.tm/hls/ch004.m3u8"
+     },
+     {
+      "title": "Туркмен Овазы",
+      "titleFooter": "Музыка",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/ne62e4f35fe.jpg",
+      "playerLabel": "Туркмен Овазы",
+      "action": "video:https://alpha.tv.online.tm/hls/ch005.m3u8"
+     },
+     {
+      "title": "Яшлык",
+      "titleFooter": "Молодёжный",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n13adddb5a7.jpg",
+      "playerLabel": "Яшлык",
+      "action": "video:https://alpha.tv.online.tm/hls/ch002.m3u8"
+     }
+    ]
+   }
+  },
+  {
+   "icon": "public",
+   "label": "Армения, Балтия…",
+   "extensionLabel": "13",
+   "data": {
+    "type": "list",
+    "headline": "Армения, Балтия…",
+    "template": {
+     "type": "default",
+     "layout": "0,0,6,1",
+     "color": "msx-glass",
+     "imageFiller": "cover",
+     "imageWidth": 1.6
+    },
+    "items": [
+     {
+      "title": "Армения 1",
+      "titleFooter": "Первый канал",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/nf9f3ab91e1.jpg",
+      "playerLabel": "Армения 1",
+      "action": "video:https://amtvusdvr.tulix.tv/am4abr/index.m3u8"
+     },
+     {
+      "title": "Армения 2",
+      "titleFooter": "Армения",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/na9e8a83c10.jpg",
+      "playerLabel": "Армения 2",
+      "action": "video:https://amtv.tulixcdn.com/amtv3/am3abr/index.m3u8"
+     },
+     {
+      "title": "Первый новостной",
+      "titleFooter": "Новости · Армения",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n01dc2dacf4.jpg",
+      "playerLabel": "Первый новостной",
+      "action": "video:https://amtvusdvr.tulix.tv/am3abr/index.m3u8"
+     },
+     {
+      "title": "Yerkir Media",
+      "titleFooter": "Армения",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/na106660535.jpg",
+      "playerLabel": "Yerkir Media",
+      "action": "video:http://www.yerkirmedia.am/yerkirmedia/live.m3u8"
+     },
+     {
+      "title": "Delfi TV",
+      "titleFooter": "Литва",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/ne65d5de8c1.jpg",
+      "playerLabel": "Delfi TV",
+      "action": "video:https://s1.dcdn.lt/live/televizija/playlist.m3u8"
+     },
+     {
+      "title": "LRT Lituanica",
+      "titleFooter": "Литва",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n2ed62e34c5.jpg",
+      "playerLabel": "LRT Lituanica",
+      "action": "video:https://stream-live.lrt.lt/lituanica/master.m3u8"
+     },
+     {
+      "title": "Lietuvos Rytas TV",
+      "titleFooter": "Литва",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n25a8e3bccc.jpg",
+      "playerLabel": "Lietuvos Rytas TV",
+      "action": "video:https://live.lietuvosryto.tv/live/hls/eteris.m3u8"
+     },
+     {
+      "title": "Re TV",
+      "titleFooter": "Латвия",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n73c84edc0f.jpg",
+      "playerLabel": "Re TV",
+      "action": "video:https://retv2132.cloudycdn.services/slive/_definst_/retv_retv_channel_5k7_42787_default_891_hls.smil/playlist.m3u8"
+     },
+     {
+      "title": "Radio SWH TV",
+      "titleFooter": "Латвия",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n7934367029.jpg",
+      "playerLabel": "Radio SWH TV",
+      "action": "video:https://00ff00.latnet.media/edge/swh_tv.smil/playlist.m3u8"
+     },
+     {
+      "title": "MNB",
+      "titleFooter": "Монголия",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n87022d3b66.jpg",
+      "playerLabel": "MNB",
+      "action": "video:https://live.mnb.mn/hls/mnb.stream.m3u8"
+     },
+     {
+      "title": "MNB Новости",
+      "titleFooter": "Монголия",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n2ed6f5bbb6.jpg",
+      "playerLabel": "MNB Новости",
+      "action": "video:https://live.mnb.mn/hls/mn2.stream.m3u8"
+     },
+     {
+      "title": "MNB Спорт",
+      "titleFooter": "Спорт · Монголия",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n803fbbbc14.jpg",
+      "playerLabel": "MNB Спорт",
+      "action": "video:https://live.mnb.mn/hls/mnb_sport.stream.m3u8"
+     },
+     {
+      "title": "MNB World",
+      "titleFooter": "Монголия",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/n09c96d5752.jpg",
+      "playerLabel": "MNB World",
+      "action": "video:https://live.mnb.mn/hls/mnb_world.stream.m3u8"
      }
     ]
    }

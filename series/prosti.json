@@ -1,0 +1,335 @@
+{
+ "type": "list",
+ "headline": "Прости меня",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "1 ч 45 мин",
+   "image": "https://i.ytimg.com/vi/bSo2lZuVt9g/mqdefault.jpg",
+   "playerLabel": "Прости меня · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=bSo2lZuVt9g"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "1 ч 45 мин",
+   "image": "https://i.ytimg.com/vi/Bm7rst9q73E/mqdefault.jpg",
+   "playerLabel": "Прости меня · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Bm7rst9q73E"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "1 ч 44 мин",
+   "image": "https://i.ytimg.com/vi/-fLINGXVa_c/mqdefault.jpg",
+   "playerLabel": "Прости меня · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=-fLINGXVa_c"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "1 ч 51 мин",
+   "image": "https://i.ytimg.com/vi/NZcEXc1P3OE/mqdefault.jpg",
+   "playerLabel": "Прости меня · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=NZcEXc1P3OE"
+  },
+  {
+   "title": "5 серия",
+   "titleFooter": "1 ч 42 мин",
+   "image": "https://i.ytimg.com/vi/q-XstfSFaEc/mqdefault.jpg",
+   "playerLabel": "Прости меня · 5 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=q-XstfSFaEc"
+  },
+  {
+   "title": "6 серия",
+   "titleFooter": "1 ч 37 мин",
+   "image": "https://i.ytimg.com/vi/FTr2Dzrm4Tc/mqdefault.jpg",
+   "playerLabel": "Прости меня · 6 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=FTr2Dzrm4Tc"
+  },
+  {
+   "title": "7 серия",
+   "titleFooter": "1 ч 38 мин",
+   "image": "https://i.ytimg.com/vi/lyeyAzFUF3U/mqdefault.jpg",
+   "playerLabel": "Прости меня · 7 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=lyeyAzFUF3U"
+  },
+  {
+   "title": "8 серия",
+   "titleFooter": "1 ч 37 мин",
+   "image": "https://i.ytimg.com/vi/_vSLw6lHfRE/mqdefault.jpg",
+   "playerLabel": "Прости меня · 8 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=_vSLw6lHfRE"
+  },
+  {
+   "title": "9 серия",
+   "titleFooter": "1 ч 46 мин",
+   "image": "https://i.ytimg.com/vi/H1R2d6KF4lY/mqdefault.jpg",
+   "playerLabel": "Прости меня · 9 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=H1R2d6KF4lY"
+  },
+  {
+   "title": "10 серия",
+   "titleFooter": "1 ч 42 мин",
+   "image": "https://i.ytimg.com/vi/nEyxIB_E5ck/mqdefault.jpg",
+   "playerLabel": "Прости меня · 10 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=nEyxIB_E5ck"
+  },
+  {
+   "title": "11 серия",
+   "titleFooter": "1 ч 43 мин",
+   "image": "https://i.ytimg.com/vi/40ToWmngGlg/mqdefault.jpg",
+   "playerLabel": "Прости меня · 11 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=40ToWmngGlg"
+  },
+  {
+   "title": "12 серия",
+   "titleFooter": "1 ч 33 мин",
+   "image": "https://i.ytimg.com/vi/y5Oh_ZGtWmw/mqdefault.jpg",
+   "playerLabel": "Прости меня · 12 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=y5Oh_ZGtWmw"
+  },
+  {
+   "title": "13 серия",
+   "titleFooter": "1 ч 39 мин",
+   "image": "https://i.ytimg.com/vi/I5-w7fSb9mI/mqdefault.jpg",
+   "playerLabel": "Прости меня · 13 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=I5-w7fSb9mI"
+  },
+  {
+   "title": "14 серия",
+   "titleFooter": "1 ч 41 мин",
+   "image": "https://i.ytimg.com/vi/ZvnpUuQT2GI/mqdefault.jpg",
+   "playerLabel": "Прости меня · 14 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ZvnpUuQT2GI"
+  },
+  {
+   "title": "15 серия",
+   "titleFooter": "1 ч 40 мин",
+   "image": "https://i.ytimg.com/vi/O9q8qAeqmyY/mqdefault.jpg",
+   "playerLabel": "Прости меня · 15 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=O9q8qAeqmyY"
+  },
+  {
+   "title": "16 серия",
+   "titleFooter": "1 ч 46 мин",
+   "image": "https://i.ytimg.com/vi/ckN0iZtWMbw/mqdefault.jpg",
+   "playerLabel": "Прости меня · 16 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ckN0iZtWMbw"
+  },
+  {
+   "title": "17 серия",
+   "titleFooter": "1 ч 38 мин",
+   "image": "https://i.ytimg.com/vi/GwqLZqHUd6k/mqdefault.jpg",
+   "playerLabel": "Прости меня · 17 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=GwqLZqHUd6k"
+  },
+  {
+   "title": "18 серия",
+   "titleFooter": "1 ч 43 мин",
+   "image": "https://i.ytimg.com/vi/vLgB1NYwyKM/mqdefault.jpg",
+   "playerLabel": "Прости меня · 18 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=vLgB1NYwyKM"
+  },
+  {
+   "title": "19 серия",
+   "titleFooter": "1 ч 39 мин",
+   "image": "https://i.ytimg.com/vi/j1xt_pMHTnQ/mqdefault.jpg",
+   "playerLabel": "Прости меня · 19 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=j1xt_pMHTnQ"
+  },
+  {
+   "title": "20 серия",
+   "titleFooter": "1 ч 40 мин",
+   "image": "https://i.ytimg.com/vi/fO5J8X6HqiI/mqdefault.jpg",
+   "playerLabel": "Прости меня · 20 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=fO5J8X6HqiI"
+  },
+  {
+   "title": "21 серия",
+   "titleFooter": "1 ч 46 мин",
+   "image": "https://i.ytimg.com/vi/d5IEfzSdoEA/mqdefault.jpg",
+   "playerLabel": "Прости меня · 21 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=d5IEfzSdoEA"
+  },
+  {
+   "title": "22 серия",
+   "titleFooter": "1 ч 39 мин",
+   "image": "https://i.ytimg.com/vi/rx39XpPBWr4/mqdefault.jpg",
+   "playerLabel": "Прости меня · 22 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=rx39XpPBWr4"
+  },
+  {
+   "title": "23 серия",
+   "titleFooter": "1 ч 36 мин",
+   "image": "https://i.ytimg.com/vi/DoFYB-QBdrU/mqdefault.jpg",
+   "playerLabel": "Прости меня · 23 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=DoFYB-QBdrU"
+  },
+  {
+   "title": "24 серия",
+   "titleFooter": "1 ч 56 мин",
+   "image": "https://i.ytimg.com/vi/JGDFLkGJsQY/mqdefault.jpg",
+   "playerLabel": "Прости меня · 24 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=JGDFLkGJsQY"
+  },
+  {
+   "title": "25 серия",
+   "titleFooter": "1 ч 40 мин",
+   "image": "https://i.ytimg.com/vi/LlHfy_c1CjE/mqdefault.jpg",
+   "playerLabel": "Прости меня · 25 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=LlHfy_c1CjE"
+  },
+  {
+   "title": "26 серия",
+   "titleFooter": "1 ч 46 мин",
+   "image": "https://i.ytimg.com/vi/h9AYWUdxnfg/mqdefault.jpg",
+   "playerLabel": "Прости меня · 26 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=h9AYWUdxnfg"
+  },
+  {
+   "title": "28 серия",
+   "titleFooter": "1 ч 38 мин",
+   "image": "https://i.ytimg.com/vi/EwaTQKToI_4/mqdefault.jpg",
+   "playerLabel": "Прости меня · 28 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=EwaTQKToI_4"
+  },
+  {
+   "title": "29 серия",
+   "titleFooter": "1 ч 30 мин",
+   "image": "https://i.ytimg.com/vi/JFKevuMdAiI/mqdefault.jpg",
+   "playerLabel": "Прости меня · 29 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=JFKevuMdAiI"
+  },
+  {
+   "title": "30 серия",
+   "titleFooter": "1 ч 38 мин",
+   "image": "https://i.ytimg.com/vi/T_p1xJNECgc/mqdefault.jpg",
+   "playerLabel": "Прости меня · 30 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=T_p1xJNECgc"
+  },
+  {
+   "title": "31 серия",
+   "titleFooter": "1 ч 35 мин",
+   "image": "https://i.ytimg.com/vi/nATG2oPz8dg/mqdefault.jpg",
+   "playerLabel": "Прости меня · 31 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=nATG2oPz8dg"
+  },
+  {
+   "title": "32 серия",
+   "titleFooter": "1 ч 28 мин",
+   "image": "https://i.ytimg.com/vi/Q5y9lxJW53E/mqdefault.jpg",
+   "playerLabel": "Прости меня · 32 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Q5y9lxJW53E"
+  },
+  {
+   "title": "33 серия",
+   "titleFooter": "1 ч 31 мин",
+   "image": "https://i.ytimg.com/vi/XKhzkpaFzMQ/mqdefault.jpg",
+   "playerLabel": "Прости меня · 33 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=XKhzkpaFzMQ"
+  },
+  {
+   "title": "34 серия",
+   "titleFooter": "1 ч 32 мин",
+   "image": "https://i.ytimg.com/vi/cxZrxmdmIfQ/mqdefault.jpg",
+   "playerLabel": "Прости меня · 34 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=cxZrxmdmIfQ"
+  },
+  {
+   "title": "35 серия",
+   "titleFooter": "1 ч 29 мин",
+   "image": "https://i.ytimg.com/vi/zGNCTmM86Mc/mqdefault.jpg",
+   "playerLabel": "Прости меня · 35 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=zGNCTmM86Mc"
+  },
+  {
+   "title": "36 серия",
+   "titleFooter": "1 ч 32 мин",
+   "image": "https://i.ytimg.com/vi/KHB6i8E3YAE/mqdefault.jpg",
+   "playerLabel": "Прости меня · 36 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=KHB6i8E3YAE"
+  },
+  {
+   "title": "37 серия",
+   "titleFooter": "1 ч 34 мин",
+   "image": "https://i.ytimg.com/vi/dvqYBaX-p9Y/mqdefault.jpg",
+   "playerLabel": "Прости меня · 37 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=dvqYBaX-p9Y"
+  },
+  {
+   "title": "38 серия",
+   "titleFooter": "1 ч 37 мин",
+   "image": "https://i.ytimg.com/vi/aUZScOTu-bg/mqdefault.jpg",
+   "playerLabel": "Прости меня · 38 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=aUZScOTu-bg"
+  },
+  {
+   "title": "39 серия",
+   "titleFooter": "1 ч 33 мин",
+   "image": "https://i.ytimg.com/vi/JSfU_5L16-Q/mqdefault.jpg",
+   "playerLabel": "Прости меня · 39 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=JSfU_5L16-Q"
+  },
+  {
+   "title": "40 серия",
+   "titleFooter": "1 ч 39 мин",
+   "image": "https://i.ytimg.com/vi/EGIAed3QVMU/mqdefault.jpg",
+   "playerLabel": "Прости меня · 40 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=EGIAed3QVMU"
+  },
+  {
+   "title": "41 серия",
+   "titleFooter": "1 ч 33 мин",
+   "image": "https://i.ytimg.com/vi/HkoXz9021vE/mqdefault.jpg",
+   "playerLabel": "Прости меня · 41 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=HkoXz9021vE"
+  },
+  {
+   "title": "42 серия",
+   "titleFooter": "1 ч 40 мин",
+   "image": "https://i.ytimg.com/vi/T_CYd_sHTgY/mqdefault.jpg",
+   "playerLabel": "Прости меня · 42 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=T_CYd_sHTgY"
+  },
+  {
+   "title": "43 серия",
+   "titleFooter": "1 ч 32 мин",
+   "image": "https://i.ytimg.com/vi/-9L7xeXcMiE/mqdefault.jpg",
+   "playerLabel": "Прости меня · 43 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=-9L7xeXcMiE"
+  },
+  {
+   "title": "44 серия",
+   "titleFooter": "1 ч 35 мин",
+   "image": "https://i.ytimg.com/vi/8TfKpos07a0/mqdefault.jpg",
+   "playerLabel": "Прости меня · 44 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=8TfKpos07a0"
+  },
+  {
+   "title": "45 серия",
+   "titleFooter": "1 ч 29 мин",
+   "image": "https://i.ytimg.com/vi/8_YW_yaTwY8/mqdefault.jpg",
+   "playerLabel": "Прости меня · 45 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=8_YW_yaTwY8"
+  },
+  {
+   "title": "46 серия",
+   "titleFooter": "1 ч 28 мин",
+   "image": "https://i.ytimg.com/vi/0RIJLc2omj8/mqdefault.jpg",
+   "playerLabel": "Прости меня · 46 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=0RIJLc2omj8"
+  },
+  {
+   "title": "47 серия",
+   "titleFooter": "1 ч 44 мин",
+   "image": "https://i.ytimg.com/vi/_HCFlTyyuLM/mqdefault.jpg",
+   "playerLabel": "Прости меня · 47 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=_HCFlTyyuLM"
+  }
+ ]
+}

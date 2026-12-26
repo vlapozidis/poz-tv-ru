@@ -1,0 +1,195 @@
+{
+ "type": "list",
+ "headline": "Лунное затмение",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "46 мин",
+   "image": "https://i.ytimg.com/vi/LcaGmJ9iHbg/mqdefault.jpg",
+   "playerLabel": "Лунное затмение · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=LcaGmJ9iHbg"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "52 мин",
+   "image": "https://i.ytimg.com/vi/GzOnC6Z_qng/mqdefault.jpg",
+   "playerLabel": "Лунное затмение · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=GzOnC6Z_qng"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "40 мин",
+   "image": "https://i.ytimg.com/vi/cJxKToyzqUg/mqdefault.jpg",
+   "playerLabel": "Лунное затмение · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=cJxKToyzqUg"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "52 мин",
+   "image": "https://i.ytimg.com/vi/QXzauGX0Jfg/mqdefault.jpg",
+   "playerLabel": "Лунное затмение · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=QXzauGX0Jfg"
+  },
+  {
+   "title": "5 серия",
+   "titleFooter": "44 мин",
+   "image": "https://i.ytimg.com/vi/UZR807ig_1E/mqdefault.jpg",
+   "playerLabel": "Лунное затмение · 5 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=UZR807ig_1E"
+  },
+  {
+   "title": "6 серия",
+   "titleFooter": "47 мин",
+   "image": "https://i.ytimg.com/vi/m-UpHkJiHEc/mqdefault.jpg",
+   "playerLabel": "Лунное затмение · 6 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=m-UpHkJiHEc"
+  },
+  {
+   "title": "7 серия",
+   "titleFooter": "45 мин",
+   "image": "https://i.ytimg.com/vi/e2wQ8v_R65g/mqdefault.jpg",
+   "playerLabel": "Лунное затмение · 7 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=e2wQ8v_R65g"
+  },
+  {
+   "title": "8 серия",
+   "titleFooter": "49 мин",
+   "image": "https://i.ytimg.com/vi/AXvFdugs0Gw/mqdefault.jpg",
+   "playerLabel": "Лунное затмение · 8 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=AXvFdugs0Gw"
+  },
+  {
+   "title": "9 серия",
+   "titleFooter": "46 мин",
+   "image": "https://i.ytimg.com/vi/93iWUPMffUo/mqdefault.jpg",
+   "playerLabel": "Лунное затмение · 9 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=93iWUPMffUo"
+  },
+  {
+   "title": "10 серия",
+   "titleFooter": "58 мин",
+   "image": "https://i.ytimg.com/vi/lGPwiunP0zg/mqdefault.jpg",
+   "playerLabel": "Лунное затмение · 10 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=lGPwiunP0zg"
+  },
+  {
+   "title": "11 серия",
+   "titleFooter": "55 мин",
+   "image": "https://i.ytimg.com/vi/rnHc1xjmFd8/mqdefault.jpg",
+   "playerLabel": "Лунное затмение · 11 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=rnHc1xjmFd8"
+  },
+  {
+   "title": "12 серия",
+   "titleFooter": "51 мин",
+   "image": "https://i.ytimg.com/vi/6HSkY7Mwwgo/mqdefault.jpg",
+   "playerLabel": "Лунное затмение · 12 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=6HSkY7Mwwgo"
+  },
+  {
+   "title": "13 серия",
+   "titleFooter": "42 мин",
+   "image": "https://i.ytimg.com/vi/DAqxnKC_Srg/mqdefault.jpg",
+   "playerLabel": "Лунное затмение · 13 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=DAqxnKC_Srg"
+  },
+  {
+   "title": "14 серия",
+   "titleFooter": "57 мин",
+   "image": "https://i.ytimg.com/vi/-Jyg6E4SoN4/mqdefault.jpg",
+   "playerLabel": "Лунное затмение · 14 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=-Jyg6E4SoN4"
+  },
+  {
+   "title": "15 серия",
+   "titleFooter": "45 мин",
+   "image": "https://i.ytimg.com/vi/MPvnwwE3E5k/mqdefault.jpg",
+   "playerLabel": "Лунное затмение · 15 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=MPvnwwE3E5k"
+  },
+  {
+   "title": "16 серия",
+   "titleFooter": "32 мин",
+   "image": "https://i.ytimg.com/vi/ZizeL2lpA5M/mqdefault.jpg",
+   "playerLabel": "Лунное затмение · 16 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ZizeL2lpA5M"
+  },
+  {
+   "title": "17 серия",
+   "titleFooter": "43 мин",
+   "image": "https://i.ytimg.com/vi/dONpGeamfUc/mqdefault.jpg",
+   "playerLabel": "Лунное затмение · 17 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=dONpGeamfUc"
+  },
+  {
+   "title": "18 серия",
+   "titleFooter": "56 мин",
+   "image": "https://i.ytimg.com/vi/_o4_mbBmXrg/mqdefault.jpg",
+   "playerLabel": "Лунное затмение · 18 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=_o4_mbBmXrg"
+  },
+  {
+   "title": "19 серия",
+   "titleFooter": "44 мин",
+   "image": "https://i.ytimg.com/vi/o0V1RlWyS9U/mqdefault.jpg",
+   "playerLabel": "Лунное затмение · 19 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=o0V1RlWyS9U"
+  },
+  {
+   "title": "20 серия",
+   "titleFooter": "56 мин",
+   "image": "https://i.ytimg.com/vi/KNKqiAPJz80/mqdefault.jpg",
+   "playerLabel": "Лунное затмение · 20 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=KNKqiAPJz80"
+  },
+  {
+   "title": "21 серия",
+   "titleFooter": "43 мин",
+   "image": "https://i.ytimg.com/vi/ceAxFCjd5pE/mqdefault.jpg",
+   "playerLabel": "Лунное затмение · 21 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ceAxFCjd5pE"
+  },
+  {
+   "title": "22 серия",
+   "titleFooter": "52 мин",
+   "image": "https://i.ytimg.com/vi/z_EcRx7fFxg/mqdefault.jpg",
+   "playerLabel": "Лунное затмение · 22 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=z_EcRx7fFxg"
+  },
+  {
+   "title": "23 серия",
+   "titleFooter": "40 мин",
+   "image": "https://i.ytimg.com/vi/7bU_s61U7Fo/mqdefault.jpg",
+   "playerLabel": "Лунное затмение · 23 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=7bU_s61U7Fo"
+  },
+  {
+   "title": "24 серия",
+   "titleFooter": "49 мин",
+   "image": "https://i.ytimg.com/vi/2VQBZslXk0U/mqdefault.jpg",
+   "playerLabel": "Лунное затмение · 24 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=2VQBZslXk0U"
+  },
+  {
+   "title": "25 серия",
+   "titleFooter": "42 мин",
+   "image": "https://i.ytimg.com/vi/Ve_IL2VQa-s/mqdefault.jpg",
+   "playerLabel": "Лунное затмение · 25 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Ve_IL2VQa-s"
+  },
+  {
+   "title": "26 серия",
+   "titleFooter": "54 мин",
+   "image": "https://i.ytimg.com/vi/-K4sq5XkL20/mqdefault.jpg",
+   "playerLabel": "Лунное затмение · 26 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=-K4sq5XkL20"
+  }
+ ]
+}

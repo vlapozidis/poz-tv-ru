@@ -1,0 +1,139 @@
+{
+ "type": "list",
+ "headline": "Зимородок",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 часть",
+   "titleFooter": "11 ч 25 мин",
+   "image": "https://i.ytimg.com/vi/hZW8pMDALQ0/mqdefault.jpg",
+   "playerLabel": "Зимородок · 1 часть",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=hZW8pMDALQ0"
+  },
+  {
+   "title": "2 часть",
+   "titleFooter": "10 ч 11 мин",
+   "image": "https://i.ytimg.com/vi/lq1OiEIP9uc/mqdefault.jpg",
+   "playerLabel": "Зимородок · 2 часть",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=lq1OiEIP9uc"
+  },
+  {
+   "title": "3 часть",
+   "titleFooter": "9 ч 31 мин",
+   "image": "https://i.ytimg.com/vi/BQw81qqHi9E/mqdefault.jpg",
+   "playerLabel": "Зимородок · 3 часть",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=BQw81qqHi9E"
+  },
+  {
+   "title": "4 часть",
+   "titleFooter": "11 ч 14 мин",
+   "image": "https://i.ytimg.com/vi/k5C4YHLakpo/mqdefault.jpg",
+   "playerLabel": "Зимородок · 4 часть",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=k5C4YHLakpo"
+  },
+  {
+   "title": "5 часть",
+   "titleFooter": "9 ч 6 мин",
+   "image": "https://i.ytimg.com/vi/Eb7Ja1YOkA0/mqdefault.jpg",
+   "playerLabel": "Зимородок · 5 часть",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Eb7Ja1YOkA0"
+  },
+  {
+   "title": "6 часть",
+   "titleFooter": "10 ч 31 мин",
+   "image": "https://i.ytimg.com/vi/_fcGFRJn4Qw/mqdefault.jpg",
+   "playerLabel": "Зимородок · 6 часть",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=_fcGFRJn4Qw"
+  },
+  {
+   "title": "7 часть",
+   "titleFooter": "10 ч 53 мин",
+   "image": "https://i.ytimg.com/vi/UaR_Vh4mhQg/mqdefault.jpg",
+   "playerLabel": "Зимородок · 7 часть",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=UaR_Vh4mhQg"
+  },
+  {
+   "title": "8 часть",
+   "titleFooter": "13 ч 3 мин",
+   "image": "https://i.ytimg.com/vi/meSa-YHK89E/mqdefault.jpg",
+   "playerLabel": "Зимородок · 8 часть",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=meSa-YHK89E"
+  },
+  {
+   "title": "9 часть",
+   "titleFooter": "13 ч 37 мин",
+   "image": "https://i.ytimg.com/vi/A7KF_Y7qz4k/mqdefault.jpg",
+   "playerLabel": "Зимородок · 9 часть",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=A7KF_Y7qz4k"
+  },
+  {
+   "title": "10 часть",
+   "titleFooter": "13 ч 44 мин",
+   "image": "https://i.ytimg.com/vi/-hvCJiXD6ZU/mqdefault.jpg",
+   "playerLabel": "Зимородок · 10 часть",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=-hvCJiXD6ZU"
+  },
+  {
+   "title": "11 часть",
+   "titleFooter": "13 ч 32 мин",
+   "image": "https://i.ytimg.com/vi/1cqEJiVuf9o/mqdefault.jpg",
+   "playerLabel": "Зимородок · 11 часть",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=1cqEJiVuf9o"
+  },
+  {
+   "title": "12 часть",
+   "titleFooter": "13 ч 19 мин",
+   "image": "https://i.ytimg.com/vi/icmMbbrkbkU/mqdefault.jpg",
+   "playerLabel": "Зимородок · 12 часть",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=icmMbbrkbkU"
+  },
+  {
+   "title": "13 часть",
+   "titleFooter": "13 ч 5 мин",
+   "image": "https://i.ytimg.com/vi/eHpcJ78PI7I/mqdefault.jpg",
+   "playerLabel": "Зимородок · 13 часть",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=eHpcJ78PI7I"
+  },
+  {
+   "title": "14 часть",
+   "titleFooter": "13 ч 10 мин",
+   "image": "https://i.ytimg.com/vi/KcWuCQwIeXI/mqdefault.jpg",
+   "playerLabel": "Зимородок · 14 часть",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=KcWuCQwIeXI"
+  },
+  {
+   "title": "15 часть",
+   "titleFooter": "13 ч 5 мин",
+   "image": "https://i.ytimg.com/vi/iQJxAFX3ONQ/mqdefault.jpg",
+   "playerLabel": "Зимородок · 15 часть",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=iQJxAFX3ONQ"
+  },
+  {
+   "title": "16 часть",
+   "titleFooter": "13 ч 13 мин",
+   "image": "https://i.ytimg.com/vi/lhtIrhQkmjE/mqdefault.jpg",
+   "playerLabel": "Зимородок · 16 часть",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=lhtIrhQkmjE"
+  },
+  {
+   "title": "17 часть",
+   "titleFooter": "12 ч 54 мин",
+   "image": "https://i.ytimg.com/vi/qqXe8a8p7Lg/mqdefault.jpg",
+   "playerLabel": "Зимородок · 17 часть",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=qqXe8a8p7Lg"
+  },
+  {
+   "title": "18 часть",
+   "titleFooter": "16 ч 24 мин",
+   "image": "https://i.ytimg.com/vi/qkkyT1A0gfY/mqdefault.jpg",
+   "playerLabel": "Зимородок · 18 часть",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=qkkyT1A0gfY"
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "type": "list",
+ "headline": "Спрячь меня",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "2 ч 15 мин",
+   "image": "https://i.ytimg.com/vi/Ao8_Gnmc73o/mqdefault.jpg",
+   "playerLabel": "Спрячь меня · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Ao8_Gnmc73o"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "2 ч 1 мин",
+   "image": "https://i.ytimg.com/vi/HC85iokkzkU/mqdefault.jpg",
+   "playerLabel": "Спрячь меня · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=HC85iokkzkU"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "1 ч 42 мин",
+   "image": "https://i.ytimg.com/vi/jSRc6M0aj_A/mqdefault.jpg",
+   "playerLabel": "Спрячь меня · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=jSRc6M0aj_A"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "1 ч 56 мин",
+   "image": "https://i.ytimg.com/vi/cvQ2-Ohuq2w/mqdefault.jpg",
+   "playerLabel": "Спрячь меня · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=cvQ2-Ohuq2w"
+  },
+  {
+   "title": "5 серия",
+   "titleFooter": "12 ч 47 мин",
+   "image": "https://i.ytimg.com/vi/hPa9DN-Xiow/mqdefault.jpg",
+   "playerLabel": "Спрячь меня · 5 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=hPa9DN-Xiow"
+  },
+  {
+   "title": "6 серия",
+   "titleFooter": "1 ч 44 мин",
+   "image": "https://i.ytimg.com/vi/UHrQOPqnSoo/mqdefault.jpg",
+   "playerLabel": "Спрячь меня · 6 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=UHrQOPqnSoo"
+  },
+  {
+   "title": "7 серия",
+   "titleFooter": "1 ч 49 мин",
+   "image": "https://i.ytimg.com/vi/QD4OhARVw1s/mqdefault.jpg",
+   "playerLabel": "Спрячь меня · 7 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=QD4OhARVw1s"
+  },
+  {
+   "title": "8 серия",
+   "titleFooter": "2 ч 3 мин",
+   "image": "https://i.ytimg.com/vi/D20M66VkGlc/mqdefault.jpg",
+   "playerLabel": "Спрячь меня · 8 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=D20M66VkGlc"
+  },
+  {
+   "title": "9 серия",
+   "titleFooter": "2 ч 8 мин",
+   "image": "https://i.ytimg.com/vi/FGJsBb5_6go/mqdefault.jpg",
+   "playerLabel": "Спрячь меня · 9 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=FGJsBb5_6go"
+  },
+  {
+   "title": "10 серия",
+   "titleFooter": "2 ч",
+   "image": "https://i.ytimg.com/vi/5r1R9EomHic/mqdefault.jpg",
+   "playerLabel": "Спрячь меня · 10 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=5r1R9EomHic"
+  },
+  {
+   "title": "11 серия",
+   "titleFooter": "2 ч 13 мин",
+   "image": "https://i.ytimg.com/vi/TqEwlLGFtIk/mqdefault.jpg",
+   "playerLabel": "Спрячь меня · 11 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=TqEwlLGFtIk"
+  },
+  {
+   "title": "12 серия",
+   "titleFooter": "2 ч 24 мин",
+   "image": "https://i.ytimg.com/vi/6iCP3SoE1JA/mqdefault.jpg",
+   "playerLabel": "Спрячь меня · 12 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=6iCP3SoE1JA"
+  },
+  {
+   "title": "13 серия",
+   "titleFooter": "2 ч 26 мин",
+   "image": "https://i.ytimg.com/vi/dQkjy0kaCf0/mqdefault.jpg",
+   "playerLabel": "Спрячь меня · 13 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=dQkjy0kaCf0"
+  },
+  {
+   "title": "14 серия",
+   "titleFooter": "1 ч 54 мин",
+   "image": "https://i.ytimg.com/vi/z7-5S42ygjM/mqdefault.jpg",
+   "playerLabel": "Спрячь меня · 14 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=z7-5S42ygjM"
+  },
+  {
+   "title": "15 серия",
+   "titleFooter": "2 ч 17 мин",
+   "image": "https://i.ytimg.com/vi/dqH3-Ifo9VU/mqdefault.jpg",
+   "playerLabel": "Спрячь меня · 15 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=dqH3-Ifo9VU"
+  },
+  {
+   "title": "16 серия",
+   "titleFooter": "1 ч 54 мин",
+   "image": "https://i.ytimg.com/vi/cVslX33Oli0/mqdefault.jpg",
+   "playerLabel": "Спрячь меня · 16 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=cVslX33Oli0"
+  },
+  {
+   "title": "17 серия",
+   "titleFooter": "2 ч 8 мин",
+   "image": "https://i.ytimg.com/vi/yjL8qi1ejX0/mqdefault.jpg",
+   "playerLabel": "Спрячь меня · 17 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=yjL8qi1ejX0"
+  },
+  {
+   "title": "18 серия",
+   "titleFooter": "2 ч 12 мин",
+   "image": "https://i.ytimg.com/vi/c7_AJU6lelo/mqdefault.jpg",
+   "playerLabel": "Спрячь меня · 18 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=c7_AJU6lelo"
+  },
+  {
+   "title": "19 серия",
+   "titleFooter": "1 ч 53 мин",
+   "image": "https://i.ytimg.com/vi/GVxatJzRb5I/mqdefault.jpg",
+   "playerLabel": "Спрячь меня · 19 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=GVxatJzRb5I"
+  },
+  {
+   "title": "20 серия",
+   "titleFooter": "2 ч 9 мин",
+   "image": "https://i.ytimg.com/vi/KUGoEEygrUg/mqdefault.jpg",
+   "playerLabel": "Спрячь меня · 20 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=KUGoEEygrUg"
+  },
+  {
+   "title": "21 серия",
+   "titleFooter": "2 ч 14 мин",
+   "image": "https://i.ytimg.com/vi/ueKwqzZ6wG8/mqdefault.jpg",
+   "playerLabel": "Спрячь меня · 21 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ueKwqzZ6wG8"
+  },
+  {
+   "title": "22 серия",
+   "titleFooter": "2 ч 5 мин",
+   "image": "https://i.ytimg.com/vi/OBBazy6O394/mqdefault.jpg",
+   "playerLabel": "Спрячь меня · 22 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=OBBazy6O394"
+  },
+  {
+   "title": "23 серия",
+   "titleFooter": "2 ч 12 мин",
+   "image": "https://i.ytimg.com/vi/johcc280uHA/mqdefault.jpg",
+   "playerLabel": "Спрячь меня · 23 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=johcc280uHA"
+  },
+  {
+   "title": "24 серия",
+   "titleFooter": "2 ч 15 мин",
+   "image": "https://i.ytimg.com/vi/FZEbWg9jXV8/mqdefault.jpg",
+   "playerLabel": "Спрячь меня · 24 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=FZEbWg9jXV8"
+  },
+  {
+   "title": "25 серия",
+   "titleFooter": "2 ч 14 мин",
+   "image": "https://i.ytimg.com/vi/1MYoxzWiH8E/mqdefault.jpg",
+   "playerLabel": "Спрячь меня · 25 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=1MYoxzWiH8E"
+  },
+  {
+   "title": "26 серия",
+   "titleFooter": "2 ч 29 мин",
+   "image": "https://i.ytimg.com/vi/L3ivhK1DMHg/mqdefault.jpg",
+   "playerLabel": "Спрячь меня · 26 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=L3ivhK1DMHg"
+  }
+ ]
+}

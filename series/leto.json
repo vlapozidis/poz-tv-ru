@@ -1,0 +1,188 @@
+{
+ "type": "list",
+ "headline": "Последнее лето",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/qdwaglhkwgQ/mqdefault.jpg",
+   "playerLabel": "Последнее лето · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=qdwaglhkwgQ"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "2 ч",
+   "image": "https://i.ytimg.com/vi/VhB6lNMux04/mqdefault.jpg",
+   "playerLabel": "Последнее лето · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=VhB6lNMux04"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/_EcTexiNBO0/mqdefault.jpg",
+   "playerLabel": "Последнее лето · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=_EcTexiNBO0"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "2 ч",
+   "image": "https://i.ytimg.com/vi/EZ7HuamxdSU/mqdefault.jpg",
+   "playerLabel": "Последнее лето · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=EZ7HuamxdSU"
+  },
+  {
+   "title": "5 серия",
+   "titleFooter": "2 ч",
+   "image": "https://i.ytimg.com/vi/baEhWHMMLcE/mqdefault.jpg",
+   "playerLabel": "Последнее лето · 5 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=baEhWHMMLcE"
+  },
+  {
+   "title": "6 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/eRivpP64Vs4/mqdefault.jpg",
+   "playerLabel": "Последнее лето · 6 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=eRivpP64Vs4"
+  },
+  {
+   "title": "7 серия",
+   "titleFooter": "1 ч 59 мин",
+   "image": "https://i.ytimg.com/vi/oiWRc-4VKT8/mqdefault.jpg",
+   "playerLabel": "Последнее лето · 7 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=oiWRc-4VKT8"
+  },
+  {
+   "title": "8 серия",
+   "titleFooter": "2 ч 5 мин",
+   "image": "https://i.ytimg.com/vi/gD34Bpxt6dc/mqdefault.jpg",
+   "playerLabel": "Последнее лето · 8 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=gD34Bpxt6dc"
+  },
+  {
+   "title": "9 серия",
+   "titleFooter": "2 ч",
+   "image": "https://i.ytimg.com/vi/knulct9RXzA/mqdefault.jpg",
+   "playerLabel": "Последнее лето · 9 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=knulct9RXzA"
+  },
+  {
+   "title": "10 серия",
+   "titleFooter": "1 ч 59 мин",
+   "image": "https://i.ytimg.com/vi/9ANquUMWO1A/mqdefault.jpg",
+   "playerLabel": "Последнее лето · 10 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=9ANquUMWO1A"
+  },
+  {
+   "title": "11 серия",
+   "titleFooter": "1 ч 59 мин",
+   "image": "https://i.ytimg.com/vi/u93EiBGIxrA/mqdefault.jpg",
+   "playerLabel": "Последнее лето · 11 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=u93EiBGIxrA"
+  },
+  {
+   "title": "12 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/-VzkLRaFp6M/mqdefault.jpg",
+   "playerLabel": "Последнее лето · 12 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=-VzkLRaFp6M"
+  },
+  {
+   "title": "13 серия",
+   "titleFooter": "2 ч 3 мин",
+   "image": "https://i.ytimg.com/vi/YvmvWZDfeuI/mqdefault.jpg",
+   "playerLabel": "Последнее лето · 13 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=YvmvWZDfeuI"
+  },
+  {
+   "title": "14 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/6tUaxC1XU5Q/mqdefault.jpg",
+   "playerLabel": "Последнее лето · 14 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=6tUaxC1XU5Q"
+  },
+  {
+   "title": "15 серия",
+   "titleFooter": "1 ч 59 мин",
+   "image": "https://i.ytimg.com/vi/DOhofBsi7eg/mqdefault.jpg",
+   "playerLabel": "Последнее лето · 15 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=DOhofBsi7eg"
+  },
+  {
+   "title": "16 серия",
+   "titleFooter": "2 ч",
+   "image": "https://i.ytimg.com/vi/WCw0cmK6aCY/mqdefault.jpg",
+   "playerLabel": "Последнее лето · 16 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=WCw0cmK6aCY"
+  },
+  {
+   "title": "17 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/diTeNZkg8qI/mqdefault.jpg",
+   "playerLabel": "Последнее лето · 17 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=diTeNZkg8qI"
+  },
+  {
+   "title": "18 серия",
+   "titleFooter": "2 ч 3 мин",
+   "image": "https://i.ytimg.com/vi/sjE2FloVzWg/mqdefault.jpg",
+   "playerLabel": "Последнее лето · 18 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=sjE2FloVzWg"
+  },
+  {
+   "title": "19 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/Dnd8ifL5gqw/mqdefault.jpg",
+   "playerLabel": "Последнее лето · 19 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Dnd8ifL5gqw"
+  },
+  {
+   "title": "20 серия",
+   "titleFooter": "2 ч 1 мин",
+   "image": "https://i.ytimg.com/vi/EN3JBcmse1k/mqdefault.jpg",
+   "playerLabel": "Последнее лето · 20 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=EN3JBcmse1k"
+  },
+  {
+   "title": "21 серия",
+   "titleFooter": "2 ч 1 мин",
+   "image": "https://i.ytimg.com/vi/dussU2jlzjs/mqdefault.jpg",
+   "playerLabel": "Последнее лето · 21 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=dussU2jlzjs"
+  },
+  {
+   "title": "22 серия",
+   "titleFooter": "2 ч 3 мин",
+   "image": "https://i.ytimg.com/vi/vrD5oL4iQoo/mqdefault.jpg",
+   "playerLabel": "Последнее лето · 22 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=vrD5oL4iQoo"
+  },
+  {
+   "title": "23 серия",
+   "titleFooter": "2 ч 3 мин",
+   "image": "https://i.ytimg.com/vi/dzbtO4gBpFk/mqdefault.jpg",
+   "playerLabel": "Последнее лето · 23 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=dzbtO4gBpFk"
+  },
+  {
+   "title": "24 серия",
+   "titleFooter": "2 ч 3 мин",
+   "image": "https://i.ytimg.com/vi/jqtGyu_mrZQ/mqdefault.jpg",
+   "playerLabel": "Последнее лето · 24 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=jqtGyu_mrZQ"
+  },
+  {
+   "title": "25 серия",
+   "titleFooter": "2 ч 23 мин",
+   "image": "https://i.ytimg.com/vi/Bu99nH9Ugko/mqdefault.jpg",
+   "playerLabel": "Последнее лето · 25 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Bu99nH9Ugko"
+  }
+ ]
+}

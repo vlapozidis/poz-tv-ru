@@ -1,0 +1,76 @@
+{
+ "type": "list",
+ "headline": "Сердце ветра",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/IG5ocjEs6pA/mqdefault.jpg",
+   "playerLabel": "Сердце ветра · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=IG5ocjEs6pA"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "2 ч 1 мин",
+   "image": "https://i.ytimg.com/vi/cDPPyB9blfU/mqdefault.jpg",
+   "playerLabel": "Сердце ветра · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=cDPPyB9blfU"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/Qug2OcSnYjk/mqdefault.jpg",
+   "playerLabel": "Сердце ветра · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Qug2OcSnYjk"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "2 ч 6 мин",
+   "image": "https://i.ytimg.com/vi/bJ-IMs4fb5A/mqdefault.jpg",
+   "playerLabel": "Сердце ветра · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=bJ-IMs4fb5A"
+  },
+  {
+   "title": "5 серия",
+   "titleFooter": "2 ч 22 мин",
+   "image": "https://i.ytimg.com/vi/_Cr54PNG47c/mqdefault.jpg",
+   "playerLabel": "Сердце ветра · 5 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=_Cr54PNG47c"
+  },
+  {
+   "title": "6 серия",
+   "titleFooter": "2 ч 8 мин",
+   "image": "https://i.ytimg.com/vi/U4M-Ytrjxco/mqdefault.jpg",
+   "playerLabel": "Сердце ветра · 6 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=U4M-Ytrjxco"
+  },
+  {
+   "title": "7 серия",
+   "titleFooter": "2 ч 8 мин",
+   "image": "https://i.ytimg.com/vi/xd0N_H441e8/mqdefault.jpg",
+   "playerLabel": "Сердце ветра · 7 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=xd0N_H441e8"
+  },
+  {
+   "title": "8 серия",
+   "titleFooter": "1 ч 58 мин",
+   "image": "https://i.ytimg.com/vi/DCeYTZC_Toc/mqdefault.jpg",
+   "playerLabel": "Сердце ветра · 8 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=DCeYTZC_Toc"
+  },
+  {
+   "title": "9 серия",
+   "titleFooter": "1 ч 58 мин",
+   "image": "https://i.ytimg.com/vi/9R0QP1QDUGE/mqdefault.jpg",
+   "playerLabel": "Сердце ветра · 9 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=9R0QP1QDUGE"
+  }
+ ]
+}

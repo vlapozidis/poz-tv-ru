@@ -1,0 +1,1000 @@
+{
+ "type": "list",
+ "headline": "Чукур",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/AJefc-lyBTA/mqdefault.jpg",
+   "playerLabel": "Чукур · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=AJefc-lyBTA"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/SPbTvxdt08U/mqdefault.jpg",
+   "playerLabel": "Чукур · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=SPbTvxdt08U"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "2 ч 4 мин",
+   "image": "https://i.ytimg.com/vi/kXtFO2rZ-c8/mqdefault.jpg",
+   "playerLabel": "Чукур · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=kXtFO2rZ-c8"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "2 ч 4 мин",
+   "image": "https://i.ytimg.com/vi/t8oZQ09TV5U/mqdefault.jpg",
+   "playerLabel": "Чукур · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=t8oZQ09TV5U"
+  },
+  {
+   "title": "5 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/I2hmTrDcReI/mqdefault.jpg",
+   "playerLabel": "Чукур · 5 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=I2hmTrDcReI"
+  },
+  {
+   "title": "6 серия",
+   "titleFooter": "2 ч 6 мин",
+   "image": "https://i.ytimg.com/vi/Czc0fn3KoSY/mqdefault.jpg",
+   "playerLabel": "Чукур · 6 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Czc0fn3KoSY"
+  },
+  {
+   "title": "7 серия",
+   "titleFooter": "2 ч 3 мин",
+   "image": "https://i.ytimg.com/vi/fMqGMgbLANc/mqdefault.jpg",
+   "playerLabel": "Чукур · 7 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=fMqGMgbLANc"
+  },
+  {
+   "title": "8 серия",
+   "titleFooter": "2 ч 3 мин",
+   "image": "https://i.ytimg.com/vi/lqMgcOomCWo/mqdefault.jpg",
+   "playerLabel": "Чукур · 8 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=lqMgcOomCWo"
+  },
+  {
+   "title": "9 серия",
+   "titleFooter": "2 ч",
+   "image": "https://i.ytimg.com/vi/mU6uTlsJqTg/mqdefault.jpg",
+   "playerLabel": "Чукур · 9 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=mU6uTlsJqTg"
+  },
+  {
+   "title": "10 серия",
+   "titleFooter": "2 ч 6 мин",
+   "image": "https://i.ytimg.com/vi/aYyss6NFjjM/mqdefault.jpg",
+   "playerLabel": "Чукур · 10 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=aYyss6NFjjM"
+  },
+  {
+   "title": "11 серия",
+   "titleFooter": "2 ч 6 мин",
+   "image": "https://i.ytimg.com/vi/-QsiMYU70bM/mqdefault.jpg",
+   "playerLabel": "Чукур · 11 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=-QsiMYU70bM"
+  },
+  {
+   "title": "12 серия",
+   "titleFooter": "2 ч 8 мин",
+   "image": "https://i.ytimg.com/vi/TEzMrhKEhAg/mqdefault.jpg",
+   "playerLabel": "Чукур · 12 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=TEzMrhKEhAg"
+  },
+  {
+   "title": "13 серия",
+   "titleFooter": "2 ч 3 мин",
+   "image": "https://i.ytimg.com/vi/ojAFU35pGAY/mqdefault.jpg",
+   "playerLabel": "Чукур · 13 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ojAFU35pGAY"
+  },
+  {
+   "title": "14 серия",
+   "titleFooter": "2 ч 3 мин",
+   "image": "https://i.ytimg.com/vi/YuPKlioRKvA/mqdefault.jpg",
+   "playerLabel": "Чукур · 14 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=YuPKlioRKvA"
+  },
+  {
+   "title": "15 серия",
+   "titleFooter": "2 ч",
+   "image": "https://i.ytimg.com/vi/kEqG4ckS_iM/mqdefault.jpg",
+   "playerLabel": "Чукур · 15 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=kEqG4ckS_iM"
+  },
+  {
+   "title": "16 серия",
+   "titleFooter": "2 ч 3 мин",
+   "image": "https://i.ytimg.com/vi/WomRCv5mPr4/mqdefault.jpg",
+   "playerLabel": "Чукур · 16 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=WomRCv5mPr4"
+  },
+  {
+   "title": "17 серия",
+   "titleFooter": "2 ч",
+   "image": "https://i.ytimg.com/vi/JIQNx-ehKUI/mqdefault.jpg",
+   "playerLabel": "Чукур · 17 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=JIQNx-ehKUI"
+  },
+  {
+   "title": "18 серия",
+   "titleFooter": "2 ч",
+   "image": "https://i.ytimg.com/vi/bpzCkvaP8Aw/mqdefault.jpg",
+   "playerLabel": "Чукур · 18 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=bpzCkvaP8Aw"
+  },
+  {
+   "title": "19 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/8STv3PHgCBI/mqdefault.jpg",
+   "playerLabel": "Чукур · 19 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=8STv3PHgCBI"
+  },
+  {
+   "title": "20 серия",
+   "titleFooter": "2 ч 1 мин",
+   "image": "https://i.ytimg.com/vi/kdnNLP5_za0/mqdefault.jpg",
+   "playerLabel": "Чукур · 20 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=kdnNLP5_za0"
+  },
+  {
+   "title": "21 серия",
+   "titleFooter": "2 ч 5 мин",
+   "image": "https://i.ytimg.com/vi/76rqZKm8HHA/mqdefault.jpg",
+   "playerLabel": "Чукур · 21 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=76rqZKm8HHA"
+  },
+  {
+   "title": "22 серия",
+   "titleFooter": "2 ч 6 мин",
+   "image": "https://i.ytimg.com/vi/z7cjAHbNehQ/mqdefault.jpg",
+   "playerLabel": "Чукур · 22 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=z7cjAHbNehQ"
+  },
+  {
+   "title": "23 серия",
+   "titleFooter": "2 ч 4 мин",
+   "image": "https://i.ytimg.com/vi/RbIQ3rk1fKE/mqdefault.jpg",
+   "playerLabel": "Чукур · 23 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=RbIQ3rk1fKE"
+  },
+  {
+   "title": "24 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/ibk6op23VJE/mqdefault.jpg",
+   "playerLabel": "Чукур · 24 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ibk6op23VJE"
+  },
+  {
+   "title": "25 серия",
+   "titleFooter": "2 ч 5 мин",
+   "image": "https://i.ytimg.com/vi/SJQ6IHlO8LE/mqdefault.jpg",
+   "playerLabel": "Чукур · 25 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=SJQ6IHlO8LE"
+  },
+  {
+   "title": "26 серия",
+   "titleFooter": "2 ч",
+   "image": "https://i.ytimg.com/vi/DWqdXJvWvgQ/mqdefault.jpg",
+   "playerLabel": "Чукур · 26 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=DWqdXJvWvgQ"
+  },
+  {
+   "title": "27 серия",
+   "titleFooter": "2 ч 1 мин",
+   "image": "https://i.ytimg.com/vi/JNWSMfdNNkw/mqdefault.jpg",
+   "playerLabel": "Чукур · 27 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=JNWSMfdNNkw"
+  },
+  {
+   "title": "28 серия",
+   "titleFooter": "2 ч 5 мин",
+   "image": "https://i.ytimg.com/vi/TAUxJVV_Ukk/mqdefault.jpg",
+   "playerLabel": "Чукур · 28 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=TAUxJVV_Ukk"
+  },
+  {
+   "title": "29 серия",
+   "titleFooter": "2 ч 5 мин",
+   "image": "https://i.ytimg.com/vi/Ro4-DlbnuLQ/mqdefault.jpg",
+   "playerLabel": "Чукур · 29 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Ro4-DlbnuLQ"
+  },
+  {
+   "title": "30 серия",
+   "titleFooter": "2 ч 3 мин",
+   "image": "https://i.ytimg.com/vi/NEJDYObqVAI/mqdefault.jpg",
+   "playerLabel": "Чукур · 30 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=NEJDYObqVAI"
+  },
+  {
+   "title": "31 серия",
+   "titleFooter": "2 ч 4 мин",
+   "image": "https://i.ytimg.com/vi/yePXIJlsVqE/mqdefault.jpg",
+   "playerLabel": "Чукур · 31 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=yePXIJlsVqE"
+  },
+  {
+   "title": "32 серия",
+   "titleFooter": "2 ч 3 мин",
+   "image": "https://i.ytimg.com/vi/VpznvJfC8m0/mqdefault.jpg",
+   "playerLabel": "Чукур · 32 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=VpznvJfC8m0"
+  },
+  {
+   "title": "33 серия",
+   "titleFooter": "2 ч 5 мин",
+   "image": "https://i.ytimg.com/vi/L9QRwVoY5JA/mqdefault.jpg",
+   "playerLabel": "Чукур · 33 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=L9QRwVoY5JA"
+  },
+  {
+   "title": "34 серия",
+   "titleFooter": "2 ч 10 мин",
+   "image": "https://i.ytimg.com/vi/XevF8TOA0C8/mqdefault.jpg",
+   "playerLabel": "Чукур · 34 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=XevF8TOA0C8"
+  },
+  {
+   "title": "35 серия",
+   "titleFooter": "1 ч 57 мин",
+   "image": "https://i.ytimg.com/vi/nE91BdRNcZs/mqdefault.jpg",
+   "playerLabel": "Чукур · 35 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=nE91BdRNcZs"
+  },
+  {
+   "title": "36 серия",
+   "titleFooter": "2 ч 9 мин",
+   "image": "https://i.ytimg.com/vi/6IHvyD58aoI/mqdefault.jpg",
+   "playerLabel": "Чукур · 36 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=6IHvyD58aoI"
+  },
+  {
+   "title": "37 серия",
+   "titleFooter": "2 ч 10 мин",
+   "image": "https://i.ytimg.com/vi/12YPo1nK_h8/mqdefault.jpg",
+   "playerLabel": "Чукур · 37 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=12YPo1nK_h8"
+  },
+  {
+   "title": "38 серия",
+   "titleFooter": "2 ч 6 мин",
+   "image": "https://i.ytimg.com/vi/rGL4N44zrHo/mqdefault.jpg",
+   "playerLabel": "Чукур · 38 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=rGL4N44zrHo"
+  },
+  {
+   "title": "39 серия",
+   "titleFooter": "2 ч 9 мин",
+   "image": "https://i.ytimg.com/vi/ZfsR_N6LZEI/mqdefault.jpg",
+   "playerLabel": "Чукур · 39 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ZfsR_N6LZEI"
+  },
+  {
+   "title": "40 серия",
+   "titleFooter": "2 ч 1 мин",
+   "image": "https://i.ytimg.com/vi/NMYzB3oR_Og/mqdefault.jpg",
+   "playerLabel": "Чукур · 40 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=NMYzB3oR_Og"
+  },
+  {
+   "title": "41 серия",
+   "titleFooter": "2 ч 8 мин",
+   "image": "https://i.ytimg.com/vi/DsAgvcDk-es/mqdefault.jpg",
+   "playerLabel": "Чукур · 41 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=DsAgvcDk-es"
+  },
+  {
+   "title": "42 серия",
+   "titleFooter": "2 ч 5 мин",
+   "image": "https://i.ytimg.com/vi/-67lXnxa0es/mqdefault.jpg",
+   "playerLabel": "Чукур · 42 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=-67lXnxa0es"
+  },
+  {
+   "title": "43 серия",
+   "titleFooter": "2 ч 6 мин",
+   "image": "https://i.ytimg.com/vi/9vJYScE62TI/mqdefault.jpg",
+   "playerLabel": "Чукур · 43 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=9vJYScE62TI"
+  },
+  {
+   "title": "44 серия",
+   "titleFooter": "2 ч 6 мин",
+   "image": "https://i.ytimg.com/vi/Z_kKDLM0Hyw/mqdefault.jpg",
+   "playerLabel": "Чукур · 44 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Z_kKDLM0Hyw"
+  },
+  {
+   "title": "45 серия",
+   "titleFooter": "2 ч 5 мин",
+   "image": "https://i.ytimg.com/vi/Ly3lGIgdbmc/mqdefault.jpg",
+   "playerLabel": "Чукур · 45 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Ly3lGIgdbmc"
+  },
+  {
+   "title": "46 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/fESYAHyPZE0/mqdefault.jpg",
+   "playerLabel": "Чукур · 46 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=fESYAHyPZE0"
+  },
+  {
+   "title": "47 серия",
+   "titleFooter": "2 ч 9 мин",
+   "image": "https://i.ytimg.com/vi/HTkRgwkusxQ/mqdefault.jpg",
+   "playerLabel": "Чукур · 47 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=HTkRgwkusxQ"
+  },
+  {
+   "title": "48 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/Pm6m-ORzlbU/mqdefault.jpg",
+   "playerLabel": "Чукур · 48 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Pm6m-ORzlbU"
+  },
+  {
+   "title": "49 серия",
+   "titleFooter": "1 ч 58 мин",
+   "image": "https://i.ytimg.com/vi/Ia0nqehc4GY/mqdefault.jpg",
+   "playerLabel": "Чукур · 49 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Ia0nqehc4GY"
+  },
+  {
+   "title": "50 серия",
+   "titleFooter": "2 ч 11 мин",
+   "image": "https://i.ytimg.com/vi/sjYblKUazLI/mqdefault.jpg",
+   "playerLabel": "Чукур · 50 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=sjYblKUazLI"
+  },
+  {
+   "title": "51 серия",
+   "titleFooter": "2 ч 5 мин",
+   "image": "https://i.ytimg.com/vi/Rd8GfZVunJw/mqdefault.jpg",
+   "playerLabel": "Чукур · 51 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Rd8GfZVunJw"
+  },
+  {
+   "title": "52 серия",
+   "titleFooter": "2 ч 22 мин",
+   "image": "https://i.ytimg.com/vi/_1UO90JU1A0/mqdefault.jpg",
+   "playerLabel": "Чукур · 52 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=_1UO90JU1A0"
+  },
+  {
+   "title": "53 серия",
+   "titleFooter": "2 ч 4 мин",
+   "image": "https://i.ytimg.com/vi/pSdz04lWUnw/mqdefault.jpg",
+   "playerLabel": "Чукур · 53 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=pSdz04lWUnw"
+  },
+  {
+   "title": "54 серия",
+   "titleFooter": "1 ч 59 мин",
+   "image": "https://i.ytimg.com/vi/BxlOM3ebejk/mqdefault.jpg",
+   "playerLabel": "Чукур · 54 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=BxlOM3ebejk"
+  },
+  {
+   "title": "55 серия",
+   "titleFooter": "2 ч 6 мин",
+   "image": "https://i.ytimg.com/vi/iy1FAxEaE-Q/mqdefault.jpg",
+   "playerLabel": "Чукур · 55 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=iy1FAxEaE-Q"
+  },
+  {
+   "title": "56 серия",
+   "titleFooter": "2 ч 10 мин",
+   "image": "https://i.ytimg.com/vi/ax6uuIlhdm0/mqdefault.jpg",
+   "playerLabel": "Чукур · 56 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ax6uuIlhdm0"
+  },
+  {
+   "title": "57 серия",
+   "titleFooter": "1 ч 56 мин",
+   "image": "https://i.ytimg.com/vi/39aDId6RRSY/mqdefault.jpg",
+   "playerLabel": "Чукур · 57 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=39aDId6RRSY"
+  },
+  {
+   "title": "58 серия",
+   "titleFooter": "2 ч",
+   "image": "https://i.ytimg.com/vi/bNcycqGcLao/mqdefault.jpg",
+   "playerLabel": "Чукур · 58 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=bNcycqGcLao"
+  },
+  {
+   "title": "59 серия",
+   "titleFooter": "2 ч 1 мин",
+   "image": "https://i.ytimg.com/vi/hgUKFxgqfkk/mqdefault.jpg",
+   "playerLabel": "Чукур · 59 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=hgUKFxgqfkk"
+  },
+  {
+   "title": "60 серия",
+   "titleFooter": "1 ч 56 мин",
+   "image": "https://i.ytimg.com/vi/TAAPFxxIFXQ/mqdefault.jpg",
+   "playerLabel": "Чукур · 60 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=TAAPFxxIFXQ"
+  },
+  {
+   "title": "61 серия",
+   "titleFooter": "2 ч 1 мин",
+   "image": "https://i.ytimg.com/vi/AB3KcoQgYug/mqdefault.jpg",
+   "playerLabel": "Чукур · 61 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=AB3KcoQgYug"
+  },
+  {
+   "title": "62 серия",
+   "titleFooter": "2 ч 3 мин",
+   "image": "https://i.ytimg.com/vi/Aq1LSQF2puk/mqdefault.jpg",
+   "playerLabel": "Чукур · 62 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Aq1LSQF2puk"
+  },
+  {
+   "title": "63 серия",
+   "titleFooter": "2 ч 1 мин",
+   "image": "https://i.ytimg.com/vi/52qHiOAVJ-8/mqdefault.jpg",
+   "playerLabel": "Чукур · 63 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=52qHiOAVJ-8"
+  },
+  {
+   "title": "64 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/LO1cxnPooco/mqdefault.jpg",
+   "playerLabel": "Чукур · 64 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=LO1cxnPooco"
+  },
+  {
+   "title": "65 серия",
+   "titleFooter": "2 ч",
+   "image": "https://i.ytimg.com/vi/Cz3E3C3A7vE/mqdefault.jpg",
+   "playerLabel": "Чукур · 65 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Cz3E3C3A7vE"
+  },
+  {
+   "title": "66 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/OcdBdKPEUHE/mqdefault.jpg",
+   "playerLabel": "Чукур · 66 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=OcdBdKPEUHE"
+  },
+  {
+   "title": "67 серия",
+   "titleFooter": "2 ч 7 мин",
+   "image": "https://i.ytimg.com/vi/59rpXEqlhQo/mqdefault.jpg",
+   "playerLabel": "Чукур · 67 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=59rpXEqlhQo"
+  },
+  {
+   "title": "68 серия",
+   "titleFooter": "2 ч 1 мин",
+   "image": "https://i.ytimg.com/vi/2dcjL3yKKtk/mqdefault.jpg",
+   "playerLabel": "Чукур · 68 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=2dcjL3yKKtk"
+  },
+  {
+   "title": "69 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/KJmvVXzOzms/mqdefault.jpg",
+   "playerLabel": "Чукур · 69 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=KJmvVXzOzms"
+  },
+  {
+   "title": "70 серия",
+   "titleFooter": "2 ч",
+   "image": "https://i.ytimg.com/vi/QL0LX4QJPfg/mqdefault.jpg",
+   "playerLabel": "Чукур · 70 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=QL0LX4QJPfg"
+  },
+  {
+   "title": "71 серия",
+   "titleFooter": "2 ч 4 мин",
+   "image": "https://i.ytimg.com/vi/kYUzaJL_6WE/mqdefault.jpg",
+   "playerLabel": "Чукур · 71 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=kYUzaJL_6WE"
+  },
+  {
+   "title": "72 серия",
+   "titleFooter": "2 ч 33 мин",
+   "image": "https://i.ytimg.com/vi/hmH8xvR3nlE/mqdefault.jpg",
+   "playerLabel": "Чукур · 72 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=hmH8xvR3nlE"
+  },
+  {
+   "title": "73 серия",
+   "titleFooter": "2 ч 3 мин",
+   "image": "https://i.ytimg.com/vi/dxhWQvpX6zI/mqdefault.jpg",
+   "playerLabel": "Чукур · 73 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=dxhWQvpX6zI"
+  },
+  {
+   "title": "74 серия",
+   "titleFooter": "2 ч",
+   "image": "https://i.ytimg.com/vi/kaL78dvHyzM/mqdefault.jpg",
+   "playerLabel": "Чукур · 74 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=kaL78dvHyzM"
+  },
+  {
+   "title": "75 серия",
+   "titleFooter": "2 ч 6 мин",
+   "image": "https://i.ytimg.com/vi/elzRej9P8Z4/mqdefault.jpg",
+   "playerLabel": "Чукур · 75 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=elzRej9P8Z4"
+  },
+  {
+   "title": "76 серия",
+   "titleFooter": "2 ч 9 мин",
+   "image": "https://i.ytimg.com/vi/qayiz8NpWVc/mqdefault.jpg",
+   "playerLabel": "Чукур · 76 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=qayiz8NpWVc"
+  },
+  {
+   "title": "77 серия",
+   "titleFooter": "2 ч 6 мин",
+   "image": "https://i.ytimg.com/vi/zzlj1Iph7_8/mqdefault.jpg",
+   "playerLabel": "Чукур · 77 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=zzlj1Iph7_8"
+  },
+  {
+   "title": "78 серия",
+   "titleFooter": "1 ч 50 мин",
+   "image": "https://i.ytimg.com/vi/GwRu1VXgOP8/mqdefault.jpg",
+   "playerLabel": "Чукур · 78 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=GwRu1VXgOP8"
+  },
+  {
+   "title": "79 серия",
+   "titleFooter": "2 ч 3 мин",
+   "image": "https://i.ytimg.com/vi/a7F3hCJqH-U/mqdefault.jpg",
+   "playerLabel": "Чукур · 79 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=a7F3hCJqH-U"
+  },
+  {
+   "title": "80 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/oZ_Yze3Uris/mqdefault.jpg",
+   "playerLabel": "Чукур · 80 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=oZ_Yze3Uris"
+  },
+  {
+   "title": "81 серия",
+   "titleFooter": "2 ч 4 мин",
+   "image": "https://i.ytimg.com/vi/Gghc544I2jM/mqdefault.jpg",
+   "playerLabel": "Чукур · 81 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Gghc544I2jM"
+  },
+  {
+   "title": "82 серия",
+   "titleFooter": "1 ч 58 мин",
+   "image": "https://i.ytimg.com/vi/NVmzgDZR0w0/mqdefault.jpg",
+   "playerLabel": "Чукур · 82 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=NVmzgDZR0w0"
+  },
+  {
+   "title": "83 серия",
+   "titleFooter": "2 ч",
+   "image": "https://i.ytimg.com/vi/dlpqUIyorOA/mqdefault.jpg",
+   "playerLabel": "Чукур · 83 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=dlpqUIyorOA"
+  },
+  {
+   "title": "84 серия",
+   "titleFooter": "2 ч",
+   "image": "https://i.ytimg.com/vi/GeBBXxd4zdE/mqdefault.jpg",
+   "playerLabel": "Чукур · 84 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=GeBBXxd4zdE"
+  },
+  {
+   "title": "85 серия",
+   "titleFooter": "2 ч 3 мин",
+   "image": "https://i.ytimg.com/vi/xE08-6PecNc/mqdefault.jpg",
+   "playerLabel": "Чукур · 85 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=xE08-6PecNc"
+  },
+  {
+   "title": "86 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/O3CV7d6moCE/mqdefault.jpg",
+   "playerLabel": "Чукур · 86 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=O3CV7d6moCE"
+  },
+  {
+   "title": "87 серия",
+   "titleFooter": "1 ч 59 мин",
+   "image": "https://i.ytimg.com/vi/bDB4Yo2yH-Q/mqdefault.jpg",
+   "playerLabel": "Чукур · 87 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=bDB4Yo2yH-Q"
+  },
+  {
+   "title": "88 серия",
+   "titleFooter": "1 ч 58 мин",
+   "image": "https://i.ytimg.com/vi/A5SuR1teDqY/mqdefault.jpg",
+   "playerLabel": "Чукур · 88 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=A5SuR1teDqY"
+  },
+  {
+   "title": "89 серия",
+   "titleFooter": "2 ч",
+   "image": "https://i.ytimg.com/vi/6c8Akk7tBT8/mqdefault.jpg",
+   "playerLabel": "Чукур · 89 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=6c8Akk7tBT8"
+  },
+  {
+   "title": "90 серия",
+   "titleFooter": "2 ч 4 мин",
+   "image": "https://i.ytimg.com/vi/jGSvQ9ASKgU/mqdefault.jpg",
+   "playerLabel": "Чукур · 90 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=jGSvQ9ASKgU"
+  },
+  {
+   "title": "91 серия",
+   "titleFooter": "2 ч 3 мин",
+   "image": "https://i.ytimg.com/vi/TNLFuo5N91s/mqdefault.jpg",
+   "playerLabel": "Чукур · 91 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=TNLFuo5N91s"
+  },
+  {
+   "title": "92 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/wlx0YOdeWYM/mqdefault.jpg",
+   "playerLabel": "Чукур · 92 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=wlx0YOdeWYM"
+  },
+  {
+   "title": "93 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/1ifG0FW_7os/mqdefault.jpg",
+   "playerLabel": "Чукур · 93 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=1ifG0FW_7os"
+  },
+  {
+   "title": "94 серия",
+   "titleFooter": "1 ч 57 мин",
+   "image": "https://i.ytimg.com/vi/DYwEu6XvAhI/mqdefault.jpg",
+   "playerLabel": "Чукур · 94 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=DYwEu6XvAhI"
+  },
+  {
+   "title": "95 серия",
+   "titleFooter": "2 ч 5 мин",
+   "image": "https://i.ytimg.com/vi/SWbmvyZDjzM/mqdefault.jpg",
+   "playerLabel": "Чукур · 95 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=SWbmvyZDjzM"
+  },
+  {
+   "title": "96 серия",
+   "titleFooter": "2 ч 6 мин",
+   "image": "https://i.ytimg.com/vi/wjJIq_Jh37s/mqdefault.jpg",
+   "playerLabel": "Чукур · 96 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=wjJIq_Jh37s"
+  },
+  {
+   "title": "97 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/xQH5MVBzTGc/mqdefault.jpg",
+   "playerLabel": "Чукур · 97 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=xQH5MVBzTGc"
+  },
+  {
+   "title": "98 серия",
+   "titleFooter": "2 ч 3 мин",
+   "image": "https://i.ytimg.com/vi/xRLv_w4u43c/mqdefault.jpg",
+   "playerLabel": "Чукур · 98 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=xRLv_w4u43c"
+  },
+  {
+   "title": "99 серия",
+   "titleFooter": "2 ч",
+   "image": "https://i.ytimg.com/vi/T6vlzp3A1WE/mqdefault.jpg",
+   "playerLabel": "Чукур · 99 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=T6vlzp3A1WE"
+  },
+  {
+   "title": "100 серия",
+   "titleFooter": "2 ч 8 мин",
+   "image": "https://i.ytimg.com/vi/nSXxnQRtlqQ/mqdefault.jpg",
+   "playerLabel": "Чукур · 100 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=nSXxnQRtlqQ"
+  },
+  {
+   "title": "101 серия",
+   "titleFooter": "2 ч 6 мин",
+   "image": "https://i.ytimg.com/vi/WID4G1uMCmY/mqdefault.jpg",
+   "playerLabel": "Чукур · 101 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=WID4G1uMCmY"
+  },
+  {
+   "title": "102 серия",
+   "titleFooter": "2 ч 3 мин",
+   "image": "https://i.ytimg.com/vi/a6LHAJFAZRA/mqdefault.jpg",
+   "playerLabel": "Чукур · 102 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=a6LHAJFAZRA"
+  },
+  {
+   "title": "103 серия",
+   "titleFooter": "2 ч 7 мин",
+   "image": "https://i.ytimg.com/vi/NEMDA-vVj04/mqdefault.jpg",
+   "playerLabel": "Чукур · 103 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=NEMDA-vVj04"
+  },
+  {
+   "title": "104 серия",
+   "titleFooter": "2 ч",
+   "image": "https://i.ytimg.com/vi/imL3e6GPzBQ/mqdefault.jpg",
+   "playerLabel": "Чукур · 104 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=imL3e6GPzBQ"
+  },
+  {
+   "title": "105 серия",
+   "titleFooter": "1 ч 57 мин",
+   "image": "https://i.ytimg.com/vi/58yA-A4qKEw/mqdefault.jpg",
+   "playerLabel": "Чукур · 105 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=58yA-A4qKEw"
+  },
+  {
+   "title": "106 серия",
+   "titleFooter": "2 ч 8 мин",
+   "image": "https://i.ytimg.com/vi/9n3raJrKbuU/mqdefault.jpg",
+   "playerLabel": "Чукур · 106 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=9n3raJrKbuU"
+  },
+  {
+   "title": "107 серия",
+   "titleFooter": "2 ч 3 мин",
+   "image": "https://i.ytimg.com/vi/l-DvzhRhRn8/mqdefault.jpg",
+   "playerLabel": "Чукур · 107 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=l-DvzhRhRn8"
+  },
+  {
+   "title": "108 серия",
+   "titleFooter": "2 ч 4 мин",
+   "image": "https://i.ytimg.com/vi/C1Ltnx_Eqhk/mqdefault.jpg",
+   "playerLabel": "Чукур · 108 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=C1Ltnx_Eqhk"
+  },
+  {
+   "title": "109 серия",
+   "titleFooter": "2 ч 4 мин",
+   "image": "https://i.ytimg.com/vi/-QO63eXX5E4/mqdefault.jpg",
+   "playerLabel": "Чукур · 109 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=-QO63eXX5E4"
+  },
+  {
+   "title": "110 серия",
+   "titleFooter": "2 ч 4 мин",
+   "image": "https://i.ytimg.com/vi/bo3Lquita_0/mqdefault.jpg",
+   "playerLabel": "Чукур · 110 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=bo3Lquita_0"
+  },
+  {
+   "title": "111 серия",
+   "titleFooter": "2 ч 8 мин",
+   "image": "https://i.ytimg.com/vi/1iFgrqV0UFM/mqdefault.jpg",
+   "playerLabel": "Чукур · 111 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=1iFgrqV0UFM"
+  },
+  {
+   "title": "112 серия",
+   "titleFooter": "2 ч 5 мин",
+   "image": "https://i.ytimg.com/vi/gvUYIRcthMI/mqdefault.jpg",
+   "playerLabel": "Чукур · 112 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=gvUYIRcthMI"
+  },
+  {
+   "title": "113 серия",
+   "titleFooter": "2 ч 5 мин",
+   "image": "https://i.ytimg.com/vi/21ngp1FlTSM/mqdefault.jpg",
+   "playerLabel": "Чукур · 113 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=21ngp1FlTSM"
+  },
+  {
+   "title": "114 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/afr6nszqRPQ/mqdefault.jpg",
+   "playerLabel": "Чукур · 114 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=afr6nszqRPQ"
+  },
+  {
+   "title": "115 серия",
+   "titleFooter": "2 ч 4 мин",
+   "image": "https://i.ytimg.com/vi/NNlfk6xzyKQ/mqdefault.jpg",
+   "playerLabel": "Чукур · 115 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=NNlfk6xzyKQ"
+  },
+  {
+   "title": "116 серия",
+   "titleFooter": "2 ч 3 мин",
+   "image": "https://i.ytimg.com/vi/U4qdmgTS5_8/mqdefault.jpg",
+   "playerLabel": "Чукур · 116 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=U4qdmgTS5_8"
+  },
+  {
+   "title": "117 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/vg-bZ-Pp6Jk/mqdefault.jpg",
+   "playerLabel": "Чукур · 117 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=vg-bZ-Pp6Jk"
+  },
+  {
+   "title": "118 серия",
+   "titleFooter": "1 ч 56 мин",
+   "image": "https://i.ytimg.com/vi/AZJGw-T4c3w/mqdefault.jpg",
+   "playerLabel": "Чукур · 118 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=AZJGw-T4c3w"
+  },
+  {
+   "title": "119 серия",
+   "titleFooter": "2 ч 7 мин",
+   "image": "https://i.ytimg.com/vi/oL2AH8Ce7d0/mqdefault.jpg",
+   "playerLabel": "Чукур · 119 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=oL2AH8Ce7d0"
+  },
+  {
+   "title": "120 серия",
+   "titleFooter": "2 ч 7 мин",
+   "image": "https://i.ytimg.com/vi/GTfX_MJGbNw/mqdefault.jpg",
+   "playerLabel": "Чукур · 120 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=GTfX_MJGbNw"
+  },
+  {
+   "title": "121 серия",
+   "titleFooter": "1 ч 59 мин",
+   "image": "https://i.ytimg.com/vi/bbVTxgzhUhE/mqdefault.jpg",
+   "playerLabel": "Чукур · 121 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=bbVTxgzhUhE"
+  },
+  {
+   "title": "122 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/KQl9Dl4Wezw/mqdefault.jpg",
+   "playerLabel": "Чукур · 122 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=KQl9Dl4Wezw"
+  },
+  {
+   "title": "123 серия",
+   "titleFooter": "1 ч 57 мин",
+   "image": "https://i.ytimg.com/vi/0NRYre2V17I/mqdefault.jpg",
+   "playerLabel": "Чукур · 123 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=0NRYre2V17I"
+  },
+  {
+   "title": "124 серия",
+   "titleFooter": "1 ч 57 мин",
+   "image": "https://i.ytimg.com/vi/pnFMTUcoSkY/mqdefault.jpg",
+   "playerLabel": "Чукур · 124 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=pnFMTUcoSkY"
+  },
+  {
+   "title": "125 серия",
+   "titleFooter": "1 ч 59 мин",
+   "image": "https://i.ytimg.com/vi/zDX3ZRb_sEY/mqdefault.jpg",
+   "playerLabel": "Чукур · 125 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=zDX3ZRb_sEY"
+  },
+  {
+   "title": "126 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/ZeJ_D6bA9s4/mqdefault.jpg",
+   "playerLabel": "Чукур · 126 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ZeJ_D6bA9s4"
+  },
+  {
+   "title": "127 серия",
+   "titleFooter": "2 ч 33 мин",
+   "image": "https://i.ytimg.com/vi/OI1XKJcC4v8/mqdefault.jpg",
+   "playerLabel": "Чукур · 127 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=OI1XKJcC4v8"
+  },
+  {
+   "title": "128 серия",
+   "titleFooter": "1 ч 59 мин",
+   "image": "https://i.ytimg.com/vi/54D_608c8kU/mqdefault.jpg",
+   "playerLabel": "Чукур · 128 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=54D_608c8kU"
+  },
+  {
+   "title": "129 серия",
+   "titleFooter": "1 ч 59 мин",
+   "image": "https://i.ytimg.com/vi/xw7OmIUl49M/mqdefault.jpg",
+   "playerLabel": "Чукур · 129 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=xw7OmIUl49M"
+  },
+  {
+   "title": "130 серия",
+   "titleFooter": "2 ч 1 мин",
+   "image": "https://i.ytimg.com/vi/h3v1Imtk8mk/mqdefault.jpg",
+   "playerLabel": "Чукур · 130 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=h3v1Imtk8mk"
+  },
+  {
+   "title": "131 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/Ovr1WBFptgM/mqdefault.jpg",
+   "playerLabel": "Чукур · 131 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Ovr1WBFptgM"
+  },
+  {
+   "title": "132 серия",
+   "titleFooter": "1 ч 56 мин",
+   "image": "https://i.ytimg.com/vi/TdCeifOlgbs/mqdefault.jpg",
+   "playerLabel": "Чукур · 132 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=TdCeifOlgbs"
+  },
+  {
+   "title": "133 серия",
+   "titleFooter": "1 ч 58 мин",
+   "image": "https://i.ytimg.com/vi/0L5dZ3ymWc0/mqdefault.jpg",
+   "playerLabel": "Чукур · 133 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=0L5dZ3ymWc0"
+  },
+  {
+   "title": "134 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/NCnnx7c-roE/mqdefault.jpg",
+   "playerLabel": "Чукур · 134 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=NCnnx7c-roE"
+  },
+  {
+   "title": "135 серия",
+   "titleFooter": "2 ч",
+   "image": "https://i.ytimg.com/vi/ndOEEUiu9N0/mqdefault.jpg",
+   "playerLabel": "Чукур · 135 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ndOEEUiu9N0"
+  },
+  {
+   "title": "136 серия",
+   "titleFooter": "2 ч 5 мин",
+   "image": "https://i.ytimg.com/vi/D7Ei_krlCPw/mqdefault.jpg",
+   "playerLabel": "Чукур · 136 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=D7Ei_krlCPw"
+  },
+  {
+   "title": "137 серия",
+   "titleFooter": "1 ч 58 мин",
+   "image": "https://i.ytimg.com/vi/_isQvoZxtc0/mqdefault.jpg",
+   "playerLabel": "Чукур · 137 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=_isQvoZxtc0"
+  },
+  {
+   "title": "138 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/3rsUlN8WebM/mqdefault.jpg",
+   "playerLabel": "Чукур · 138 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=3rsUlN8WebM"
+  },
+  {
+   "title": "139 серия",
+   "titleFooter": "1 ч 59 мин",
+   "image": "https://i.ytimg.com/vi/mXrh74BYKgU/mqdefault.jpg",
+   "playerLabel": "Чукур · 139 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=mXrh74BYKgU"
+  },
+  {
+   "title": "140 серия",
+   "titleFooter": "1 ч 58 мин",
+   "image": "https://i.ytimg.com/vi/3fVf-2HPtnc/mqdefault.jpg",
+   "playerLabel": "Чукур · 140 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=3fVf-2HPtnc"
+  },
+  {
+   "title": "141 серия",
+   "titleFooter": "1 ч 57 мин",
+   "image": "https://i.ytimg.com/vi/A-AWKDP4kBE/mqdefault.jpg",
+   "playerLabel": "Чукур · 141 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=A-AWKDP4kBE"
+  }
+ ]
+}

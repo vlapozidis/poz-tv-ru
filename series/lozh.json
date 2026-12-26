@@ -1,0 +1,209 @@
+{
+ "type": "list",
+ "headline": "Моя сладкая ложь",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "2 ч 3 мин",
+   "image": "https://i.ytimg.com/vi/obgt-RBU-fE/mqdefault.jpg",
+   "playerLabel": "Моя сладкая ложь · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=obgt-RBU-fE"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "2 ч 14 мин",
+   "image": "https://i.ytimg.com/vi/jzNQa9OJFtk/mqdefault.jpg",
+   "playerLabel": "Моя сладкая ложь · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=jzNQa9OJFtk"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "2 ч 8 мин",
+   "image": "https://i.ytimg.com/vi/ANgbj1dhDBw/mqdefault.jpg",
+   "playerLabel": "Моя сладкая ложь · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ANgbj1dhDBw"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "2 ч 13 мин",
+   "image": "https://i.ytimg.com/vi/k0emthiR4oM/mqdefault.jpg",
+   "playerLabel": "Моя сладкая ложь · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=k0emthiR4oM"
+  },
+  {
+   "title": "5 серия",
+   "titleFooter": "2 ч 3 мин",
+   "image": "https://i.ytimg.com/vi/wjUoxVvSz4w/mqdefault.jpg",
+   "playerLabel": "Моя сладкая ложь · 5 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=wjUoxVvSz4w"
+  },
+  {
+   "title": "6 серия",
+   "titleFooter": "2 ч 11 мин",
+   "image": "https://i.ytimg.com/vi/3qmipJWgVFU/mqdefault.jpg",
+   "playerLabel": "Моя сладкая ложь · 6 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=3qmipJWgVFU"
+  },
+  {
+   "title": "7 серия",
+   "titleFooter": "2 ч 13 мин",
+   "image": "https://i.ytimg.com/vi/z5FrOUy1OjU/mqdefault.jpg",
+   "playerLabel": "Моя сладкая ложь · 7 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=z5FrOUy1OjU"
+  },
+  {
+   "title": "8 серия",
+   "titleFooter": "2 ч 9 мин",
+   "image": "https://i.ytimg.com/vi/rqIzKaLqJsI/mqdefault.jpg",
+   "playerLabel": "Моя сладкая ложь · 8 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=rqIzKaLqJsI"
+  },
+  {
+   "title": "9 серия",
+   "titleFooter": "2 ч 5 мин",
+   "image": "https://i.ytimg.com/vi/1WgubRA1Iu8/mqdefault.jpg",
+   "playerLabel": "Моя сладкая ложь · 9 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=1WgubRA1Iu8"
+  },
+  {
+   "title": "10 серия",
+   "titleFooter": "2 ч 14 мин",
+   "image": "https://i.ytimg.com/vi/1lZFWjHeb5Q/mqdefault.jpg",
+   "playerLabel": "Моя сладкая ложь · 10 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=1lZFWjHeb5Q"
+  },
+  {
+   "title": "11 серия",
+   "titleFooter": "2 ч 17 мин",
+   "image": "https://i.ytimg.com/vi/AjOp6Nna2GU/mqdefault.jpg",
+   "playerLabel": "Моя сладкая ложь · 11 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=AjOp6Nna2GU"
+  },
+  {
+   "title": "12 серия",
+   "titleFooter": "2 ч 24 мин",
+   "image": "https://i.ytimg.com/vi/9FOOZjScjeI/mqdefault.jpg",
+   "playerLabel": "Моя сладкая ложь · 12 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=9FOOZjScjeI"
+  },
+  {
+   "title": "13 серия",
+   "titleFooter": "2 ч 24 мин",
+   "image": "https://i.ytimg.com/vi/vTK_Yb8pkGA/mqdefault.jpg",
+   "playerLabel": "Моя сладкая ложь · 13 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=vTK_Yb8pkGA"
+  },
+  {
+   "title": "14 серия",
+   "titleFooter": "2 ч 38 мин",
+   "image": "https://i.ytimg.com/vi/K6hdlIv38Ak/mqdefault.jpg",
+   "playerLabel": "Моя сладкая ложь · 14 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=K6hdlIv38Ak"
+  },
+  {
+   "title": "15 серия",
+   "titleFooter": "2 ч 33 мин",
+   "image": "https://i.ytimg.com/vi/MEpXHiqOx7k/mqdefault.jpg",
+   "playerLabel": "Моя сладкая ложь · 15 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=MEpXHiqOx7k"
+  },
+  {
+   "title": "16 серия",
+   "titleFooter": "2 ч 19 мин",
+   "image": "https://i.ytimg.com/vi/kaaTgaRZ20c/mqdefault.jpg",
+   "playerLabel": "Моя сладкая ложь · 16 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=kaaTgaRZ20c"
+  },
+  {
+   "title": "17 серия",
+   "titleFooter": "2 ч 24 мин",
+   "image": "https://i.ytimg.com/vi/KYwZ9DPjM9M/mqdefault.jpg",
+   "playerLabel": "Моя сладкая ложь · 17 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=KYwZ9DPjM9M"
+  },
+  {
+   "title": "18 серия",
+   "titleFooter": "2 ч 12 мин",
+   "image": "https://i.ytimg.com/vi/5_sdtyZydz8/mqdefault.jpg",
+   "playerLabel": "Моя сладкая ложь · 18 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=5_sdtyZydz8"
+  },
+  {
+   "title": "19 серия",
+   "titleFooter": "2 ч 22 мин",
+   "image": "https://i.ytimg.com/vi/kLyMHYrnX5Y/mqdefault.jpg",
+   "playerLabel": "Моя сладкая ложь · 19 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=kLyMHYrnX5Y"
+  },
+  {
+   "title": "20 серия",
+   "titleFooter": "2 ч 27 мин",
+   "image": "https://i.ytimg.com/vi/eRAvrISK940/mqdefault.jpg",
+   "playerLabel": "Моя сладкая ложь · 20 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=eRAvrISK940"
+  },
+  {
+   "title": "21 серия",
+   "titleFooter": "2 ч 28 мин",
+   "image": "https://i.ytimg.com/vi/7ETPokOuBpQ/mqdefault.jpg",
+   "playerLabel": "Моя сладкая ложь · 21 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=7ETPokOuBpQ"
+  },
+  {
+   "title": "22 серия",
+   "titleFooter": "2 ч 31 мин",
+   "image": "https://i.ytimg.com/vi/pgkrzhAznAg/mqdefault.jpg",
+   "playerLabel": "Моя сладкая ложь · 22 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=pgkrzhAznAg"
+  },
+  {
+   "title": "23 серия",
+   "titleFooter": "2 ч 22 мин",
+   "image": "https://i.ytimg.com/vi/rV4DtgppFso/mqdefault.jpg",
+   "playerLabel": "Моя сладкая ложь · 23 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=rV4DtgppFso"
+  },
+  {
+   "title": "24 серия",
+   "titleFooter": "2 ч 18 мин",
+   "image": "https://i.ytimg.com/vi/fD6wcEeoyhQ/mqdefault.jpg",
+   "playerLabel": "Моя сладкая ложь · 24 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=fD6wcEeoyhQ"
+  },
+  {
+   "title": "25 серия",
+   "titleFooter": "2 ч 24 мин",
+   "image": "https://i.ytimg.com/vi/WZlRG2kV_nk/mqdefault.jpg",
+   "playerLabel": "Моя сладкая ложь · 25 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=WZlRG2kV_nk"
+  },
+  {
+   "title": "26 серия",
+   "titleFooter": "2 ч 23 мин",
+   "image": "https://i.ytimg.com/vi/ULRvU5m4IYw/mqdefault.jpg",
+   "playerLabel": "Моя сладкая ложь · 26 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ULRvU5m4IYw"
+  },
+  {
+   "title": "27 серия",
+   "titleFooter": "2 ч 19 мин",
+   "image": "https://i.ytimg.com/vi/FyYuahKBD6g/mqdefault.jpg",
+   "playerLabel": "Моя сладкая ложь · 27 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=FyYuahKBD6g"
+  },
+  {
+   "title": "28 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/3cvsNyLC28U/mqdefault.jpg",
+   "playerLabel": "Моя сладкая ложь · 28 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=3cvsNyLC28U"
+  }
+ ]
+}

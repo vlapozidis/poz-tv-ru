@@ -1,0 +1,363 @@
+{
+ "type": "list",
+ "headline": "Любовь против судьбы",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "1 ч 46 мин",
+   "image": "https://i.ytimg.com/vi/XriVrcItvdk/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=XriVrcItvdk"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "1 ч 50 мин",
+   "image": "https://i.ytimg.com/vi/nPQrcwRY_Cs/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=nPQrcwRY_Cs"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "1 ч 54 мин",
+   "image": "https://i.ytimg.com/vi/EuKWCn31cIA/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=EuKWCn31cIA"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/r4eqmntNpA4/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=r4eqmntNpA4"
+  },
+  {
+   "title": "5 серия",
+   "titleFooter": "2 ч 16 мин",
+   "image": "https://i.ytimg.com/vi/iwBL--7p--Q/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 5 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=iwBL--7p--Q"
+  },
+  {
+   "title": "6 серия",
+   "titleFooter": "2 ч 4 мин",
+   "image": "https://i.ytimg.com/vi/5QeSN78Odpw/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 6 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=5QeSN78Odpw"
+  },
+  {
+   "title": "7 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/tUtm5rPyZ4s/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 7 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=tUtm5rPyZ4s"
+  },
+  {
+   "title": "8 серия",
+   "titleFooter": "1 ч 58 мин",
+   "image": "https://i.ytimg.com/vi/ZLfLpJ8ZSXQ/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 8 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ZLfLpJ8ZSXQ"
+  },
+  {
+   "title": "9 серия",
+   "titleFooter": "1 ч 55 мин",
+   "image": "https://i.ytimg.com/vi/qzHnKr57Yp0/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 9 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=qzHnKr57Yp0"
+  },
+  {
+   "title": "10 серия",
+   "titleFooter": "2 ч 7 мин",
+   "image": "https://i.ytimg.com/vi/xHL4bek9Sr4/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 10 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=xHL4bek9Sr4"
+  },
+  {
+   "title": "11 серия",
+   "titleFooter": "1 ч 59 мин",
+   "image": "https://i.ytimg.com/vi/kxtcq4-abXc/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 11 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=kxtcq4-abXc"
+  },
+  {
+   "title": "12 серия",
+   "titleFooter": "2 ч 1 мин",
+   "image": "https://i.ytimg.com/vi/yzVrQLIg0xQ/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 12 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=yzVrQLIg0xQ"
+  },
+  {
+   "title": "13 серия",
+   "titleFooter": "1 ч 59 мин",
+   "image": "https://i.ytimg.com/vi/ZXlKzXYAMdM/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 13 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ZXlKzXYAMdM"
+  },
+  {
+   "title": "14 серия",
+   "titleFooter": "2 ч",
+   "image": "https://i.ytimg.com/vi/WHwoIAOkTg4/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 14 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=WHwoIAOkTg4"
+  },
+  {
+   "title": "15 серия",
+   "titleFooter": "1 ч 56 мин",
+   "image": "https://i.ytimg.com/vi/0akTG9Y8r-g/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 15 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=0akTG9Y8r-g"
+  },
+  {
+   "title": "16 серия",
+   "titleFooter": "2 ч 5 мин",
+   "image": "https://i.ytimg.com/vi/Bjz6nDjM4gU/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 16 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Bjz6nDjM4gU"
+  },
+  {
+   "title": "17 серия",
+   "titleFooter": "1 ч 55 мин",
+   "image": "https://i.ytimg.com/vi/KPUxogceIXM/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 17 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=KPUxogceIXM"
+  },
+  {
+   "title": "18 серия",
+   "titleFooter": "2 ч 1 мин",
+   "image": "https://i.ytimg.com/vi/n5GMFb9_sQQ/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 18 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=n5GMFb9_sQQ"
+  },
+  {
+   "title": "19 серия",
+   "titleFooter": "2 ч 8 мин",
+   "image": "https://i.ytimg.com/vi/ATpseqtdKZA/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 19 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ATpseqtdKZA"
+  },
+  {
+   "title": "20 серия",
+   "titleFooter": "2 ч 3 мин",
+   "image": "https://i.ytimg.com/vi/_dWOIBtB05Y/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 20 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=_dWOIBtB05Y"
+  },
+  {
+   "title": "21 серия",
+   "titleFooter": "1 ч 57 мин",
+   "image": "https://i.ytimg.com/vi/qh7qp_SGGcE/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 21 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=qh7qp_SGGcE"
+  },
+  {
+   "title": "22 серия",
+   "titleFooter": "2 ч",
+   "image": "https://i.ytimg.com/vi/rfkrOiXe5ck/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 22 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=rfkrOiXe5ck"
+  },
+  {
+   "title": "23 серия",
+   "titleFooter": "2 ч 3 мин",
+   "image": "https://i.ytimg.com/vi/PhoEcSiNzbc/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 23 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=PhoEcSiNzbc"
+  },
+  {
+   "title": "24 серия",
+   "titleFooter": "2 ч 5 мин",
+   "image": "https://i.ytimg.com/vi/Ox_cRA7tnWs/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 24 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Ox_cRA7tnWs"
+  },
+  {
+   "title": "25 серия",
+   "titleFooter": "2 ч 7 мин",
+   "image": "https://i.ytimg.com/vi/onVvrsIfeeI/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 25 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=onVvrsIfeeI"
+  },
+  {
+   "title": "26 серия",
+   "titleFooter": "2 ч 15 мин",
+   "image": "https://i.ytimg.com/vi/csyUU2EUC48/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 26 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=csyUU2EUC48"
+  },
+  {
+   "title": "27 серия",
+   "titleFooter": "1 ч 55 мин",
+   "image": "https://i.ytimg.com/vi/BJ8uf5iCRz0/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 27 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=BJ8uf5iCRz0"
+  },
+  {
+   "title": "28 серия",
+   "titleFooter": "2 ч 16 мин",
+   "image": "https://i.ytimg.com/vi/0SOQQvdIvJA/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 28 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=0SOQQvdIvJA"
+  },
+  {
+   "title": "29 серия",
+   "titleFooter": "2 ч 20 мин",
+   "image": "https://i.ytimg.com/vi/lmu8zruC5KU/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 29 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=lmu8zruC5KU"
+  },
+  {
+   "title": "30 серия",
+   "titleFooter": "2 ч 18 мин",
+   "image": "https://i.ytimg.com/vi/ru6kKn9gPQU/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 30 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ru6kKn9gPQU"
+  },
+  {
+   "title": "31 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/PB5vo19Jc80/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 31 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=PB5vo19Jc80"
+  },
+  {
+   "title": "32 серия",
+   "titleFooter": "2 ч 24 мин",
+   "image": "https://i.ytimg.com/vi/Phbxl8UfysY/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 32 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Phbxl8UfysY"
+  },
+  {
+   "title": "33 серия",
+   "titleFooter": "2 ч 14 мин",
+   "image": "https://i.ytimg.com/vi/FqYYIgw_kMo/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 33 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=FqYYIgw_kMo"
+  },
+  {
+   "title": "34 серия",
+   "titleFooter": "2 ч 4 мин",
+   "image": "https://i.ytimg.com/vi/YoRTyXYKXFI/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 34 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=YoRTyXYKXFI"
+  },
+  {
+   "title": "35 серия",
+   "titleFooter": "2 ч 4 мин",
+   "image": "https://i.ytimg.com/vi/dyEWkeTAmuM/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 35 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=dyEWkeTAmuM"
+  },
+  {
+   "title": "36 серия",
+   "titleFooter": "2 ч 9 мин",
+   "image": "https://i.ytimg.com/vi/7lh_nvJEWJY/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 36 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=7lh_nvJEWJY"
+  },
+  {
+   "title": "37 серия",
+   "titleFooter": "1 ч 55 мин",
+   "image": "https://i.ytimg.com/vi/yFq7cl8Ygzg/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 37 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=yFq7cl8Ygzg"
+  },
+  {
+   "title": "38 серия",
+   "titleFooter": "1 ч 56 мин",
+   "image": "https://i.ytimg.com/vi/RVDbVFmoUsM/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 38 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=RVDbVFmoUsM"
+  },
+  {
+   "title": "39 серия",
+   "titleFooter": "1 ч 58 мин",
+   "image": "https://i.ytimg.com/vi/uVU7lLYHj10/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 39 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=uVU7lLYHj10"
+  },
+  {
+   "title": "40 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/zU4thUVrMd8/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 40 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=zU4thUVrMd8"
+  },
+  {
+   "title": "41 серия",
+   "titleFooter": "1 ч 56 мин",
+   "image": "https://i.ytimg.com/vi/wdE37pqfBkM/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 41 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=wdE37pqfBkM"
+  },
+  {
+   "title": "42 серия",
+   "titleFooter": "2 ч 20 мин",
+   "image": "https://i.ytimg.com/vi/-yZohqD84kM/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 42 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=-yZohqD84kM"
+  },
+  {
+   "title": "43 серия",
+   "titleFooter": "2 ч 10 мин",
+   "image": "https://i.ytimg.com/vi/EoB1wUXZoVE/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 43 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=EoB1wUXZoVE"
+  },
+  {
+   "title": "44 серия",
+   "titleFooter": "2 ч 17 мин",
+   "image": "https://i.ytimg.com/vi/ab9CTX4LrCw/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 44 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ab9CTX4LrCw"
+  },
+  {
+   "title": "45 серия",
+   "titleFooter": "2 ч 24 мин",
+   "image": "https://i.ytimg.com/vi/Y_DBWE5CNuI/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 45 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Y_DBWE5CNuI"
+  },
+  {
+   "title": "46 серия",
+   "titleFooter": "1 ч 57 мин",
+   "image": "https://i.ytimg.com/vi/nCJt-Wpohjo/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 46 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=nCJt-Wpohjo"
+  },
+  {
+   "title": "47 серия",
+   "titleFooter": "2 ч 7 мин",
+   "image": "https://i.ytimg.com/vi/SGYX0SZrc3U/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 47 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=SGYX0SZrc3U"
+  },
+  {
+   "title": "48 серия",
+   "titleFooter": "2 ч 11 мин",
+   "image": "https://i.ytimg.com/vi/92HrfjQkmeE/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 48 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=92HrfjQkmeE"
+  },
+  {
+   "title": "49 серия",
+   "titleFooter": "1 ч 57 мин",
+   "image": "https://i.ytimg.com/vi/LUr-WBIiUPo/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 49 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=LUr-WBIiUPo"
+  },
+  {
+   "title": "50 серия",
+   "titleFooter": "1 ч 53 мин",
+   "image": "https://i.ytimg.com/vi/BGyI7tSjV8c/mqdefault.jpg",
+   "playerLabel": "Любовь против судьбы · 50 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=BGyI7tSjV8c"
+  }
+ ]
+}

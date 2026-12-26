@@ -1,0 +1,83 @@
+{
+ "type": "list",
+ "headline": "Сон",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "2 ч 22 мин",
+   "image": "https://i.ytimg.com/vi/2EGd18GtDis/mqdefault.jpg",
+   "playerLabel": "Сон · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=2EGd18GtDis"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "2 ч 12 мин",
+   "image": "https://i.ytimg.com/vi/Cjl0_gmt3cI/mqdefault.jpg",
+   "playerLabel": "Сон · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Cjl0_gmt3cI"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "2 ч 11 мин",
+   "image": "https://i.ytimg.com/vi/HY-m3-RrklA/mqdefault.jpg",
+   "playerLabel": "Сон · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=HY-m3-RrklA"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "2 ч 6 мин",
+   "image": "https://i.ytimg.com/vi/FLLuvZYoI50/mqdefault.jpg",
+   "playerLabel": "Сон · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=FLLuvZYoI50"
+  },
+  {
+   "title": "5 серия",
+   "titleFooter": "2 ч 6 мин",
+   "image": "https://i.ytimg.com/vi/GzXfcGlL3kg/mqdefault.jpg",
+   "playerLabel": "Сон · 5 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=GzXfcGlL3kg"
+  },
+  {
+   "title": "6 серия",
+   "titleFooter": "2 ч 5 мин",
+   "image": "https://i.ytimg.com/vi/6fjHSqVLZG0/mqdefault.jpg",
+   "playerLabel": "Сон · 6 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=6fjHSqVLZG0"
+  },
+  {
+   "title": "7 серия",
+   "titleFooter": "2 ч 6 мин",
+   "image": "https://i.ytimg.com/vi/55yZENCQxhY/mqdefault.jpg",
+   "playerLabel": "Сон · 7 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=55yZENCQxhY"
+  },
+  {
+   "title": "8 серия",
+   "titleFooter": "2 ч 3 мин",
+   "image": "https://i.ytimg.com/vi/djaSocLtD3A/mqdefault.jpg",
+   "playerLabel": "Сон · 8 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=djaSocLtD3A"
+  },
+  {
+   "title": "9 серия",
+   "titleFooter": "2 ч 5 мин",
+   "image": "https://i.ytimg.com/vi/c1rJfIClHDw/mqdefault.jpg",
+   "playerLabel": "Сон · 9 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=c1rJfIClHDw"
+  },
+  {
+   "title": "10 серия",
+   "titleFooter": "2 ч 3 мин",
+   "image": "https://i.ytimg.com/vi/WxqN0Ez6tpA/mqdefault.jpg",
+   "playerLabel": "Сон · 10 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=WxqN0Ez6tpA"
+  }
+ ]
+}

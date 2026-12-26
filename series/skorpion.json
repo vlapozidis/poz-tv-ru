@@ -1,0 +1,20 @@
+{
+ "type": "list",
+ "headline": "Скорпион",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "Все серии",
+   "titleFooter": "62 ч 4 мин",
+   "image": "https://i.ytimg.com/vi/aH0utJH2gso/mqdefault.jpg",
+   "playerLabel": "Скорпион · 1 часть",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=aH0utJH2gso"
+  }
+ ]
+}

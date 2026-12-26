@@ -1,0 +1,97 @@
+{
+ "type": "list",
+ "headline": "Полярная звезда",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "2 ч 19 мин",
+   "image": "https://i.ytimg.com/vi/H7Gylbsmf2o/mqdefault.jpg",
+   "playerLabel": "Полярная звезда · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=H7Gylbsmf2o"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "2 ч",
+   "image": "https://i.ytimg.com/vi/z466kE-I-cQ/mqdefault.jpg",
+   "playerLabel": "Полярная звезда · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=z466kE-I-cQ"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "2 ч 8 мин",
+   "image": "https://i.ytimg.com/vi/9RtOpGHcGOM/mqdefault.jpg",
+   "playerLabel": "Полярная звезда · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=9RtOpGHcGOM"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "2 ч 10 мин",
+   "image": "https://i.ytimg.com/vi/hKUW4xa9_oc/mqdefault.jpg",
+   "playerLabel": "Полярная звезда · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=hKUW4xa9_oc"
+  },
+  {
+   "title": "5 серия",
+   "titleFooter": "2 ч 6 мин",
+   "image": "https://i.ytimg.com/vi/Bx3RMmShzG8/mqdefault.jpg",
+   "playerLabel": "Полярная звезда · 5 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Bx3RMmShzG8"
+  },
+  {
+   "title": "6 серия",
+   "titleFooter": "1 ч 27 мин",
+   "image": "https://i.ytimg.com/vi/gYEycmZjoeU/mqdefault.jpg",
+   "playerLabel": "Полярная звезда · 6 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=gYEycmZjoeU"
+  },
+  {
+   "title": "7 серия",
+   "titleFooter": "2 ч 11 мин",
+   "image": "https://i.ytimg.com/vi/697f6bm4KkM/mqdefault.jpg",
+   "playerLabel": "Полярная звезда · 7 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=697f6bm4KkM"
+  },
+  {
+   "title": "8 серия",
+   "titleFooter": "2 ч 17 мин",
+   "image": "https://i.ytimg.com/vi/-1gYEaZwAa4/mqdefault.jpg",
+   "playerLabel": "Полярная звезда · 8 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=-1gYEaZwAa4"
+  },
+  {
+   "title": "9 серия",
+   "titleFooter": "2 ч 42 мин",
+   "image": "https://i.ytimg.com/vi/QeSC7WnbSW4/mqdefault.jpg",
+   "playerLabel": "Полярная звезда · 9 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=QeSC7WnbSW4"
+  },
+  {
+   "title": "10 серия",
+   "titleFooter": "2 ч 11 мин",
+   "image": "https://i.ytimg.com/vi/dkwDZAiZhO0/mqdefault.jpg",
+   "playerLabel": "Полярная звезда · 10 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=dkwDZAiZhO0"
+  },
+  {
+   "title": "11 серия",
+   "titleFooter": "2 ч 19 мин",
+   "image": "https://i.ytimg.com/vi/LpxSlp0LL4s/mqdefault.jpg",
+   "playerLabel": "Полярная звезда · 11 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=LpxSlp0LL4s"
+  },
+  {
+   "title": "12 серия",
+   "titleFooter": "2 ч 1 мин",
+   "image": "https://i.ytimg.com/vi/0ouXco1zNu4/mqdefault.jpg",
+   "playerLabel": "Полярная звезда · 12 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=0ouXco1zNu4"
+  }
+ ]
+}

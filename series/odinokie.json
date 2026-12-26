@@ -1,0 +1,48 @@
+{
+ "type": "list",
+ "headline": "Одинокие сердца",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "1 ч 41 мин",
+   "image": "https://i.ytimg.com/vi/Lq2iiEYfLnw/mqdefault.jpg",
+   "playerLabel": "Одинокие сердца · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Lq2iiEYfLnw"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "1 ч 45 мин",
+   "image": "https://i.ytimg.com/vi/pNfKRcEHrK8/mqdefault.jpg",
+   "playerLabel": "Одинокие сердца · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=pNfKRcEHrK8"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "1 ч 31 мин",
+   "image": "https://i.ytimg.com/vi/ylR5V9Yt51c/mqdefault.jpg",
+   "playerLabel": "Одинокие сердца · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ylR5V9Yt51c"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "1 ч 37 мин",
+   "image": "https://i.ytimg.com/vi/uMGUsh6OQyI/mqdefault.jpg",
+   "playerLabel": "Одинокие сердца · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=uMGUsh6OQyI"
+  },
+  {
+   "title": "5 серия",
+   "titleFooter": "1 ч 33 мин",
+   "image": "https://i.ytimg.com/vi/w3WLmxqCBDk/mqdefault.jpg",
+   "playerLabel": "Одинокие сердца · 5 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=w3WLmxqCBDk"
+  }
+ ]
+}

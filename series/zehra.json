@@ -1,0 +1,62 @@
+{
+ "type": "list",
+ "headline": "Её имя Зехра",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "1 ч 59 мин",
+   "image": "https://i.ytimg.com/vi/J7sOTO-4MtM/mqdefault.jpg",
+   "playerLabel": "Её имя Зехра · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=J7sOTO-4MtM"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "2 ч 4 мин",
+   "image": "https://i.ytimg.com/vi/fnb2JafRLrQ/mqdefault.jpg",
+   "playerLabel": "Её имя Зехра · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=fnb2JafRLrQ"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "2 ч 1 мин",
+   "image": "https://i.ytimg.com/vi/hYCbC7lgsCY/mqdefault.jpg",
+   "playerLabel": "Её имя Зехра · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=hYCbC7lgsCY"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "2 ч 6 мин",
+   "image": "https://i.ytimg.com/vi/2wMohc4Xta4/mqdefault.jpg",
+   "playerLabel": "Её имя Зехра · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=2wMohc4Xta4"
+  },
+  {
+   "title": "5 серия",
+   "titleFooter": "2 ч 3 мин",
+   "image": "https://i.ytimg.com/vi/v15OAnxCJo8/mqdefault.jpg",
+   "playerLabel": "Её имя Зехра · 5 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=v15OAnxCJo8"
+  },
+  {
+   "title": "6 серия",
+   "titleFooter": "2 ч 9 мин",
+   "image": "https://i.ytimg.com/vi/jEoeHoOmhZA/mqdefault.jpg",
+   "playerLabel": "Её имя Зехра · 6 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=jEoeHoOmhZA"
+  },
+  {
+   "title": "7 серия",
+   "titleFooter": "2 ч 4 мин",
+   "image": "https://i.ytimg.com/vi/4RJHMIyYHDk/mqdefault.jpg",
+   "playerLabel": "Её имя Зехра · 7 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=4RJHMIyYHDk"
+  }
+ ]
+}

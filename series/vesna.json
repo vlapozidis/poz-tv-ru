@@ -1,0 +1,153 @@
+{
+ "type": "list",
+ "headline": "Весной прошлого года",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "1 ч 29 мин",
+   "image": "https://i.ytimg.com/vi/BhYdHTfyvz8/mqdefault.jpg",
+   "playerLabel": "Весной прошлого года · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=BhYdHTfyvz8"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "1 ч 11 мин",
+   "image": "https://i.ytimg.com/vi/HTObo00_qTw/mqdefault.jpg",
+   "playerLabel": "Весной прошлого года · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=HTObo00_qTw"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "51 мин",
+   "image": "https://i.ytimg.com/vi/362fmE8xeTs/mqdefault.jpg",
+   "playerLabel": "Весной прошлого года · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=362fmE8xeTs"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "52 мин",
+   "image": "https://i.ytimg.com/vi/X2pokt2W6OU/mqdefault.jpg",
+   "playerLabel": "Весной прошлого года · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=X2pokt2W6OU"
+  },
+  {
+   "title": "5 серия",
+   "titleFooter": "1 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/owAtlRVZW8I/mqdefault.jpg",
+   "playerLabel": "Весной прошлого года · 5 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=owAtlRVZW8I"
+  },
+  {
+   "title": "6 серия",
+   "titleFooter": "1 ч 20 мин",
+   "image": "https://i.ytimg.com/vi/whbpfgOSySE/mqdefault.jpg",
+   "playerLabel": "Весной прошлого года · 6 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=whbpfgOSySE"
+  },
+  {
+   "title": "7 серия",
+   "titleFooter": "1 ч 12 мин",
+   "image": "https://i.ytimg.com/vi/GA1dfi9vbvo/mqdefault.jpg",
+   "playerLabel": "Весной прошлого года · 7 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=GA1dfi9vbvo"
+  },
+  {
+   "title": "8 серия",
+   "titleFooter": "1 ч 5 мин",
+   "image": "https://i.ytimg.com/vi/ES37B2CODls/mqdefault.jpg",
+   "playerLabel": "Весной прошлого года · 8 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ES37B2CODls"
+  },
+  {
+   "title": "9 серия",
+   "titleFooter": "1 ч 11 мин",
+   "image": "https://i.ytimg.com/vi/IEyqBG0mWjY/mqdefault.jpg",
+   "playerLabel": "Весной прошлого года · 9 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=IEyqBG0mWjY"
+  },
+  {
+   "title": "10 серия",
+   "titleFooter": "1 ч 16 мин",
+   "image": "https://i.ytimg.com/vi/UBAXiETO7Z4/mqdefault.jpg",
+   "playerLabel": "Весной прошлого года · 10 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=UBAXiETO7Z4"
+  },
+  {
+   "title": "11 серия",
+   "titleFooter": "1 ч 10 мин",
+   "image": "https://i.ytimg.com/vi/S7UnMEk5fow/mqdefault.jpg",
+   "playerLabel": "Весной прошлого года · 11 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=S7UnMEk5fow"
+  },
+  {
+   "title": "12 серия",
+   "titleFooter": "1 ч 19 мин",
+   "image": "https://i.ytimg.com/vi/UFoAOV68YgA/mqdefault.jpg",
+   "playerLabel": "Весной прошлого года · 12 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=UFoAOV68YgA"
+  },
+  {
+   "title": "13 серия",
+   "titleFooter": "1 ч 17 мин",
+   "image": "https://i.ytimg.com/vi/1P6AfQ_uO6w/mqdefault.jpg",
+   "playerLabel": "Весной прошлого года · 13 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=1P6AfQ_uO6w"
+  },
+  {
+   "title": "14 серия",
+   "titleFooter": "1 ч 11 мин",
+   "image": "https://i.ytimg.com/vi/Rs-MJQQzv_Y/mqdefault.jpg",
+   "playerLabel": "Весной прошлого года · 14 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Rs-MJQQzv_Y"
+  },
+  {
+   "title": "15 серия",
+   "titleFooter": "1 ч 16 мин",
+   "image": "https://i.ytimg.com/vi/fdguP36u49U/mqdefault.jpg",
+   "playerLabel": "Весной прошлого года · 15 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=fdguP36u49U"
+  },
+  {
+   "title": "16 серия",
+   "titleFooter": "1 ч 8 мин",
+   "image": "https://i.ytimg.com/vi/ezbmCFrhIeY/mqdefault.jpg",
+   "playerLabel": "Весной прошлого года · 16 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ezbmCFrhIeY"
+  },
+  {
+   "title": "17 серия",
+   "titleFooter": "1 ч 19 мин",
+   "image": "https://i.ytimg.com/vi/qGUedxTeRuc/mqdefault.jpg",
+   "playerLabel": "Весной прошлого года · 17 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=qGUedxTeRuc"
+  },
+  {
+   "title": "18 серия",
+   "titleFooter": "1 ч 13 мин",
+   "image": "https://i.ytimg.com/vi/rAHO-wu-jwU/mqdefault.jpg",
+   "playerLabel": "Весной прошлого года · 18 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=rAHO-wu-jwU"
+  },
+  {
+   "title": "19 серия",
+   "titleFooter": "1 ч 25 мин",
+   "image": "https://i.ytimg.com/vi/U_VmsnucpTo/mqdefault.jpg",
+   "playerLabel": "Весной прошлого года · 19 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=U_VmsnucpTo"
+  },
+  {
+   "title": "20 серия",
+   "titleFooter": "1 ч 20 мин",
+   "image": "https://i.ytimg.com/vi/AYahtNANVkQ/mqdefault.jpg",
+   "playerLabel": "Весной прошлого года · 20 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=AYahtNANVkQ"
+  }
+ ]
+}

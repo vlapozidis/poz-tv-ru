@@ -1,0 +1,139 @@
+{
+ "type": "list",
+ "headline": "Ферхат и Ширин",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "41 мин",
+   "image": "https://i.ytimg.com/vi/cXfK5WAypuM/mqdefault.jpg",
+   "playerLabel": "Ферхат и Ширин · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=cXfK5WAypuM"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "42 мин",
+   "image": "https://i.ytimg.com/vi/AkUMWqkDpXY/mqdefault.jpg",
+   "playerLabel": "Ферхат и Ширин · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=AkUMWqkDpXY"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "45 мин",
+   "image": "https://i.ytimg.com/vi/olaABBDcZAA/mqdefault.jpg",
+   "playerLabel": "Ферхат и Ширин · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=olaABBDcZAA"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "42 мин",
+   "image": "https://i.ytimg.com/vi/975Vgq_fA5o/mqdefault.jpg",
+   "playerLabel": "Ферхат и Ширин · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=975Vgq_fA5o"
+  },
+  {
+   "title": "5 серия",
+   "titleFooter": "42 мин",
+   "image": "https://i.ytimg.com/vi/hl0C7fGkEzo/mqdefault.jpg",
+   "playerLabel": "Ферхат и Ширин · 5 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=hl0C7fGkEzo"
+  },
+  {
+   "title": "6 серия",
+   "titleFooter": "40 мин",
+   "image": "https://i.ytimg.com/vi/ZKv0XwGwXqI/mqdefault.jpg",
+   "playerLabel": "Ферхат и Ширин · 6 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ZKv0XwGwXqI"
+  },
+  {
+   "title": "7 серия",
+   "titleFooter": "40 мин",
+   "image": "https://i.ytimg.com/vi/yCSm2QQ8Zhw/mqdefault.jpg",
+   "playerLabel": "Ферхат и Ширин · 7 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=yCSm2QQ8Zhw"
+  },
+  {
+   "title": "8 серия",
+   "titleFooter": "40 мин",
+   "image": "https://i.ytimg.com/vi/pW3kzbN--FA/mqdefault.jpg",
+   "playerLabel": "Ферхат и Ширин · 8 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=pW3kzbN--FA"
+  },
+  {
+   "title": "9 серия",
+   "titleFooter": "40 мин",
+   "image": "https://i.ytimg.com/vi/diwvMlryE5s/mqdefault.jpg",
+   "playerLabel": "Ферхат и Ширин · 9 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=diwvMlryE5s"
+  },
+  {
+   "title": "10 серия",
+   "titleFooter": "40 мин",
+   "image": "https://i.ytimg.com/vi/GCjln5zN7r0/mqdefault.jpg",
+   "playerLabel": "Ферхат и Ширин · 10 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=GCjln5zN7r0"
+  },
+  {
+   "title": "11 серия",
+   "titleFooter": "40 мин",
+   "image": "https://i.ytimg.com/vi/cikTRheKgeA/mqdefault.jpg",
+   "playerLabel": "Ферхат и Ширин · 11 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=cikTRheKgeA"
+  },
+  {
+   "title": "12 серия",
+   "titleFooter": "40 мин",
+   "image": "https://i.ytimg.com/vi/qB1s24YItd4/mqdefault.jpg",
+   "playerLabel": "Ферхат и Ширин · 12 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=qB1s24YItd4"
+  },
+  {
+   "title": "13 серия",
+   "titleFooter": "40 мин",
+   "image": "https://i.ytimg.com/vi/DyIpZ9BFaaU/mqdefault.jpg",
+   "playerLabel": "Ферхат и Ширин · 13 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=DyIpZ9BFaaU"
+  },
+  {
+   "title": "14 серия",
+   "titleFooter": "40 мин",
+   "image": "https://i.ytimg.com/vi/WhXXJx8fing/mqdefault.jpg",
+   "playerLabel": "Ферхат и Ширин · 14 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=WhXXJx8fing"
+  },
+  {
+   "title": "15 серия",
+   "titleFooter": "40 мин",
+   "image": "https://i.ytimg.com/vi/bwCXSK3LL0A/mqdefault.jpg",
+   "playerLabel": "Ферхат и Ширин · 15 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=bwCXSK3LL0A"
+  },
+  {
+   "title": "16 серия",
+   "titleFooter": "44 мин",
+   "image": "https://i.ytimg.com/vi/l57JmjAUr5Q/mqdefault.jpg",
+   "playerLabel": "Ферхат и Ширин · 16 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=l57JmjAUr5Q"
+  },
+  {
+   "title": "17 серия",
+   "titleFooter": "42 мин",
+   "image": "https://i.ytimg.com/vi/QrfKZRzb_Yg/mqdefault.jpg",
+   "playerLabel": "Ферхат и Ширин · 17 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=QrfKZRzb_Yg"
+  },
+  {
+   "title": "18 серия",
+   "titleFooter": "45 мин",
+   "image": "https://i.ytimg.com/vi/YBFmFQ_dmvw/mqdefault.jpg",
+   "playerLabel": "Ферхат и Ширин · 18 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=YBFmFQ_dmvw"
+  }
+ ]
+}

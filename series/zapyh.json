@@ -1,0 +1,83 @@
+{
+ "type": "list",
+ "headline": "Запыхавшись",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "1 ч 55 мин",
+   "image": "https://i.ytimg.com/vi/fImw69q1a7I/mqdefault.jpg",
+   "playerLabel": "Запыхавшись · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=fImw69q1a7I"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "2 ч",
+   "image": "https://i.ytimg.com/vi/BChcvXScuCo/mqdefault.jpg",
+   "playerLabel": "Запыхавшись · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=BChcvXScuCo"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "2 ч 3 мин",
+   "image": "https://i.ytimg.com/vi/cXgs0h_LhG8/mqdefault.jpg",
+   "playerLabel": "Запыхавшись · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=cXgs0h_LhG8"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "1 ч 58 мин",
+   "image": "https://i.ytimg.com/vi/BDX3mV-HG90/mqdefault.jpg",
+   "playerLabel": "Запыхавшись · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=BDX3mV-HG90"
+  },
+  {
+   "title": "5 серия",
+   "titleFooter": "2 ч 1 мин",
+   "image": "https://i.ytimg.com/vi/IxGsZ5zN8oQ/mqdefault.jpg",
+   "playerLabel": "Запыхавшись · 5 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=IxGsZ5zN8oQ"
+  },
+  {
+   "title": "6 серия",
+   "titleFooter": "2 ч 15 мин",
+   "image": "https://i.ytimg.com/vi/VBuK0IYiIxE/mqdefault.jpg",
+   "playerLabel": "Запыхавшись · 6 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=VBuK0IYiIxE"
+  },
+  {
+   "title": "7 серия",
+   "titleFooter": "2 ч 31 мин",
+   "image": "https://i.ytimg.com/vi/ruYs77zvMGA/mqdefault.jpg",
+   "playerLabel": "Запыхавшись · 7 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ruYs77zvMGA"
+  },
+  {
+   "title": "8 серия",
+   "titleFooter": "2 ч 17 мин",
+   "image": "https://i.ytimg.com/vi/xUq5Nl_8EKo/mqdefault.jpg",
+   "playerLabel": "Запыхавшись · 8 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=xUq5Nl_8EKo"
+  },
+  {
+   "title": "9 серия",
+   "titleFooter": "2 ч 19 мин",
+   "image": "https://i.ytimg.com/vi/bqyG9QDTOm0/mqdefault.jpg",
+   "playerLabel": "Запыхавшись · 9 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=bqyG9QDTOm0"
+  },
+  {
+   "title": "10 серия",
+   "titleFooter": "2 ч 1 мин",
+   "image": "https://i.ytimg.com/vi/SWRToi-6kSQ/mqdefault.jpg",
+   "playerLabel": "Запыхавшись · 10 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=SWRToi-6kSQ"
+  }
+ ]
+}

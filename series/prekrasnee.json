@@ -1,0 +1,111 @@
+{
+ "type": "list",
+ "headline": "Прекраснее тебя",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "1 ч 50 мин",
+   "image": "https://i.ytimg.com/vi/TEWgZBJnxtU/mqdefault.jpg",
+   "playerLabel": "Прекраснее тебя · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=TEWgZBJnxtU"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "1 ч 51 мин",
+   "image": "https://i.ytimg.com/vi/1HlEICVs7r0/mqdefault.jpg",
+   "playerLabel": "Прекраснее тебя · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=1HlEICVs7r0"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "1 ч 57 мин",
+   "image": "https://i.ytimg.com/vi/uFxP7sIeEQE/mqdefault.jpg",
+   "playerLabel": "Прекраснее тебя · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=uFxP7sIeEQE"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "2 ч",
+   "image": "https://i.ytimg.com/vi/KpHRoc74dXU/mqdefault.jpg",
+   "playerLabel": "Прекраснее тебя · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=KpHRoc74dXU"
+  },
+  {
+   "title": "5 серия",
+   "titleFooter": "1 ч 59 мин",
+   "image": "https://i.ytimg.com/vi/1X4de3xHwiY/mqdefault.jpg",
+   "playerLabel": "Прекраснее тебя · 5 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=1X4de3xHwiY"
+  },
+  {
+   "title": "6 серия",
+   "titleFooter": "2 ч 16 мин",
+   "image": "https://i.ytimg.com/vi/ZgTddjsY5rI/mqdefault.jpg",
+   "playerLabel": "Прекраснее тебя · 6 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ZgTddjsY5rI"
+  },
+  {
+   "title": "7 серия",
+   "titleFooter": "2 ч 18 мин",
+   "image": "https://i.ytimg.com/vi/UPpBKuUXHUw/mqdefault.jpg",
+   "playerLabel": "Прекраснее тебя · 7 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=UPpBKuUXHUw"
+  },
+  {
+   "title": "8 серия",
+   "titleFooter": "2 ч 8 мин",
+   "image": "https://i.ytimg.com/vi/-NbMAANLxuc/mqdefault.jpg",
+   "playerLabel": "Прекраснее тебя · 8 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=-NbMAANLxuc"
+  },
+  {
+   "title": "9 серия",
+   "titleFooter": "2 ч 11 мин",
+   "image": "https://i.ytimg.com/vi/AvwUFOreBNs/mqdefault.jpg",
+   "playerLabel": "Прекраснее тебя · 9 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=AvwUFOreBNs"
+  },
+  {
+   "title": "10 серия",
+   "titleFooter": "2 ч 7 мин",
+   "image": "https://i.ytimg.com/vi/WXkL2do0Duk/mqdefault.jpg",
+   "playerLabel": "Прекраснее тебя · 10 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=WXkL2do0Duk"
+  },
+  {
+   "title": "11 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/q9VBv7OVaDQ/mqdefault.jpg",
+   "playerLabel": "Прекраснее тебя · 11 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=q9VBv7OVaDQ"
+  },
+  {
+   "title": "12 серия",
+   "titleFooter": "2 ч 14 мин",
+   "image": "https://i.ytimg.com/vi/eEhI6MvIvL8/mqdefault.jpg",
+   "playerLabel": "Прекраснее тебя · 12 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=eEhI6MvIvL8"
+  },
+  {
+   "title": "13 серия",
+   "titleFooter": "2 ч 4 мин",
+   "image": "https://i.ytimg.com/vi/3lw41HRxMBw/mqdefault.jpg",
+   "playerLabel": "Прекраснее тебя · 13 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=3lw41HRxMBw"
+  },
+  {
+   "title": "14 серия",
+   "titleFooter": "1 ч 58 мин",
+   "image": "https://i.ytimg.com/vi/yzMPUFYIqYg/mqdefault.jpg",
+   "playerLabel": "Прекраснее тебя · 14 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=yzMPUFYIqYg"
+  }
+ ]
+}

@@ -1,0 +1,370 @@
+{
+ "type": "list",
+ "headline": "Дикий",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "2 ч 8 мин",
+   "image": "https://i.ytimg.com/vi/w6wLEvuIOd4/mqdefault.jpg",
+   "playerLabel": "Дикий · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=w6wLEvuIOd4"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "2 ч 20 мин",
+   "image": "https://i.ytimg.com/vi/EPSdVBS3lSo/mqdefault.jpg",
+   "playerLabel": "Дикий · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=EPSdVBS3lSo"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "2 ч 19 мин",
+   "image": "https://i.ytimg.com/vi/BQNdjRnj8kc/mqdefault.jpg",
+   "playerLabel": "Дикий · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=BQNdjRnj8kc"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "2 ч 14 мин",
+   "image": "https://i.ytimg.com/vi/nsYSi5Dx0GA/mqdefault.jpg",
+   "playerLabel": "Дикий · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=nsYSi5Dx0GA"
+  },
+  {
+   "title": "5 серия",
+   "titleFooter": "2 ч 18 мин",
+   "image": "https://i.ytimg.com/vi/plHT4uPWf-4/mqdefault.jpg",
+   "playerLabel": "Дикий · 5 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=plHT4uPWf-4"
+  },
+  {
+   "title": "6 серия",
+   "titleFooter": "2 ч 24 мин",
+   "image": "https://i.ytimg.com/vi/xSGJq4tUkcs/mqdefault.jpg",
+   "playerLabel": "Дикий · 6 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=xSGJq4tUkcs"
+  },
+  {
+   "title": "7 серия",
+   "titleFooter": "2 ч 19 мин",
+   "image": "https://i.ytimg.com/vi/SxQ5DBR0P-I/mqdefault.jpg",
+   "playerLabel": "Дикий · 7 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=SxQ5DBR0P-I"
+  },
+  {
+   "title": "8 серия",
+   "titleFooter": "2 ч 28 мин",
+   "image": "https://i.ytimg.com/vi/2f2ToPt9LiI/mqdefault.jpg",
+   "playerLabel": "Дикий · 8 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=2f2ToPt9LiI"
+  },
+  {
+   "title": "9 серия",
+   "titleFooter": "2 ч 24 мин",
+   "image": "https://i.ytimg.com/vi/hyN8pLRqZOw/mqdefault.jpg",
+   "playerLabel": "Дикий · 9 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=hyN8pLRqZOw"
+  },
+  {
+   "title": "10 серия",
+   "titleFooter": "2 ч 7 мин",
+   "image": "https://i.ytimg.com/vi/vy_ezAYH1ZY/mqdefault.jpg",
+   "playerLabel": "Дикий · 10 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=vy_ezAYH1ZY"
+  },
+  {
+   "title": "11 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/WxnJApxbnG4/mqdefault.jpg",
+   "playerLabel": "Дикий · 11 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=WxnJApxbnG4"
+  },
+  {
+   "title": "12 серия",
+   "titleFooter": "2 ч 14 мин",
+   "image": "https://i.ytimg.com/vi/oxP3SRO_p5I/mqdefault.jpg",
+   "playerLabel": "Дикий · 12 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=oxP3SRO_p5I"
+  },
+  {
+   "title": "13 серия",
+   "titleFooter": "2 ч 23 мин",
+   "image": "https://i.ytimg.com/vi/1Mctd2AU2Kg/mqdefault.jpg",
+   "playerLabel": "Дикий · 13 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=1Mctd2AU2Kg"
+  },
+  {
+   "title": "14 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/hFm-RTcQbhE/mqdefault.jpg",
+   "playerLabel": "Дикий · 14 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=hFm-RTcQbhE"
+  },
+  {
+   "title": "15 серия",
+   "titleFooter": "2 ч 16 мин",
+   "image": "https://i.ytimg.com/vi/WHEwntMc6PQ/mqdefault.jpg",
+   "playerLabel": "Дикий · 15 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=WHEwntMc6PQ"
+  },
+  {
+   "title": "16 серия",
+   "titleFooter": "2 ч 9 мин",
+   "image": "https://i.ytimg.com/vi/wIFGio5r0DA/mqdefault.jpg",
+   "playerLabel": "Дикий · 16 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=wIFGio5r0DA"
+  },
+  {
+   "title": "17 серия",
+   "titleFooter": "2 ч 16 мин",
+   "image": "https://i.ytimg.com/vi/xLALu9aRSv0/mqdefault.jpg",
+   "playerLabel": "Дикий · 17 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=xLALu9aRSv0"
+  },
+  {
+   "title": "18 серия",
+   "titleFooter": "2 ч 17 мин",
+   "image": "https://i.ytimg.com/vi/zzpXPNaBcDA/mqdefault.jpg",
+   "playerLabel": "Дикий · 18 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=zzpXPNaBcDA"
+  },
+  {
+   "title": "19 серия",
+   "titleFooter": "2 ч 5 мин",
+   "image": "https://i.ytimg.com/vi/f6au-7oq8w8/mqdefault.jpg",
+   "playerLabel": "Дикий · 19 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=f6au-7oq8w8"
+  },
+  {
+   "title": "20 серия",
+   "titleFooter": "2 ч 16 мин",
+   "image": "https://i.ytimg.com/vi/YongtNw0mSA/mqdefault.jpg",
+   "playerLabel": "Дикий · 20 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=YongtNw0mSA"
+  },
+  {
+   "title": "21 серия",
+   "titleFooter": "2 ч 28 мин",
+   "image": "https://i.ytimg.com/vi/zYf4BzQtC3M/mqdefault.jpg",
+   "playerLabel": "Дикий · 21 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=zYf4BzQtC3M"
+  },
+  {
+   "title": "22 серия",
+   "titleFooter": "2 ч 27 мин",
+   "image": "https://i.ytimg.com/vi/LIRnrWxmVW0/mqdefault.jpg",
+   "playerLabel": "Дикий · 22 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=LIRnrWxmVW0"
+  },
+  {
+   "title": "23 серия",
+   "titleFooter": "2 ч 26 мин",
+   "image": "https://i.ytimg.com/vi/psusvpXfgWY/mqdefault.jpg",
+   "playerLabel": "Дикий · 23 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=psusvpXfgWY"
+  },
+  {
+   "title": "24 серия",
+   "titleFooter": "2 ч 28 мин",
+   "image": "https://i.ytimg.com/vi/fTpnIsVzzII/mqdefault.jpg",
+   "playerLabel": "Дикий · 24 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=fTpnIsVzzII"
+  },
+  {
+   "title": "25 серия",
+   "titleFooter": "2 ч 28 мин",
+   "image": "https://i.ytimg.com/vi/bNNxF7alQxc/mqdefault.jpg",
+   "playerLabel": "Дикий · 25 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=bNNxF7alQxc"
+  },
+  {
+   "title": "26 серия",
+   "titleFooter": "2 ч 21 мин",
+   "image": "https://i.ytimg.com/vi/34yOmTwQyRM/mqdefault.jpg",
+   "playerLabel": "Дикий · 26 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=34yOmTwQyRM"
+  },
+  {
+   "title": "27 серия",
+   "titleFooter": "2 ч 3 мин",
+   "image": "https://i.ytimg.com/vi/izj-haQCQLE/mqdefault.jpg",
+   "playerLabel": "Дикий · 27 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=izj-haQCQLE"
+  },
+  {
+   "title": "28 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/9tl52L7Yhyk/mqdefault.jpg",
+   "playerLabel": "Дикий · 28 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=9tl52L7Yhyk"
+  },
+  {
+   "title": "29 серия",
+   "titleFooter": "2 ч 5 мин",
+   "image": "https://i.ytimg.com/vi/3I0aPWudm6g/mqdefault.jpg",
+   "playerLabel": "Дикий · 29 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=3I0aPWudm6g"
+  },
+  {
+   "title": "30 серия",
+   "titleFooter": "2 ч 20 мин",
+   "image": "https://i.ytimg.com/vi/C5vi1xZtUCI/mqdefault.jpg",
+   "playerLabel": "Дикий · 30 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=C5vi1xZtUCI"
+  },
+  {
+   "title": "31 серия",
+   "titleFooter": "2 ч 19 мин",
+   "image": "https://i.ytimg.com/vi/tsxz-xeshTo/mqdefault.jpg",
+   "playerLabel": "Дикий · 31 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=tsxz-xeshTo"
+  },
+  {
+   "title": "32 серия",
+   "titleFooter": "2 ч 10 мин",
+   "image": "https://i.ytimg.com/vi/NjiUWF55_Cc/mqdefault.jpg",
+   "playerLabel": "Дикий · 32 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=NjiUWF55_Cc"
+  },
+  {
+   "title": "33 серия",
+   "titleFooter": "2 ч 14 мин",
+   "image": "https://i.ytimg.com/vi/leFaj2QagMc/mqdefault.jpg",
+   "playerLabel": "Дикий · 33 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=leFaj2QagMc"
+  },
+  {
+   "title": "34 серия",
+   "titleFooter": "2 ч 28 мин",
+   "image": "https://i.ytimg.com/vi/kKmrdY42F-Y/mqdefault.jpg",
+   "playerLabel": "Дикий · 34 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=kKmrdY42F-Y"
+  },
+  {
+   "title": "35 серия",
+   "titleFooter": "2 ч 11 мин",
+   "image": "https://i.ytimg.com/vi/Gof7ZoHkz7c/mqdefault.jpg",
+   "playerLabel": "Дикий · 35 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Gof7ZoHkz7c"
+  },
+  {
+   "title": "36 серия",
+   "titleFooter": "2 ч 29 мин",
+   "image": "https://i.ytimg.com/vi/eCxLCDeg5WA/mqdefault.jpg",
+   "playerLabel": "Дикий · 36 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=eCxLCDeg5WA"
+  },
+  {
+   "title": "37 серия",
+   "titleFooter": "2 ч 4 мин",
+   "image": "https://i.ytimg.com/vi/hbv4qvyKTIU/mqdefault.jpg",
+   "playerLabel": "Дикий · 37 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=hbv4qvyKTIU"
+  },
+  {
+   "title": "38 серия",
+   "titleFooter": "2 ч 18 мин",
+   "image": "https://i.ytimg.com/vi/wOUDL7rJ9r4/mqdefault.jpg",
+   "playerLabel": "Дикий · 38 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=wOUDL7rJ9r4"
+  },
+  {
+   "title": "39 серия",
+   "titleFooter": "2 ч 24 мин",
+   "image": "https://i.ytimg.com/vi/YuWBFjuvOTM/mqdefault.jpg",
+   "playerLabel": "Дикий · 39 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=YuWBFjuvOTM"
+  },
+  {
+   "title": "40 серия",
+   "titleFooter": "2 ч 6 мин",
+   "image": "https://i.ytimg.com/vi/nrkkEOUMWHE/mqdefault.jpg",
+   "playerLabel": "Дикий · 40 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=nrkkEOUMWHE"
+  },
+  {
+   "title": "41 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/irofd-Ty7DI/mqdefault.jpg",
+   "playerLabel": "Дикий · 41 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=irofd-Ty7DI"
+  },
+  {
+   "title": "42 серия",
+   "titleFooter": "2 ч 15 мин",
+   "image": "https://i.ytimg.com/vi/a1D6PD7fFRU/mqdefault.jpg",
+   "playerLabel": "Дикий · 42 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=a1D6PD7fFRU"
+  },
+  {
+   "title": "43 серия",
+   "titleFooter": "2 ч 1 мин",
+   "image": "https://i.ytimg.com/vi/iMSQYwiJSm0/mqdefault.jpg",
+   "playerLabel": "Дикий · 43 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=iMSQYwiJSm0"
+  },
+  {
+   "title": "44 серия",
+   "titleFooter": "2 ч 4 мин",
+   "image": "https://i.ytimg.com/vi/3CmSRCAzyhQ/mqdefault.jpg",
+   "playerLabel": "Дикий · 44 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=3CmSRCAzyhQ"
+  },
+  {
+   "title": "45 серия",
+   "titleFooter": "2 ч 38 мин",
+   "image": "https://i.ytimg.com/vi/brljEkIZkOA/mqdefault.jpg",
+   "playerLabel": "Дикий · 45 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=brljEkIZkOA"
+  },
+  {
+   "title": "46 серия",
+   "titleFooter": "2 ч 16 мин",
+   "image": "https://i.ytimg.com/vi/R_lxKgeqPOw/mqdefault.jpg",
+   "playerLabel": "Дикий · 46 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=R_lxKgeqPOw"
+  },
+  {
+   "title": "47 серия",
+   "titleFooter": "2 ч 7 мин",
+   "image": "https://i.ytimg.com/vi/Edfti-wUMNw/mqdefault.jpg",
+   "playerLabel": "Дикий · 47 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Edfti-wUMNw"
+  },
+  {
+   "title": "48 серия",
+   "titleFooter": "2 ч 5 мин",
+   "image": "https://i.ytimg.com/vi/AGvbPB0m7hk/mqdefault.jpg",
+   "playerLabel": "Дикий · 48 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=AGvbPB0m7hk"
+  },
+  {
+   "title": "50 серия",
+   "titleFooter": "2 ч 56 мин",
+   "image": "https://i.ytimg.com/vi/qSbcNE5LdWA/mqdefault.jpg",
+   "playerLabel": "Дикий · 50 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=qSbcNE5LdWA"
+  },
+  {
+   "title": "51 серия",
+   "titleFooter": "2 ч 41 мин",
+   "image": "https://i.ytimg.com/vi/ctOFCwibV2U/mqdefault.jpg",
+   "playerLabel": "Дикий · 51 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ctOFCwibV2U"
+  },
+  {
+   "title": "52 серия",
+   "titleFooter": "2 ч 6 мин",
+   "image": "https://i.ytimg.com/vi/dyMItDnw96w/mqdefault.jpg",
+   "playerLabel": "Дикий · 52 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=dyMItDnw96w"
+  }
+ ]
+}

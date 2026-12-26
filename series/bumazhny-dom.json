@@ -11,52 +11,171 @@
  "items": [
   {
    "title": "1 серия",
-   "titleFooter": "2 ч 9 мин",
-   "image": "https://i.ytimg.com/vi/RmlP5G5ynBg/mqdefault.jpg",
+   "titleFooter": "40 мин",
+   "image": "https://i.ytimg.com/vi/4p1ewI3TDZE/mqdefault.jpg",
    "playerLabel": "Бумажный дом · 1 серия",
-   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=RmlP5G5ynBg"
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=4p1ewI3TDZE"
   },
   {
    "title": "2 серия",
-   "titleFooter": "2 ч 1 мин",
-   "image": "https://i.ytimg.com/vi/YmARzyRKbiM/mqdefault.jpg",
+   "titleFooter": "45 мин",
+   "image": "https://i.ytimg.com/vi/ys5gyGE4wgI/mqdefault.jpg",
    "playerLabel": "Бумажный дом · 2 серия",
-   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=YmARzyRKbiM"
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ys5gyGE4wgI"
   },
   {
    "title": "3 серия",
-   "titleFooter": "2 ч 18 мин",
-   "image": "https://i.ytimg.com/vi/LZNKr9OAw9Q/mqdefault.jpg",
+   "titleFooter": "46 мин",
+   "image": "https://i.ytimg.com/vi/VPX2_pf9bBU/mqdefault.jpg",
    "playerLabel": "Бумажный дом · 3 серия",
-   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=LZNKr9OAw9Q"
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=VPX2_pf9bBU"
   },
   {
    "title": "4 серия",
-   "titleFooter": "2 ч 17 мин",
-   "image": "https://i.ytimg.com/vi/kWE3sVZiotM/mqdefault.jpg",
+   "titleFooter": "43 мин",
+   "image": "https://i.ytimg.com/vi/68z0PqglRWc/mqdefault.jpg",
    "playerLabel": "Бумажный дом · 4 серия",
-   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=kWE3sVZiotM"
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=68z0PqglRWc"
   },
   {
    "title": "5 серия",
-   "titleFooter": "2 ч 27 мин",
-   "image": "https://i.ytimg.com/vi/Us1voGPN_Po/mqdefault.jpg",
+   "titleFooter": "38 мин",
+   "image": "https://i.ytimg.com/vi/KXVkOv13q9A/mqdefault.jpg",
    "playerLabel": "Бумажный дом · 5 серия",
-   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Us1voGPN_Po"
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=KXVkOv13q9A"
   },
   {
    "title": "6 серия",
-   "titleFooter": "2 ч 23 мин",
-   "image": "https://i.ytimg.com/vi/5q4rG3-Pjh0/mqdefault.jpg",
+   "titleFooter": "41 мин",
+   "image": "https://i.ytimg.com/vi/bPPTVaTC2uc/mqdefault.jpg",
    "playerLabel": "Бумажный дом · 6 серия",
-   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=5q4rG3-Pjh0"
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=bPPTVaTC2uc"
   },
   {
    "title": "7 серия",
-   "titleFooter": "2 ч 7 мин",
-   "image": "https://i.ytimg.com/vi/ipFeAQ0JR2I/mqdefault.jpg",
+   "titleFooter": "41 мин",
+   "image": "https://i.ytimg.com/vi/uCjYJvEFsnE/mqdefault.jpg",
    "playerLabel": "Бумажный дом · 7 серия",
-   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ipFeAQ0JR2I"
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=uCjYJvEFsnE"
+  },
+  {
+   "title": "8 серия",
+   "titleFooter": "49 мин",
+   "image": "https://i.ytimg.com/vi/4ZWeXzfhQAs/mqdefault.jpg",
+   "playerLabel": "Бумажный дом · 8 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=4ZWeXzfhQAs"
+  },
+  {
+   "title": "9 серия",
+   "titleFooter": "48 мин",
+   "image": "https://i.ytimg.com/vi/yV-TIKwB4Ek/mqdefault.jpg",
+   "playerLabel": "Бумажный дом · 9 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=yV-TIKwB4Ek"
+  },
+  {
+   "title": "10 серия",
+   "titleFooter": "43 мин",
+   "image": "https://i.ytimg.com/vi/EwtxRYiFeIA/mqdefault.jpg",
+   "playerLabel": "Бумажный дом · 10 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=EwtxRYiFeIA"
+  },
+  {
+   "title": "11 серия",
+   "titleFooter": "45 мин",
+   "image": "https://i.ytimg.com/vi/Xexi28hQwkQ/mqdefault.jpg",
+   "playerLabel": "Бумажный дом · 11 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Xexi28hQwkQ"
+  },
+  {
+   "title": "12 серия",
+   "titleFooter": "49 мин",
+   "image": "https://i.ytimg.com/vi/b3JUelmAc2k/mqdefault.jpg",
+   "playerLabel": "Бумажный дом · 12 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=b3JUelmAc2k"
+  },
+  {
+   "title": "13 серия",
+   "titleFooter": "48 мин",
+   "image": "https://i.ytimg.com/vi/7aNHE6pNb3o/mqdefault.jpg",
+   "playerLabel": "Бумажный дом · 13 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=7aNHE6pNb3o"
+  },
+  {
+   "title": "14 серия",
+   "titleFooter": "48 мин",
+   "image": "https://i.ytimg.com/vi/EGtAETP6c_M/mqdefault.jpg",
+   "playerLabel": "Бумажный дом · 14 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=EGtAETP6c_M"
+  },
+  {
+   "title": "15 серия",
+   "titleFooter": "51 мин",
+   "image": "https://i.ytimg.com/vi/wuB_02o9S_E/mqdefault.jpg",
+   "playerLabel": "Бумажный дом · 15 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=wuB_02o9S_E"
+  },
+  {
+   "title": "16 серия",
+   "titleFooter": "45 мин",
+   "image": "https://i.ytimg.com/vi/nT15RdRogbs/mqdefault.jpg",
+   "playerLabel": "Бумажный дом · 16 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=nT15RdRogbs"
+  },
+  {
+   "title": "17 серия",
+   "titleFooter": "47 мин",
+   "image": "https://i.ytimg.com/vi/YrA1w-7djeY/mqdefault.jpg",
+   "playerLabel": "Бумажный дом · 17 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=YrA1w-7djeY"
+  },
+  {
+   "title": "18 серия",
+   "titleFooter": "51 мин",
+   "image": "https://i.ytimg.com/vi/G9LgEukPYdw/mqdefault.jpg",
+   "playerLabel": "Бумажный дом · 18 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=G9LgEukPYdw"
+  },
+  {
+   "title": "19 серия",
+   "titleFooter": "40 мин",
+   "image": "https://i.ytimg.com/vi/UsMMBHcyqWg/mqdefault.jpg",
+   "playerLabel": "Бумажный дом · 19 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=UsMMBHcyqWg"
+  },
+  {
+   "title": "20 серия",
+   "titleFooter": "44 мин",
+   "image": "https://i.ytimg.com/vi/fXreTl6iUrY/mqdefault.jpg",
+   "playerLabel": "Бумажный дом · 20 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=fXreTl6iUrY"
+  },
+  {
+   "title": "21 серия",
+   "titleFooter": "44 мин",
+   "image": "https://i.ytimg.com/vi/3oylDX2cLsk/mqdefault.jpg",
+   "playerLabel": "Бумажный дом · 21 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=3oylDX2cLsk"
+  },
+  {
+   "title": "22 серия",
+   "titleFooter": "41 мин",
+   "image": "https://i.ytimg.com/vi/krdsrjUUquQ/mqdefault.jpg",
+   "playerLabel": "Бумажный дом · 22 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=krdsrjUUquQ"
+  },
+  {
+   "title": "23 серия",
+   "titleFooter": "45 мин",
+   "image": "https://i.ytimg.com/vi/5RiUgPxbVuI/mqdefault.jpg",
+   "playerLabel": "Бумажный дом · 23 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=5RiUgPxbVuI"
+  },
+  {
+   "title": "24 серия",
+   "titleFooter": "42 мин",
+   "image": "https://i.ytimg.com/vi/b9AbLJhlsyk/mqdefault.jpg",
+   "playerLabel": "Бумажный дом · 24 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=b9AbLJhlsyk"
   }
  ]
 }

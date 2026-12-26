@@ -1,0 +1,90 @@
+{
+ "type": "list",
+ "headline": "Разбитые сердца",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "1 ч 32 мин",
+   "image": "https://i.ytimg.com/vi/V74C5LTrtss/mqdefault.jpg",
+   "playerLabel": "Разбитые сердца · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=V74C5LTrtss"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "1 ч 26 мин",
+   "image": "https://i.ytimg.com/vi/Y1obZrNnP9M/mqdefault.jpg",
+   "playerLabel": "Разбитые сердца · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Y1obZrNnP9M"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "1 ч 22 мин",
+   "image": "https://i.ytimg.com/vi/eogp79eccVw/mqdefault.jpg",
+   "playerLabel": "Разбитые сердца · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=eogp79eccVw"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "1 ч 23 мин",
+   "image": "https://i.ytimg.com/vi/dmZg75qzG44/mqdefault.jpg",
+   "playerLabel": "Разбитые сердца · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=dmZg75qzG44"
+  },
+  {
+   "title": "5 серия",
+   "titleFooter": "1 ч 21 мин",
+   "image": "https://i.ytimg.com/vi/3NyG9ymu-9Y/mqdefault.jpg",
+   "playerLabel": "Разбитые сердца · 5 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=3NyG9ymu-9Y"
+  },
+  {
+   "title": "6 серия",
+   "titleFooter": "1 ч 29 мин",
+   "image": "https://i.ytimg.com/vi/8AhcVCnukig/mqdefault.jpg",
+   "playerLabel": "Разбитые сердца · 6 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=8AhcVCnukig"
+  },
+  {
+   "title": "7 серия",
+   "titleFooter": "1 ч 20 мин",
+   "image": "https://i.ytimg.com/vi/KxJ--OxuKsM/mqdefault.jpg",
+   "playerLabel": "Разбитые сердца · 7 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=KxJ--OxuKsM"
+  },
+  {
+   "title": "8 серия",
+   "titleFooter": "1 ч 22 мин",
+   "image": "https://i.ytimg.com/vi/4h47Vf_1LRo/mqdefault.jpg",
+   "playerLabel": "Разбитые сердца · 8 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=4h47Vf_1LRo"
+  },
+  {
+   "title": "9 серия",
+   "titleFooter": "1 ч 28 мин",
+   "image": "https://i.ytimg.com/vi/HUYDc_b-oU8/mqdefault.jpg",
+   "playerLabel": "Разбитые сердца · 9 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=HUYDc_b-oU8"
+  },
+  {
+   "title": "10 серия",
+   "titleFooter": "1 ч 25 мин",
+   "image": "https://i.ytimg.com/vi/vgplyEEKpSs/mqdefault.jpg",
+   "playerLabel": "Разбитые сердца · 10 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=vgplyEEKpSs"
+  },
+  {
+   "title": "11 серия",
+   "titleFooter": "2 ч 11 мин",
+   "image": "https://i.ytimg.com/vi/03ssKCbJsxE/mqdefault.jpg",
+   "playerLabel": "Разбитые сердца · 11 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=03ssKCbJsxE"
+  }
+ ]
+}
