@@ -1,0 +1,83 @@
+{
+ "type": "list",
+ "headline": "Высшее общество",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "5 ч 19 мин",
+   "image": "https://i.ytimg.com/vi/3-BqG3sVuJs/mqdefault.jpg",
+   "playerLabel": "Высшее общество · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=3-BqG3sVuJs"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "5 ч 6 мин",
+   "image": "https://i.ytimg.com/vi/0f-79OtbW-Q/mqdefault.jpg",
+   "playerLabel": "Высшее общество · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=0f-79OtbW-Q"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "5 ч 7 мин",
+   "image": "https://i.ytimg.com/vi/m8mZVUDep2E/mqdefault.jpg",
+   "playerLabel": "Высшее общество · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=m8mZVUDep2E"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "5 ч 17 мин",
+   "image": "https://i.ytimg.com/vi/xFcUtx5xTBo/mqdefault.jpg",
+   "playerLabel": "Высшее общество · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=xFcUtx5xTBo"
+  },
+  {
+   "title": "5 серия",
+   "titleFooter": "5 ч 1 мин",
+   "image": "https://i.ytimg.com/vi/I12fLr9S2i0/mqdefault.jpg",
+   "playerLabel": "Высшее общество · 5 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=I12fLr9S2i0"
+  },
+  {
+   "title": "6 серия",
+   "titleFooter": "5 ч 14 мин",
+   "image": "https://i.ytimg.com/vi/6T5dUHqr47Q/mqdefault.jpg",
+   "playerLabel": "Высшее общество · 6 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=6T5dUHqr47Q"
+  },
+  {
+   "title": "7 серия",
+   "titleFooter": "5 ч 10 мин",
+   "image": "https://i.ytimg.com/vi/hWh0jX62318/mqdefault.jpg",
+   "playerLabel": "Высшее общество · 7 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=hWh0jX62318"
+  },
+  {
+   "title": "8 серия",
+   "titleFooter": "5 ч 14 мин",
+   "image": "https://i.ytimg.com/vi/CznchUATMjA/mqdefault.jpg",
+   "playerLabel": "Высшее общество · 8 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=CznchUATMjA"
+  },
+  {
+   "title": "9 серия",
+   "titleFooter": "4 ч 9 мин",
+   "image": "https://i.ytimg.com/vi/thHXyi4KbWE/mqdefault.jpg",
+   "playerLabel": "Высшее общество · 9 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=thHXyi4KbWE"
+  },
+  {
+   "title": "10 серия",
+   "titleFooter": "5 ч 47 мин",
+   "image": "https://i.ytimg.com/vi/T1vt9OMPyaw/mqdefault.jpg",
+   "playerLabel": "Высшее общество · 10 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=T1vt9OMPyaw"
+  }
+ ]
+}

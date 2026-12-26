@@ -1,0 +1,62 @@
+{
+ "type": "list",
+ "headline": "Новая невеста",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "2 ч 3 мин",
+   "image": "https://i.ytimg.com/vi/dRRgxzPkVNc/mqdefault.jpg",
+   "playerLabel": "Новая невеста · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=dRRgxzPkVNc"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "2 ч 4 мин",
+   "image": "https://i.ytimg.com/vi/tbJkM3QzH8Y/mqdefault.jpg",
+   "playerLabel": "Новая невеста · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=tbJkM3QzH8Y"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "2 ч 21 мин",
+   "image": "https://i.ytimg.com/vi/4HD2dZUAdj4/mqdefault.jpg",
+   "playerLabel": "Новая невеста · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=4HD2dZUAdj4"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "1 ч 56 мин",
+   "image": "https://i.ytimg.com/vi/LcMhH-gfjIM/mqdefault.jpg",
+   "playerLabel": "Новая невеста · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=LcMhH-gfjIM"
+  },
+  {
+   "title": "5 серия",
+   "titleFooter": "2 ч 11 мин",
+   "image": "https://i.ytimg.com/vi/VKzNy7xnGRE/mqdefault.jpg",
+   "playerLabel": "Новая невеста · 5 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=VKzNy7xnGRE"
+  },
+  {
+   "title": "6 серия",
+   "titleFooter": "2 ч 23 мин",
+   "image": "https://i.ytimg.com/vi/FPJPZ15QYJ8/mqdefault.jpg",
+   "playerLabel": "Новая невеста · 6 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=FPJPZ15QYJ8"
+  },
+  {
+   "title": "7 серия",
+   "titleFooter": "2 ч 24 мин",
+   "image": "https://i.ytimg.com/vi/FOjBmsj096Q/mqdefault.jpg",
+   "playerLabel": "Новая невеста · 7 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=FOjBmsj096Q"
+  }
+ ]
+}

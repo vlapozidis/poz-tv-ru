@@ -1,0 +1,34 @@
+{
+ "type": "list",
+ "headline": "Дочь посла",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "45 мин",
+   "image": "https://i.ytimg.com/vi/ZVaDS40JgJE/mqdefault.jpg",
+   "playerLabel": "Дочь посла · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ZVaDS40JgJE"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "49 мин",
+   "image": "https://i.ytimg.com/vi/5fc6KxWtKgc/mqdefault.jpg",
+   "playerLabel": "Дочь посла · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=5fc6KxWtKgc"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "58 мин",
+   "image": "https://i.ytimg.com/vi/2zk96DTynF4/mqdefault.jpg",
+   "playerLabel": "Дочь посла · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=2zk96DTynF4"
+  }
+ ]
+}

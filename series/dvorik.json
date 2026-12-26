@@ -1,0 +1,20 @@
+{
+ "type": "list",
+ "headline": "Дворик",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "Все серии подряд",
+   "titleFooter": "64 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/-4fsTeYIuC0/mqdefault.jpg",
+   "playerLabel": "Дворик · Все серии подряд",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=-4fsTeYIuC0"
+  }
+ ]
+}

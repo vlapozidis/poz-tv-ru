@@ -1,0 +1,55 @@
+{
+ "type": "list",
+ "headline": "И в печали, и в радости",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "2 ч 6 мин",
+   "image": "https://i.ytimg.com/vi/w6KNJ6qIGYY/mqdefault.jpg",
+   "playerLabel": "И в печали, и в радости · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=w6KNJ6qIGYY"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/n1MtSSpJLhQ/mqdefault.jpg",
+   "playerLabel": "И в печали, и в радости · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=n1MtSSpJLhQ"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "2 ч 21 мин",
+   "image": "https://i.ytimg.com/vi/vmlfszUTmQs/mqdefault.jpg",
+   "playerLabel": "И в печали, и в радости · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=vmlfszUTmQs"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "2 ч 14 мин",
+   "image": "https://i.ytimg.com/vi/p9xINQexuqg/mqdefault.jpg",
+   "playerLabel": "И в печали, и в радости · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=p9xINQexuqg"
+  },
+  {
+   "title": "5 серия",
+   "titleFooter": "2 ч 4 мин",
+   "image": "https://i.ytimg.com/vi/vj6Xhd6kQh8/mqdefault.jpg",
+   "playerLabel": "И в печали, и в радости · 5 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=vj6Xhd6kQh8"
+  },
+  {
+   "title": "6 серия",
+   "titleFooter": "1 ч 57 мин",
+   "image": "https://i.ytimg.com/vi/H2El5fABdh4/mqdefault.jpg",
+   "playerLabel": "И в печали, и в радости · 6 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=H2El5fABdh4"
+  }
+ ]
+}

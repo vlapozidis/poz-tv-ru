@@ -1,0 +1,55 @@
+{
+ "type": "list",
+ "headline": "Я так долго тебя ждал",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "4 ч 30 мин",
+   "image": "https://i.ytimg.com/vi/23FHI0h1k3E/mqdefault.jpg",
+   "playerLabel": "Я так долго тебя ждал · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=23FHI0h1k3E"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "4 ч 37 мин",
+   "image": "https://i.ytimg.com/vi/QY9mz2uqgGo/mqdefault.jpg",
+   "playerLabel": "Я так долго тебя ждал · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=QY9mz2uqgGo"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "4 ч 26 мин",
+   "image": "https://i.ytimg.com/vi/6BX1_-HZKk0/mqdefault.jpg",
+   "playerLabel": "Я так долго тебя ждал · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=6BX1_-HZKk0"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "4 ч 17 мин",
+   "image": "https://i.ytimg.com/vi/kt_5xSACy5U/mqdefault.jpg",
+   "playerLabel": "Я так долго тебя ждал · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=kt_5xSACy5U"
+  },
+  {
+   "title": "5 серия",
+   "titleFooter": "4 ч 27 мин",
+   "image": "https://i.ytimg.com/vi/Qp1XvPl9w9E/mqdefault.jpg",
+   "playerLabel": "Я так долго тебя ждал · 5 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Qp1XvPl9w9E"
+  },
+  {
+   "title": "6 серия",
+   "titleFooter": "6 ч 37 мин",
+   "image": "https://i.ytimg.com/vi/qfwfnjD4Ks8/mqdefault.jpg",
+   "playerLabel": "Я так долго тебя ждал · 6 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=qfwfnjD4Ks8"
+  }
+ ]
+}

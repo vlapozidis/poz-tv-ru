@@ -1,0 +1,41 @@
+{
+ "type": "list",
+ "headline": "Дорогое прошлое",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "4 ч 18 мин",
+   "image": "https://i.ytimg.com/vi/uvlIKWlEPrM/mqdefault.jpg",
+   "playerLabel": "Дорогое прошлое · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=uvlIKWlEPrM"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "4 ч 10 мин",
+   "image": "https://i.ytimg.com/vi/I9NS-40N6co/mqdefault.jpg",
+   "playerLabel": "Дорогое прошлое · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=I9NS-40N6co"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "4 ч 37 мин",
+   "image": "https://i.ytimg.com/vi/zlMDnydeQRg/mqdefault.jpg",
+   "playerLabel": "Дорогое прошлое · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=zlMDnydeQRg"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "4 ч 14 мин",
+   "image": "https://i.ytimg.com/vi/SMbbpp5kodA/mqdefault.jpg",
+   "playerLabel": "Дорогое прошлое · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=SMbbpp5kodA"
+  }
+ ]
+}

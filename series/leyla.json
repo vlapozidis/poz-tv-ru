@@ -1,0 +1,433 @@
+{
+ "type": "list",
+ "headline": "Лейла: Жизнь, любовь…",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "1 ч 20 мин",
+   "image": "https://i.ytimg.com/vi/G10IJopsbGw/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=G10IJopsbGw"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "1 ч 29 мин",
+   "image": "https://i.ytimg.com/vi/JlgoY6b8GOo/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=JlgoY6b8GOo"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "1 ч 16 мин",
+   "image": "https://i.ytimg.com/vi/tbXLvvSX5kI/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=tbXLvvSX5kI"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "1 ч 29 мин",
+   "image": "https://i.ytimg.com/vi/5np3ywNJGWs/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=5np3ywNJGWs"
+  },
+  {
+   "title": "5 серия",
+   "titleFooter": "1 ч 27 мин",
+   "image": "https://i.ytimg.com/vi/0h8If4qWQuw/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 5 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=0h8If4qWQuw"
+  },
+  {
+   "title": "6 серия",
+   "titleFooter": "1 ч 21 мин",
+   "image": "https://i.ytimg.com/vi/Wr19lKda97s/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 6 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Wr19lKda97s"
+  },
+  {
+   "title": "7 серия",
+   "titleFooter": "1 ч 15 мин",
+   "image": "https://i.ytimg.com/vi/j-v4rmnkMoY/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 7 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=j-v4rmnkMoY"
+  },
+  {
+   "title": "8 серия",
+   "titleFooter": "1 ч 24 мин",
+   "image": "https://i.ytimg.com/vi/n6Gxhv-xhYM/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 8 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=n6Gxhv-xhYM"
+  },
+  {
+   "title": "9 серия",
+   "titleFooter": "1 ч 37 мин",
+   "image": "https://i.ytimg.com/vi/r0dHLEOgSVQ/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 9 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=r0dHLEOgSVQ"
+  },
+  {
+   "title": "10 серия",
+   "titleFooter": "1 ч 32 мин",
+   "image": "https://i.ytimg.com/vi/LOdxCF_VvKw/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 10 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=LOdxCF_VvKw"
+  },
+  {
+   "title": "11 серия",
+   "titleFooter": "1 ч 48 мин",
+   "image": "https://i.ytimg.com/vi/upDZL5YZ0c8/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 11 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=upDZL5YZ0c8"
+  },
+  {
+   "title": "12 серия",
+   "titleFooter": "1 ч 36 мин",
+   "image": "https://i.ytimg.com/vi/YlvYrZ393UA/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 12 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=YlvYrZ393UA"
+  },
+  {
+   "title": "13 серия",
+   "titleFooter": "1 ч 40 мин",
+   "image": "https://i.ytimg.com/vi/ZgpMyYF9rmw/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 13 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ZgpMyYF9rmw"
+  },
+  {
+   "title": "14 серия",
+   "titleFooter": "1 ч 33 мин",
+   "image": "https://i.ytimg.com/vi/ksIq-jY56bg/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 14 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ksIq-jY56bg"
+  },
+  {
+   "title": "15 серия",
+   "titleFooter": "1 ч 36 мин",
+   "image": "https://i.ytimg.com/vi/e5xT6omcOQ8/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 15 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=e5xT6omcOQ8"
+  },
+  {
+   "title": "16 серия",
+   "titleFooter": "1 ч 41 мин",
+   "image": "https://i.ytimg.com/vi/XIbJLUWfBvY/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 16 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=XIbJLUWfBvY"
+  },
+  {
+   "title": "17 серия",
+   "titleFooter": "1 ч 32 мин",
+   "image": "https://i.ytimg.com/vi/pzqzMsuvefM/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 17 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=pzqzMsuvefM"
+  },
+  {
+   "title": "18 серия",
+   "titleFooter": "1 ч 28 мин",
+   "image": "https://i.ytimg.com/vi/pzg46Jfka70/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 18 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=pzg46Jfka70"
+  },
+  {
+   "title": "19 серия",
+   "titleFooter": "1 ч 31 мин",
+   "image": "https://i.ytimg.com/vi/Y6HmTCekhcU/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 19 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Y6HmTCekhcU"
+  },
+  {
+   "title": "20 серия",
+   "titleFooter": "1 ч 30 мин",
+   "image": "https://i.ytimg.com/vi/JuU0oVjZzuU/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 20 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=JuU0oVjZzuU"
+  },
+  {
+   "title": "21 серия",
+   "titleFooter": "1 ч 44 мин",
+   "image": "https://i.ytimg.com/vi/dbUtlcLtsEI/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 21 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=dbUtlcLtsEI"
+  },
+  {
+   "title": "22 серия",
+   "titleFooter": "1 ч 30 мин",
+   "image": "https://i.ytimg.com/vi/-6PRBHxaq1c/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 22 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=-6PRBHxaq1c"
+  },
+  {
+   "title": "23 серия",
+   "titleFooter": "1 ч 31 мин",
+   "image": "https://i.ytimg.com/vi/TEhk75mgK-A/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 23 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=TEhk75mgK-A"
+  },
+  {
+   "title": "24 серия",
+   "titleFooter": "1 ч 0 мин",
+   "image": "https://i.ytimg.com/vi/driXUPHQym8/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 24 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=driXUPHQym8"
+  },
+  {
+   "title": "25 серия",
+   "titleFooter": "1 ч 30 мин",
+   "image": "https://i.ytimg.com/vi/nPr7d0gpS2Y/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 25 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=nPr7d0gpS2Y"
+  },
+  {
+   "title": "26 серия",
+   "titleFooter": "1 ч 29 мин",
+   "image": "https://i.ytimg.com/vi/w2WtqaWBPFY/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 26 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=w2WtqaWBPFY"
+  },
+  {
+   "title": "27 серия",
+   "titleFooter": "1 ч 35 мин",
+   "image": "https://i.ytimg.com/vi/L7J1PZD0ASw/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 27 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=L7J1PZD0ASw"
+  },
+  {
+   "title": "28 серия",
+   "titleFooter": "1 ч 29 мин",
+   "image": "https://i.ytimg.com/vi/Dd184fP1vtQ/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 28 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Dd184fP1vtQ"
+  },
+  {
+   "title": "29 серия",
+   "titleFooter": "1 ч 38 мин",
+   "image": "https://i.ytimg.com/vi/ZmW09f1MCog/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 29 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ZmW09f1MCog"
+  },
+  {
+   "title": "30 серия",
+   "titleFooter": "1 ч 28 мин",
+   "image": "https://i.ytimg.com/vi/IJAQr-9HQnQ/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 30 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=IJAQr-9HQnQ"
+  },
+  {
+   "title": "31 серия",
+   "titleFooter": "1 ч 25 мин",
+   "image": "https://i.ytimg.com/vi/2QlaId1VafU/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 31 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=2QlaId1VafU"
+  },
+  {
+   "title": "32 серия",
+   "titleFooter": "1 ч 31 мин",
+   "image": "https://i.ytimg.com/vi/Pd4fedyBwtg/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 32 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Pd4fedyBwtg"
+  },
+  {
+   "title": "33 серия",
+   "titleFooter": "1 ч 31 мин",
+   "image": "https://i.ytimg.com/vi/nXjFdVUmCgM/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 33 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=nXjFdVUmCgM"
+  },
+  {
+   "title": "34 серия",
+   "titleFooter": "1 ч 31 мин",
+   "image": "https://i.ytimg.com/vi/3CVo1ln44EU/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 34 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=3CVo1ln44EU"
+  },
+  {
+   "title": "35 серия",
+   "titleFooter": "1 ч 26 мин",
+   "image": "https://i.ytimg.com/vi/PZCzFl0g8FY/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 35 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=PZCzFl0g8FY"
+  },
+  {
+   "title": "36 серия",
+   "titleFooter": "1 ч 33 мин",
+   "image": "https://i.ytimg.com/vi/5W_bTNAIzD4/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 36 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=5W_bTNAIzD4"
+  },
+  {
+   "title": "37 серия",
+   "titleFooter": "1 ч 31 мин",
+   "image": "https://i.ytimg.com/vi/6yCaqNw0bfg/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 37 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=6yCaqNw0bfg"
+  },
+  {
+   "title": "38 серия",
+   "titleFooter": "1 ч 45 мин",
+   "image": "https://i.ytimg.com/vi/1VNK23Zx7l4/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 38 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=1VNK23Zx7l4"
+  },
+  {
+   "title": "39 серия",
+   "titleFooter": "1 ч 40 мин",
+   "image": "https://i.ytimg.com/vi/2BDcY4I0d4o/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 39 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=2BDcY4I0d4o"
+  },
+  {
+   "title": "40 серия",
+   "titleFooter": "1 ч 42 мин",
+   "image": "https://i.ytimg.com/vi/Gj9_eJE-QTg/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 40 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Gj9_eJE-QTg"
+  },
+  {
+   "title": "41 серия",
+   "titleFooter": "1 ч 40 мин",
+   "image": "https://i.ytimg.com/vi/X5CYGFIGtew/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 41 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=X5CYGFIGtew"
+  },
+  {
+   "title": "42 серия",
+   "titleFooter": "1 ч 21 мин",
+   "image": "https://i.ytimg.com/vi/8Cf4dI7uAek/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 42 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=8Cf4dI7uAek"
+  },
+  {
+   "title": "43 серия",
+   "titleFooter": "1 ч 32 мин",
+   "image": "https://i.ytimg.com/vi/diI1PYyEF24/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 43 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=diI1PYyEF24"
+  },
+  {
+   "title": "44 серия",
+   "titleFooter": "1 ч 33 мин",
+   "image": "https://i.ytimg.com/vi/9J-NN39jwmY/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 44 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=9J-NN39jwmY"
+  },
+  {
+   "title": "45 серия",
+   "titleFooter": "1 ч 30 мин",
+   "image": "https://i.ytimg.com/vi/4-RjaYu27UY/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 45 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=4-RjaYu27UY"
+  },
+  {
+   "title": "46 серия",
+   "titleFooter": "1 ч 28 мин",
+   "image": "https://i.ytimg.com/vi/cZfNCFIAxaM/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 46 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=cZfNCFIAxaM"
+  },
+  {
+   "title": "47 серия",
+   "titleFooter": "1 ч 29 мин",
+   "image": "https://i.ytimg.com/vi/NvGojwPpQx4/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 47 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=NvGojwPpQx4"
+  },
+  {
+   "title": "48 серия",
+   "titleFooter": "1 ч 39 мин",
+   "image": "https://i.ytimg.com/vi/OqtzYmjGFS4/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 48 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=OqtzYmjGFS4"
+  },
+  {
+   "title": "49 серия",
+   "titleFooter": "1 ч 31 мин",
+   "image": "https://i.ytimg.com/vi/e5P4uA_Hyu4/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 49 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=e5P4uA_Hyu4"
+  },
+  {
+   "title": "50 серия",
+   "titleFooter": "1 ч 25 мин",
+   "image": "https://i.ytimg.com/vi/IJV-4ulFX_o/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 50 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=IJV-4ulFX_o"
+  },
+  {
+   "title": "51 серия",
+   "titleFooter": "1 ч 41 мин",
+   "image": "https://i.ytimg.com/vi/j6GCrphT2ao/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 51 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=j6GCrphT2ao"
+  },
+  {
+   "title": "52 серия",
+   "titleFooter": "1 ч 31 мин",
+   "image": "https://i.ytimg.com/vi/89Td8D78V_I/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 52 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=89Td8D78V_I"
+  },
+  {
+   "title": "53 серия",
+   "titleFooter": "1 ч 43 мин",
+   "image": "https://i.ytimg.com/vi/WOKPBlugYc0/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 53 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=WOKPBlugYc0"
+  },
+  {
+   "title": "54 серия",
+   "titleFooter": "1 ч 27 мин",
+   "image": "https://i.ytimg.com/vi/A8kkCFLCPPU/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 54 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=A8kkCFLCPPU"
+  },
+  {
+   "title": "55 серия",
+   "titleFooter": "1 ч 32 мин",
+   "image": "https://i.ytimg.com/vi/LrPHycxcavc/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 55 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=LrPHycxcavc"
+  },
+  {
+   "title": "56 серия",
+   "titleFooter": "1 ч 36 мин",
+   "image": "https://i.ytimg.com/vi/bnBRoxZvnSw/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 56 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=bnBRoxZvnSw"
+  },
+  {
+   "title": "57 серия",
+   "titleFooter": "1 ч 28 мин",
+   "image": "https://i.ytimg.com/vi/q1eIrF4oEE0/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 57 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=q1eIrF4oEE0"
+  },
+  {
+   "title": "58 серия",
+   "titleFooter": "1 ч 32 мин",
+   "image": "https://i.ytimg.com/vi/J2IB1ov5iHw/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 58 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=J2IB1ov5iHw"
+  },
+  {
+   "title": "59 серия",
+   "titleFooter": "1 ч 25 мин",
+   "image": "https://i.ytimg.com/vi/TbAIx1gmYwY/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 59 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=TbAIx1gmYwY"
+  },
+  {
+   "title": "60 серия",
+   "titleFooter": "1 ч 33 мин",
+   "image": "https://i.ytimg.com/vi/zZFABSs8_4Y/mqdefault.jpg",
+   "playerLabel": "Лейла: Жизнь, любовь… · 60 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=zZFABSs8_4Y"
+  }
+ ]
+}

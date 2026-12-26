@@ -1,0 +1,62 @@
+{
+ "type": "list",
+ "headline": "Бумажный дом",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "2 ч 9 мин",
+   "image": "https://i.ytimg.com/vi/RmlP5G5ynBg/mqdefault.jpg",
+   "playerLabel": "Бумажный дом · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=RmlP5G5ynBg"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "2 ч 1 мин",
+   "image": "https://i.ytimg.com/vi/YmARzyRKbiM/mqdefault.jpg",
+   "playerLabel": "Бумажный дом · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=YmARzyRKbiM"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "2 ч 18 мин",
+   "image": "https://i.ytimg.com/vi/LZNKr9OAw9Q/mqdefault.jpg",
+   "playerLabel": "Бумажный дом · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=LZNKr9OAw9Q"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "2 ч 17 мин",
+   "image": "https://i.ytimg.com/vi/kWE3sVZiotM/mqdefault.jpg",
+   "playerLabel": "Бумажный дом · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=kWE3sVZiotM"
+  },
+  {
+   "title": "5 серия",
+   "titleFooter": "2 ч 27 мин",
+   "image": "https://i.ytimg.com/vi/Us1voGPN_Po/mqdefault.jpg",
+   "playerLabel": "Бумажный дом · 5 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Us1voGPN_Po"
+  },
+  {
+   "title": "6 серия",
+   "titleFooter": "2 ч 23 мин",
+   "image": "https://i.ytimg.com/vi/5q4rG3-Pjh0/mqdefault.jpg",
+   "playerLabel": "Бумажный дом · 6 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=5q4rG3-Pjh0"
+  },
+  {
+   "title": "7 серия",
+   "titleFooter": "2 ч 7 мин",
+   "image": "https://i.ytimg.com/vi/ipFeAQ0JR2I/mqdefault.jpg",
+   "playerLabel": "Бумажный дом · 7 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ipFeAQ0JR2I"
+  }
+ ]
+}

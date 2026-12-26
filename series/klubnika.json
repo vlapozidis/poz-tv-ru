@@ -1,0 +1,174 @@
+{
+ "type": "list",
+ "headline": "Запах клубники",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "1 ч 32 мин",
+   "image": "https://i.ytimg.com/vi/6Gywzhg6DKE/mqdefault.jpg",
+   "playerLabel": "Запах клубники · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=6Gywzhg6DKE"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "1 ч 29 мин",
+   "image": "https://i.ytimg.com/vi/PMr4SyLsL_8/mqdefault.jpg",
+   "playerLabel": "Запах клубники · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=PMr4SyLsL_8"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "1 ч 39 мин",
+   "image": "https://i.ytimg.com/vi/DeQInTQ4Bhw/mqdefault.jpg",
+   "playerLabel": "Запах клубники · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=DeQInTQ4Bhw"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "1 ч 38 мин",
+   "image": "https://i.ytimg.com/vi/ambA3RSz0vc/mqdefault.jpg",
+   "playerLabel": "Запах клубники · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ambA3RSz0vc"
+  },
+  {
+   "title": "5 серия",
+   "titleFooter": "1 ч 42 мин",
+   "image": "https://i.ytimg.com/vi/qKlDdVOAtXs/mqdefault.jpg",
+   "playerLabel": "Запах клубники · 5 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=qKlDdVOAtXs"
+  },
+  {
+   "title": "6 серия",
+   "titleFooter": "1 ч 43 мин",
+   "image": "https://i.ytimg.com/vi/rTx8brU9frE/mqdefault.jpg",
+   "playerLabel": "Запах клубники · 6 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=rTx8brU9frE"
+  },
+  {
+   "title": "7 серия",
+   "titleFooter": "1 ч 43 мин",
+   "image": "https://i.ytimg.com/vi/kgztZWYyP0g/mqdefault.jpg",
+   "playerLabel": "Запах клубники · 7 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=kgztZWYyP0g"
+  },
+  {
+   "title": "8 серия",
+   "titleFooter": "1 ч 52 мин",
+   "image": "https://i.ytimg.com/vi/NSWk5FRrsDc/mqdefault.jpg",
+   "playerLabel": "Запах клубники · 8 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=NSWk5FRrsDc"
+  },
+  {
+   "title": "9 серия",
+   "titleFooter": "1 ч 50 мин",
+   "image": "https://i.ytimg.com/vi/JmZPnQNvnks/mqdefault.jpg",
+   "playerLabel": "Запах клубники · 9 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=JmZPnQNvnks"
+  },
+  {
+   "title": "10 серия",
+   "titleFooter": "1 ч 45 мин",
+   "image": "https://i.ytimg.com/vi/4FEPkBthBbA/mqdefault.jpg",
+   "playerLabel": "Запах клубники · 10 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=4FEPkBthBbA"
+  },
+  {
+   "title": "11 серия",
+   "titleFooter": "1 ч 49 мин",
+   "image": "https://i.ytimg.com/vi/l7mH0cQeeoY/mqdefault.jpg",
+   "playerLabel": "Запах клубники · 11 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=l7mH0cQeeoY"
+  },
+  {
+   "title": "12 серия",
+   "titleFooter": "1 ч 40 мин",
+   "image": "https://i.ytimg.com/vi/1Nbnz9ywbwE/mqdefault.jpg",
+   "playerLabel": "Запах клубники · 12 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=1Nbnz9ywbwE"
+  },
+  {
+   "title": "13 серия",
+   "titleFooter": "1 ч 52 мин",
+   "image": "https://i.ytimg.com/vi/M0Jf7CGx8do/mqdefault.jpg",
+   "playerLabel": "Запах клубники · 13 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=M0Jf7CGx8do"
+  },
+  {
+   "title": "14 серия",
+   "titleFooter": "1 ч 45 мин",
+   "image": "https://i.ytimg.com/vi/ARkcGWQV3KA/mqdefault.jpg",
+   "playerLabel": "Запах клубники · 14 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ARkcGWQV3KA"
+  },
+  {
+   "title": "15 серия",
+   "titleFooter": "2 ч 0 мин",
+   "image": "https://i.ytimg.com/vi/23FdYo1bJt0/mqdefault.jpg",
+   "playerLabel": "Запах клубники · 15 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=23FdYo1bJt0"
+  },
+  {
+   "title": "16 серия",
+   "titleFooter": "1 ч 52 мин",
+   "image": "https://i.ytimg.com/vi/CigDM-XLCrY/mqdefault.jpg",
+   "playerLabel": "Запах клубники · 16 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=CigDM-XLCrY"
+  },
+  {
+   "title": "17 серия",
+   "titleFooter": "1 ч 53 мин",
+   "image": "https://i.ytimg.com/vi/_ZzdAKjSKSk/mqdefault.jpg",
+   "playerLabel": "Запах клубники · 17 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=_ZzdAKjSKSk"
+  },
+  {
+   "title": "18 серия",
+   "titleFooter": "1 ч 49 мин",
+   "image": "https://i.ytimg.com/vi/dOJq9KkVXGA/mqdefault.jpg",
+   "playerLabel": "Запах клубники · 18 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=dOJq9KkVXGA"
+  },
+  {
+   "title": "19 серия",
+   "titleFooter": "1 ч 48 мин",
+   "image": "https://i.ytimg.com/vi/cOoUnoL9La8/mqdefault.jpg",
+   "playerLabel": "Запах клубники · 19 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=cOoUnoL9La8"
+  },
+  {
+   "title": "20 серия",
+   "titleFooter": "1 ч 48 мин",
+   "image": "https://i.ytimg.com/vi/I3pLEt8kP_M/mqdefault.jpg",
+   "playerLabel": "Запах клубники · 20 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=I3pLEt8kP_M"
+  },
+  {
+   "title": "21 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/6kA2QF5tmHE/mqdefault.jpg",
+   "playerLabel": "Запах клубники · 21 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=6kA2QF5tmHE"
+  },
+  {
+   "title": "22 серия",
+   "titleFooter": "1 ч 38 мин",
+   "image": "https://i.ytimg.com/vi/PLR_QIjoa30/mqdefault.jpg",
+   "playerLabel": "Запах клубники · 22 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=PLR_QIjoa30"
+  },
+  {
+   "title": "23 серия",
+   "titleFooter": "1 ч 45 мин",
+   "image": "https://i.ytimg.com/vi/pWb4RS-ZR1Y/mqdefault.jpg",
+   "playerLabel": "Запах клубники · 23 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=pWb4RS-ZR1Y"
+  }
+ ]
+}

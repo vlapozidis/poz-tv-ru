@@ -1,0 +1,83 @@
+{
+ "type": "list",
+ "headline": "Гений",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "2 ч 17 мин",
+   "image": "https://i.ytimg.com/vi/F_Uy8o1RmDo/mqdefault.jpg",
+   "playerLabel": "Гений · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=F_Uy8o1RmDo"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "1 ч 56 мин",
+   "image": "https://i.ytimg.com/vi/3etHlbysPvg/mqdefault.jpg",
+   "playerLabel": "Гений · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=3etHlbysPvg"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "2 ч 7 мин",
+   "image": "https://i.ytimg.com/vi/7w4jBTNhEoM/mqdefault.jpg",
+   "playerLabel": "Гений · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=7w4jBTNhEoM"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "2 ч 7 мин",
+   "image": "https://i.ytimg.com/vi/i9SEvg0LqAA/mqdefault.jpg",
+   "playerLabel": "Гений · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=i9SEvg0LqAA"
+  },
+  {
+   "title": "5 серия",
+   "titleFooter": "2 ч 14 мин",
+   "image": "https://i.ytimg.com/vi/7bPpEmsO4z0/mqdefault.jpg",
+   "playerLabel": "Гений · 5 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=7bPpEmsO4z0"
+  },
+  {
+   "title": "6 серия",
+   "titleFooter": "2 ч 8 мин",
+   "image": "https://i.ytimg.com/vi/6RPNC9pDkKo/mqdefault.jpg",
+   "playerLabel": "Гений · 6 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=6RPNC9pDkKo"
+  },
+  {
+   "title": "7 серия",
+   "titleFooter": "2 ч 14 мин",
+   "image": "https://i.ytimg.com/vi/B8ziPjkzh9M/mqdefault.jpg",
+   "playerLabel": "Гений · 7 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=B8ziPjkzh9M"
+  },
+  {
+   "title": "8 серия",
+   "titleFooter": "2 ч 16 мин",
+   "image": "https://i.ytimg.com/vi/USyV3_ibBqo/mqdefault.jpg",
+   "playerLabel": "Гений · 8 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=USyV3_ibBqo"
+  },
+  {
+   "title": "9 серия",
+   "titleFooter": "2 ч 14 мин",
+   "image": "https://i.ytimg.com/vi/NgJGwg4VyYo/mqdefault.jpg",
+   "playerLabel": "Гений · 9 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=NgJGwg4VyYo"
+  },
+  {
+   "title": "10 серия",
+   "titleFooter": "2 ч 16 мин",
+   "image": "https://i.ytimg.com/vi/i_bgbVXDLP0/mqdefault.jpg",
+   "playerLabel": "Гений · 10 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=i_bgbVXDLP0"
+  }
+ ]
+}

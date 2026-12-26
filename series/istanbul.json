@@ -1,0 +1,195 @@
+{
+ "type": "list",
+ "headline": "Стамбульская невеста",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "2 ч 14 мин",
+   "image": "https://i.ytimg.com/vi/P32d7qJMo7Y/mqdefault.jpg",
+   "playerLabel": "Стамбульская невеста · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=P32d7qJMo7Y"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "2 ч 16 мин",
+   "image": "https://i.ytimg.com/vi/Upbusyjd2YA/mqdefault.jpg",
+   "playerLabel": "Стамбульская невеста · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Upbusyjd2YA"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "2 ч 22 мин",
+   "image": "https://i.ytimg.com/vi/6SzPJbH1mvg/mqdefault.jpg",
+   "playerLabel": "Стамбульская невеста · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=6SzPJbH1mvg"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "2 ч 16 мин",
+   "image": "https://i.ytimg.com/vi/t8idUoQToms/mqdefault.jpg",
+   "playerLabel": "Стамбульская невеста · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=t8idUoQToms"
+  },
+  {
+   "title": "5 серия",
+   "titleFooter": "2 ч 14 мин",
+   "image": "https://i.ytimg.com/vi/zB9UDxKCJsQ/mqdefault.jpg",
+   "playerLabel": "Стамбульская невеста · 5 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=zB9UDxKCJsQ"
+  },
+  {
+   "title": "6 серия",
+   "titleFooter": "2 ч 9 мин",
+   "image": "https://i.ytimg.com/vi/yLJKiEimH3s/mqdefault.jpg",
+   "playerLabel": "Стамбульская невеста · 6 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=yLJKiEimH3s"
+  },
+  {
+   "title": "7 серия",
+   "titleFooter": "2 ч 12 мин",
+   "image": "https://i.ytimg.com/vi/OeK60_H_i1U/mqdefault.jpg",
+   "playerLabel": "Стамбульская невеста · 7 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=OeK60_H_i1U"
+  },
+  {
+   "title": "8 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/sTAj5w8D9-Q/mqdefault.jpg",
+   "playerLabel": "Стамбульская невеста · 8 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=sTAj5w8D9-Q"
+  },
+  {
+   "title": "9 серия",
+   "titleFooter": "2 ч 18 мин",
+   "image": "https://i.ytimg.com/vi/yC4hiuxvN1M/mqdefault.jpg",
+   "playerLabel": "Стамбульская невеста · 9 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=yC4hiuxvN1M"
+  },
+  {
+   "title": "10 серия",
+   "titleFooter": "2 ч 2 мин",
+   "image": "https://i.ytimg.com/vi/0CBLQslsqUc/mqdefault.jpg",
+   "playerLabel": "Стамбульская невеста · 10 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=0CBLQslsqUc"
+  },
+  {
+   "title": "11 серия",
+   "titleFooter": "2 ч 12 мин",
+   "image": "https://i.ytimg.com/vi/u-YxRC4bxDo/mqdefault.jpg",
+   "playerLabel": "Стамбульская невеста · 11 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=u-YxRC4bxDo"
+  },
+  {
+   "title": "12 серия",
+   "titleFooter": "2 ч 20 мин",
+   "image": "https://i.ytimg.com/vi/pQ5TAD9I-O8/mqdefault.jpg",
+   "playerLabel": "Стамбульская невеста · 12 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=pQ5TAD9I-O8"
+  },
+  {
+   "title": "13 серия",
+   "titleFooter": "2 ч 19 мин",
+   "image": "https://i.ytimg.com/vi/hndCg59GVPI/mqdefault.jpg",
+   "playerLabel": "Стамбульская невеста · 13 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=hndCg59GVPI"
+  },
+  {
+   "title": "14 серия",
+   "titleFooter": "2 ч 26 мин",
+   "image": "https://i.ytimg.com/vi/nn_1bA7UxQs/mqdefault.jpg",
+   "playerLabel": "Стамбульская невеста · 14 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=nn_1bA7UxQs"
+  },
+  {
+   "title": "15 серия",
+   "titleFooter": "2 ч 18 мин",
+   "image": "https://i.ytimg.com/vi/tX2gEYT6vsU/mqdefault.jpg",
+   "playerLabel": "Стамбульская невеста · 15 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=tX2gEYT6vsU"
+  },
+  {
+   "title": "16 серия",
+   "titleFooter": "2 ч 22 мин",
+   "image": "https://i.ytimg.com/vi/bL5yMqv7ADg/mqdefault.jpg",
+   "playerLabel": "Стамбульская невеста · 16 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=bL5yMqv7ADg"
+  },
+  {
+   "title": "17 серия",
+   "titleFooter": "2 ч 24 мин",
+   "image": "https://i.ytimg.com/vi/g1KFaOAPAzg/mqdefault.jpg",
+   "playerLabel": "Стамбульская невеста · 17 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=g1KFaOAPAzg"
+  },
+  {
+   "title": "18 серия",
+   "titleFooter": "2 ч 28 мин",
+   "image": "https://i.ytimg.com/vi/cngjtueX3Zw/mqdefault.jpg",
+   "playerLabel": "Стамбульская невеста · 18 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=cngjtueX3Zw"
+  },
+  {
+   "title": "19 серия",
+   "titleFooter": "2 ч 18 мин",
+   "image": "https://i.ytimg.com/vi/zlPLjizrYxc/mqdefault.jpg",
+   "playerLabel": "Стамбульская невеста · 19 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=zlPLjizrYxc"
+  },
+  {
+   "title": "20 серия",
+   "titleFooter": "2 ч 14 мин",
+   "image": "https://i.ytimg.com/vi/JQq8LHGcAqA/mqdefault.jpg",
+   "playerLabel": "Стамбульская невеста · 20 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=JQq8LHGcAqA"
+  },
+  {
+   "title": "21 серия",
+   "titleFooter": "2 ч 27 мин",
+   "image": "https://i.ytimg.com/vi/bgiaqdsKNKc/mqdefault.jpg",
+   "playerLabel": "Стамбульская невеста · 21 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=bgiaqdsKNKc"
+  },
+  {
+   "title": "22 серия",
+   "titleFooter": "2 ч 20 мин",
+   "image": "https://i.ytimg.com/vi/V3B_jXa3dQI/mqdefault.jpg",
+   "playerLabel": "Стамбульская невеста · 22 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=V3B_jXa3dQI"
+  },
+  {
+   "title": "23 серия",
+   "titleFooter": "2 ч 23 мин",
+   "image": "https://i.ytimg.com/vi/2E7_zsYaUGw/mqdefault.jpg",
+   "playerLabel": "Стамбульская невеста · 23 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=2E7_zsYaUGw"
+  },
+  {
+   "title": "24 серия",
+   "titleFooter": "2 ч 21 мин",
+   "image": "https://i.ytimg.com/vi/iSrTiz8nOiI/mqdefault.jpg",
+   "playerLabel": "Стамбульская невеста · 24 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=iSrTiz8nOiI"
+  },
+  {
+   "title": "25 серия",
+   "titleFooter": "2 ч 29 мин",
+   "image": "https://i.ytimg.com/vi/SQIW5NDYFmI/mqdefault.jpg",
+   "playerLabel": "Стамбульская невеста · 25 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=SQIW5NDYFmI"
+  },
+  {
+   "title": "26 серия",
+   "titleFooter": "2 ч 9 мин",
+   "image": "https://i.ytimg.com/vi/Vb3UBo6j-tI/mqdefault.jpg",
+   "playerLabel": "Стамбульская невеста · 26 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Vb3UBo6j-tI"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "type": "list",
+ "headline": "Лжец",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "40 мин",
+   "image": "https://i.ytimg.com/vi/15PWdxGyjYM/mqdefault.jpg",
+   "playerLabel": "Лжец · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=15PWdxGyjYM"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "35 мин",
+   "image": "https://i.ytimg.com/vi/DAj2R8jroSc/mqdefault.jpg",
+   "playerLabel": "Лжец · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=DAj2R8jroSc"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "37 мин",
+   "image": "https://i.ytimg.com/vi/GH7sXWJXR6o/mqdefault.jpg",
+   "playerLabel": "Лжец · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=GH7sXWJXR6o"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "52 мин",
+   "image": "https://i.ytimg.com/vi/IspQ-kvZWVI/mqdefault.jpg",
+   "playerLabel": "Лжец · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=IspQ-kvZWVI"
+  },
+  {
+   "title": "5 серия",
+   "titleFooter": "48 мин",
+   "image": "https://i.ytimg.com/vi/I56jpNTqb5Q/mqdefault.jpg",
+   "playerLabel": "Лжец · 5 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=I56jpNTqb5Q"
+  },
+  {
+   "title": "6 серия",
+   "titleFooter": "38 мин",
+   "image": "https://i.ytimg.com/vi/5KVEw2l-6e4/mqdefault.jpg",
+   "playerLabel": "Лжец · 6 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=5KVEw2l-6e4"
+  },
+  {
+   "title": "7 серия",
+   "titleFooter": "38 мин",
+   "image": "https://i.ytimg.com/vi/QGjb5TUblTk/mqdefault.jpg",
+   "playerLabel": "Лжец · 7 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=QGjb5TUblTk"
+  },
+  {
+   "title": "8 серия",
+   "titleFooter": "38 мин",
+   "image": "https://i.ytimg.com/vi/7s7c6tXc1so/mqdefault.jpg",
+   "playerLabel": "Лжец · 8 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=7s7c6tXc1so"
+  }
+ ]
+}

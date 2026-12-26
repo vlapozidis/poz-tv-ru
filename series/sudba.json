@@ -1,0 +1,20 @@
+{
+ "type": "list",
+ "headline": "Игра моей судьбы",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "Все серии подряд",
+   "titleFooter": "58 ч 34 мин",
+   "image": "https://i.ytimg.com/vi/rpXZCIqMcLg/mqdefault.jpg",
+   "playerLabel": "Игра моей судьбы · Все серии подряд",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=rpXZCIqMcLg"
+  }
+ ]
+}

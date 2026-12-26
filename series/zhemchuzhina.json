@@ -1,0 +1,20 @@
+{
+ "type": "list",
+ "headline": "Чёрная жемчужина",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "Все серии подряд",
+   "titleFooter": "45 ч 56 мин",
+   "image": "https://i.ytimg.com/vi/n4kZ3CtSZis/mqdefault.jpg",
+   "playerLabel": "Чёрная жемчужина · Все серии подряд",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=n4kZ3CtSZis"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "type": "list",
+ "headline": "Сельская красавица",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "1 ч 58 мин",
+   "image": "https://i.ytimg.com/vi/vh_Km0cLk5c/mqdefault.jpg",
+   "playerLabel": "Сельская красавица · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=vh_Km0cLk5c"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "1 ч 45 мин",
+   "image": "https://i.ytimg.com/vi/qTdmbjtPdr8/mqdefault.jpg",
+   "playerLabel": "Сельская красавица · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=qTdmbjtPdr8"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "1 ч 37 мин",
+   "image": "https://i.ytimg.com/vi/JGeZyLMYeJY/mqdefault.jpg",
+   "playerLabel": "Сельская красавица · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=JGeZyLMYeJY"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "1 ч 39 мин",
+   "image": "https://i.ytimg.com/vi/rRw2F-kyxQU/mqdefault.jpg",
+   "playerLabel": "Сельская красавица · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=rRw2F-kyxQU"
+  },
+  {
+   "title": "5 серия",
+   "titleFooter": "1 ч 42 мин",
+   "image": "https://i.ytimg.com/vi/dHbljuagIFg/mqdefault.jpg",
+   "playerLabel": "Сельская красавица · 5 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=dHbljuagIFg"
+  },
+  {
+   "title": "6 серия",
+   "titleFooter": "1 ч 42 мин",
+   "image": "https://i.ytimg.com/vi/XyDjl9LjLOA/mqdefault.jpg",
+   "playerLabel": "Сельская красавица · 6 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=XyDjl9LjLOA"
+  },
+  {
+   "title": "7 серия",
+   "titleFooter": "1 ч 29 мин",
+   "image": "https://i.ytimg.com/vi/__Yz8gUN_Uc/mqdefault.jpg",
+   "playerLabel": "Сельская красавица · 7 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=__Yz8gUN_Uc"
+  },
+  {
+   "title": "8 серия",
+   "titleFooter": "1 ч 38 мин",
+   "image": "https://i.ytimg.com/vi/d6LBqN0bPAk/mqdefault.jpg",
+   "playerLabel": "Сельская красавица · 8 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=d6LBqN0bPAk"
+  },
+  {
+   "title": "9 серия",
+   "titleFooter": "1 ч 36 мин",
+   "image": "https://i.ytimg.com/vi/bbvsyHDSR_0/mqdefault.jpg",
+   "playerLabel": "Сельская красавица · 9 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=bbvsyHDSR_0"
+  },
+  {
+   "title": "10 серия",
+   "titleFooter": "1 ч 54 мин",
+   "image": "https://i.ytimg.com/vi/2RgWJAkN4GA/mqdefault.jpg",
+   "playerLabel": "Сельская красавица · 10 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=2RgWJAkN4GA"
+  },
+  {
+   "title": "11 серия",
+   "titleFooter": "1 ч 47 мин",
+   "image": "https://i.ytimg.com/vi/mSKMGSaEo0k/mqdefault.jpg",
+   "playerLabel": "Сельская красавица · 11 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=mSKMGSaEo0k"
+  },
+  {
+   "title": "12 серия",
+   "titleFooter": "1 ч 57 мин",
+   "image": "https://i.ytimg.com/vi/QNBZge_KK0s/mqdefault.jpg",
+   "playerLabel": "Сельская красавица · 12 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=QNBZge_KK0s"
+  },
+  {
+   "title": "13 серия",
+   "titleFooter": "1 ч 41 мин",
+   "image": "https://i.ytimg.com/vi/y-EYPiGvMhk/mqdefault.jpg",
+   "playerLabel": "Сельская красавица · 13 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=y-EYPiGvMhk"
+  },
+  {
+   "title": "14 серия",
+   "titleFooter": "1 ч 56 мин",
+   "image": "https://i.ytimg.com/vi/CBDpA2VF9-U/mqdefault.jpg",
+   "playerLabel": "Сельская красавица · 14 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=CBDpA2VF9-U"
+  }
+ ]
+}

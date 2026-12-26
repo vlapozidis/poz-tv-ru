@@ -1,0 +1,20 @@
+{
+ "type": "list",
+ "headline": "Случайная любовь",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "4 ч 38 мин",
+   "image": "https://i.ytimg.com/vi/xTOM0tSGWFM/mqdefault.jpg",
+   "playerLabel": "Случайная любовь · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=xTOM0tSGWFM"
+  }
+ ]
+}

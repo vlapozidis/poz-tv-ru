@@ -1,0 +1,20 @@
+{
+ "type": "list",
+ "headline": "Моя мама",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "Все серии подряд",
+   "titleFooter": "62 ч 36 мин",
+   "image": "https://i.ytimg.com/vi/ljjaPmpx9R4/mqdefault.jpg",
+   "playerLabel": "Моя мама · Все серии подряд",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ljjaPmpx9R4"
+  }
+ ]
+}

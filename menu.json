@@ -571,6 +571,400 @@
    }
   },
   {
+   "icon": "favorite",
+   "label": "Турецкие сериалы",
+   "extensionLabel": "20",
+   "data": {
+    "type": "list",
+    "headline": "Турецкие сериалы",
+    "template": {
+     "type": "default",
+     "layout": "0,0,6,1",
+     "color": "msx-glass",
+     "imageFiller": "cover",
+     "imageWidth": 1.6
+    },
+    "items": [
+     {
+      "title": "Стамбульская невеста",
+      "titleFooter": "Русская озвучка · 26 серий",
+      "image": "https://i.ytimg.com/vi/P32d7qJMo7Y/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/istanbul.json"
+     },
+     {
+      "title": "Запах клубники",
+      "titleFooter": "Русская озвучка · 23 серии",
+      "image": "https://i.ytimg.com/vi/6Gywzhg6DKE/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/klubnika.json"
+     },
+     {
+      "title": "Дочь посла",
+      "titleFooter": "Русская озвучка · 3 серии",
+      "image": "https://i.ytimg.com/vi/ZVaDS40JgJE/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/doch-posla.json"
+     },
+     {
+      "title": "Лейла: Жизнь, любовь…",
+      "titleFooter": "Русская озвучка · 60 серий",
+      "image": "https://i.ytimg.com/vi/G10IJopsbGw/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/leyla.json"
+     },
+     {
+      "title": "Дурнушка",
+      "titleFooter": "Русская озвучка · 33 серии",
+      "image": "https://i.ytimg.com/vi/BKLQi6LkMZ4/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/durnushka.json"
+     },
+     {
+      "title": "Бумажный дом",
+      "titleFooter": "Русская озвучка · 7 серий",
+      "image": "https://i.ytimg.com/vi/RmlP5G5ynBg/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/bumazhny-dom.json"
+     },
+     {
+      "title": "Ребёнок",
+      "titleFooter": "Русская озвучка · 18 серий",
+      "image": "https://i.ytimg.com/vi/tDEmVDu1wfY/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/rebenok.json"
+     },
+     {
+      "title": "Гений",
+      "titleFooter": "Русская озвучка · 10 серий",
+      "image": "https://i.ytimg.com/vi/F_Uy8o1RmDo/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/geniy.json"
+     },
+     {
+      "title": "Высшее общество",
+      "titleFooter": "Русская озвучка · 10 серий",
+      "image": "https://i.ytimg.com/vi/3-BqG3sVuJs/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/vysshee.json"
+     },
+     {
+      "title": "Сельская красавица",
+      "titleFooter": "Русская озвучка · 14 серий",
+      "image": "https://i.ytimg.com/vi/vh_Km0cLk5c/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/krasavica.json"
+     },
+     {
+      "title": "Новая невеста",
+      "titleFooter": "Русская озвучка · 7 серий",
+      "image": "https://i.ytimg.com/vi/dRRgxzPkVNc/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/nevesta.json"
+     },
+     {
+      "title": "Лжец",
+      "titleFooter": "Русская озвучка · 8 серий",
+      "image": "https://i.ytimg.com/vi/15PWdxGyjYM/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/lzhec.json"
+     },
+     {
+      "title": "Я так долго тебя ждал",
+      "titleFooter": "Русская озвучка · 6 серий",
+      "image": "https://i.ytimg.com/vi/23FHI0h1k3E/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/zhdal.json"
+     },
+     {
+      "title": "Дорогое прошлое",
+      "titleFooter": "Русская озвучка · 4 серии",
+      "image": "https://i.ytimg.com/vi/uvlIKWlEPrM/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/proshloe.json"
+     },
+     {
+      "title": "И в печали, и в радости",
+      "titleFooter": "Русская озвучка · 6 серий",
+      "image": "https://i.ytimg.com/vi/w6KNJ6qIGYY/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/pechal.json"
+     },
+     {
+      "title": "Случайная любовь",
+      "titleFooter": "Русская озвучка · 1 серия",
+      "image": "https://i.ytimg.com/vi/xTOM0tSGWFM/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/sluchay.json"
+     },
+     {
+      "title": "Моя мама",
+      "titleFooter": "Русская озвучка · все серии",
+      "image": "https://i.ytimg.com/vi/ljjaPmpx9R4/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/mama.json"
+     },
+     {
+      "title": "Игра моей судьбы",
+      "titleFooter": "Русская озвучка · все серии",
+      "image": "https://i.ytimg.com/vi/rpXZCIqMcLg/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/sudba.json"
+     },
+     {
+      "title": "Дворик",
+      "titleFooter": "Русская озвучка · все серии",
+      "image": "https://i.ytimg.com/vi/-4fsTeYIuC0/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/dvorik.json"
+     },
+     {
+      "title": "Чёрная жемчужина",
+      "titleFooter": "Русская озвучка · все серии",
+      "image": "https://i.ytimg.com/vi/n4kZ3CtSZis/mqdefault.jpg",
+      "action": "content:https://vlapozidis.github.io/poz-tv-ru/series/zhemchuzhina.json"
+     }
+    ]
+   }
+  },
+  {
+   "icon": "local-movies",
+   "label": "Зарубежные фильмы",
+   "extensionLabel": "34",
+   "data": {
+    "type": "list",
+    "headline": "Зарубежные фильмы",
+    "template": {
+     "type": "default",
+     "layout": "0,0,6,1",
+     "color": "msx-glass",
+     "imageFiller": "cover",
+     "imageWidth": 1.6
+    },
+    "items": [
+     {
+      "title": "Месть сталкера",
+      "titleFooter": "Фильм · 1 ч 28 мин",
+      "image": "https://i.ytimg.com/vi/TfG4nmkXyKw/mqdefault.jpg",
+      "playerLabel": "Месть сталкера",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=TfG4nmkXyKw"
+     },
+     {
+      "title": "Древний человек",
+      "titleFooter": "Фантастика · 1 ч 42 мин",
+      "image": "https://i.ytimg.com/vi/i0HUoGm9-eE/mqdefault.jpg",
+      "playerLabel": "Древний человек",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=i0HUoGm9-eE"
+     },
+     {
+      "title": "Домик в глуши",
+      "titleFooter": "Триллер · 1 ч 23 мин",
+      "image": "https://i.ytimg.com/vi/hjZxv4mXtZ8/mqdefault.jpg",
+      "playerLabel": "Домик в глуши",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=hjZxv4mXtZ8"
+     },
+     {
+      "title": "Сигнал из космоса",
+      "titleFooter": "Фантастика · 1 ч 23 мин",
+      "image": "https://i.ytimg.com/vi/VsLyFNnlZaE/mqdefault.jpg",
+      "playerLabel": "Сигнал из космоса",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=VsLyFNnlZaE"
+     },
+     {
+      "title": "Секретный агент на задании",
+      "titleFooter": "Боевик · 1 ч 25 мин",
+      "image": "https://i.ytimg.com/vi/BInEsSBtJlo/mqdefault.jpg",
+      "playerLabel": "Секретный агент на задании",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=BInEsSBtJlo"
+     },
+     {
+      "title": "Тюряга для блогера",
+      "titleFooter": "Фильм · 1 ч 9 мин",
+      "image": "https://i.ytimg.com/vi/DJ7lc89CP9o/mqdefault.jpg",
+      "playerLabel": "Тюряга для блогера",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=DJ7lc89CP9o"
+     },
+     {
+      "title": "Атака рептилоидов начинается",
+      "titleFooter": "Боевик · 1 ч 27 мин",
+      "image": "https://i.ytimg.com/vi/eaWIuJkSRRQ/mqdefault.jpg",
+      "playerLabel": "Атака рептилоидов начинается",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=eaWIuJkSRRQ"
+     },
+     {
+      "title": "Гигантские крокодилы атакуют…",
+      "titleFooter": "Боевик · 1 ч 22 мин",
+      "image": "https://i.ytimg.com/vi/yDuQn9S-tRE/mqdefault.jpg",
+      "playerLabel": "Гигантские крокодилы атакуют…",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=yDuQn9S-tRE"
+     },
+     {
+      "title": "День сурка по американски",
+      "titleFooter": "Боевик · 1 ч 44 мин",
+      "image": "https://i.ytimg.com/vi/P74vxBdY_W8/mqdefault.jpg",
+      "playerLabel": "День сурка по американски",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=P74vxBdY_W8"
+     },
+     {
+      "title": "Мир на пороге ядерной войны",
+      "titleFooter": "Боевик · 1 ч 25 мин",
+      "image": "https://i.ytimg.com/vi/VGlE7TYEBMw/mqdefault.jpg",
+      "playerLabel": "Мир на пороге ядерной войны",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=VGlE7TYEBMw"
+     },
+     {
+      "title": "Извержение вулкана застало их…",
+      "titleFooter": "Фильм · 1 ч 32 мин",
+      "image": "https://i.ytimg.com/vi/ZOgBHLok7mA/mqdefault.jpg",
+      "playerLabel": "Извержение вулкана застало их…",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=ZOgBHLok7mA"
+     },
+     {
+      "title": "Невероятные приключения людей с…",
+      "titleFooter": "Фильм · 1 ч 37 мин",
+      "image": "https://i.ytimg.com/vi/QXUp3scc59k/mqdefault.jpg",
+      "playerLabel": "Невероятные приключения людей с…",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=QXUp3scc59k"
+     },
+     {
+      "title": "Они смогли посмотреть сегодня в…",
+      "titleFooter": "Фантастика · 1 ч 41 мин",
+      "image": "https://i.ytimg.com/vi/qYUxeRS-sQk/mqdefault.jpg",
+      "playerLabel": "Они смогли посмотреть сегодня в…",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=qYUxeRS-sQk"
+     },
+     {
+      "title": "Храбрые солдаты сражаются с…",
+      "titleFooter": "Боевик · 1 ч 22 мин",
+      "image": "https://i.ytimg.com/vi/2vFkYsML36M/mqdefault.jpg",
+      "playerLabel": "Храбрые солдаты сражаются с…",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=2vFkYsML36M"
+     },
+     {
+      "title": "Они пробудили Мумию",
+      "titleFooter": "Фильм · 1 ч 19 мин",
+      "image": "https://i.ytimg.com/vi/8vaM9ylbeg4/mqdefault.jpg",
+      "playerLabel": "Они пробудили Мумию",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=8vaM9ylbeg4"
+     },
+     {
+      "title": "Любовь по испански",
+      "titleFooter": "Фильм · 1 ч 50 мин",
+      "image": "https://i.ytimg.com/vi/AHdX4mqc-yI/mqdefault.jpg",
+      "playerLabel": "Любовь по испански",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=AHdX4mqc-yI"
+     },
+     {
+      "title": "Невероятные приключения",
+      "titleFooter": "Боевик · 1 ч 37 мин",
+      "image": "https://i.ytimg.com/vi/b_XPPKPgB2U/mqdefault.jpg",
+      "playerLabel": "Невероятные приключения",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=b_XPPKPgB2U"
+     },
+     {
+      "title": "Пиратские сокровища",
+      "titleFooter": "Приключения · 1 ч 33 мин",
+      "image": "https://i.ytimg.com/vi/5qAFmeIG-3o/mqdefault.jpg",
+      "playerLabel": "Пиратские сокровища",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=5qAFmeIG-3o"
+     },
+     {
+      "title": "Самолет спасает от ядерной…",
+      "titleFooter": "Боевик · 1 ч 18 мин",
+      "image": "https://i.ytimg.com/vi/F3AWrM_GQQE/mqdefault.jpg",
+      "playerLabel": "Самолет спасает от ядерной…",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=F3AWrM_GQQE"
+     },
+     {
+      "title": "Военные взяли под контроль то,…",
+      "titleFooter": "Фантастика · 1 ч 25 мин",
+      "image": "https://i.ytimg.com/vi/Si4YMee8hZg/mqdefault.jpg",
+      "playerLabel": "Военные взяли под контроль то,…",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Si4YMee8hZg"
+     },
+     {
+      "title": "Новогодний расколбас",
+      "titleFooter": "Триллер · 1 ч 36 мин",
+      "image": "https://i.ytimg.com/vi/8BRrgWGlGiw/mqdefault.jpg",
+      "playerLabel": "Новогодний расколбас",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=8BRrgWGlGiw"
+     },
+     {
+      "title": "Пегас: Волшебный Пони",
+      "titleFooter": "Приключение · 1 ч 26 мин",
+      "image": "https://i.ytimg.com/vi/zMl77Uk2xC8/mqdefault.jpg",
+      "playerLabel": "Пегас: Волшебный Пони",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=zMl77Uk2xC8"
+     },
+     {
+      "title": "Сильный триллер на реальных…",
+      "titleFooter": "Триллер · 1 ч 32 мин",
+      "image": "https://i.ytimg.com/vi/bTh4csNDN5o/mqdefault.jpg",
+      "playerLabel": "Сильный триллер на реальных…",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=bTh4csNDN5o"
+     },
+     {
+      "title": "Воздушная рулетка",
+      "titleFooter": "Боевик · 1 ч 22 мин",
+      "image": "https://i.ytimg.com/vi/QUoxOza7ceQ/mqdefault.jpg",
+      "playerLabel": "Воздушная рулетка",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=QUoxOza7ceQ"
+     },
+     {
+      "title": "Мощный фильм советуем посмотреть",
+      "titleFooter": "Ужасы · 1 ч 38 мин",
+      "image": "https://i.ytimg.com/vi/hQoG9a8z1Ak/mqdefault.jpg",
+      "playerLabel": "Мощный фильм советуем посмотреть",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=hQoG9a8z1Ak"
+     },
+     {
+      "title": "Мощнейший боевик на канале",
+      "titleFooter": "Боевик · 1 ч 34 мин",
+      "image": "https://i.ytimg.com/vi/bVgom7VW1ec/mqdefault.jpg",
+      "playerLabel": "Мощнейший боевик на канале",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=bVgom7VW1ec"
+     },
+     {
+      "title": "Недетские игры",
+      "titleFooter": "Триллер · 1 ч 26 мин",
+      "image": "https://i.ytimg.com/vi/SHaiDvIdOwE/mqdefault.jpg",
+      "playerLabel": "Недетские игры",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=SHaiDvIdOwE"
+     },
+     {
+      "title": "Невероятная фантастика. Ученые…",
+      "titleFooter": "Триллер · 1 ч 28 мин",
+      "image": "https://i.ytimg.com/vi/rk7Ce6XVJak/mqdefault.jpg",
+      "playerLabel": "Невероятная фантастика. Ученые…",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=rk7Ce6XVJak"
+     },
+     {
+      "title": "Зачистка",
+      "titleFooter": "Триллер · 1 ч 30 мин",
+      "image": "https://i.ytimg.com/vi/SK2PTEacPrc/mqdefault.jpg",
+      "playerLabel": "Зачистка",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=SK2PTEacPrc"
+     },
+     {
+      "title": "Тупиковая ситуация",
+      "titleFooter": "Триллер · 1 ч 26 мин",
+      "image": "https://i.ytimg.com/vi/AxDuf5TcqBk/mqdefault.jpg",
+      "playerLabel": "Тупиковая ситуация",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=AxDuf5TcqBk"
+     },
+     {
+      "title": "Скотт Эдкинс и Стю Беннет в…",
+      "titleFooter": "Боевик · 1 ч 34 мин",
+      "image": "https://i.ytimg.com/vi/3xOKeFJ_fIE/mqdefault.jpg",
+      "playerLabel": "Скотт Эдкинс и Стю Беннет в…",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=3xOKeFJ_fIE"
+     },
+     {
+      "title": "Не говори ничего",
+      "titleFooter": "Триллер · 1 ч 28 мин",
+      "image": "https://i.ytimg.com/vi/uV-stkvgYPI/mqdefault.jpg",
+      "playerLabel": "Не говори ничего",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=uV-stkvgYPI"
+     },
+     {
+      "title": "Блондинки на всю голову",
+      "titleFooter": "Комедия · 1 ч 30 мин",
+      "image": "https://i.ytimg.com/vi/MrLwl0he2lM/mqdefault.jpg",
+      "playerLabel": "Блондинки на всю голову",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=MrLwl0he2lM"
+     },
+     {
+      "title": "Они испытывают самую стращную…",
+      "titleFooter": "Фантастика · 1 ч 27 мин",
+      "image": "https://i.ytimg.com/vi/MXRZLBYNVYQ/mqdefault.jpg",
+      "playerLabel": "Они испытывают самую стращную…",
+      "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=MXRZLBYNVYQ"
+     }
+    ]
+   }
+  },
+  {
    "icon": "child-care",
    "label": "Детские",
    "extensionLabel": "8",

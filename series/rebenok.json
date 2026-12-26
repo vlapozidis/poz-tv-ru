@@ -1,0 +1,139 @@
+{
+ "type": "list",
+ "headline": "Ребёнок",
+ "template": {
+  "type": "default",
+  "layout": "0,0,6,1",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageWidth": 1.6
+ },
+ "items": [
+  {
+   "title": "1 серия",
+   "titleFooter": "2 ч 25 мин",
+   "image": "https://i.ytimg.com/vi/tDEmVDu1wfY/mqdefault.jpg",
+   "playerLabel": "Ребёнок · 1 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=tDEmVDu1wfY"
+  },
+  {
+   "title": "2 серия",
+   "titleFooter": "2 ч 4 мин",
+   "image": "https://i.ytimg.com/vi/7lBbmPYBsoY/mqdefault.jpg",
+   "playerLabel": "Ребёнок · 2 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=7lBbmPYBsoY"
+  },
+  {
+   "title": "3 серия",
+   "titleFooter": "2 ч 6 мин",
+   "image": "https://i.ytimg.com/vi/wwhZ0M-6s5k/mqdefault.jpg",
+   "playerLabel": "Ребёнок · 3 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=wwhZ0M-6s5k"
+  },
+  {
+   "title": "4 серия",
+   "titleFooter": "2 ч 11 мин",
+   "image": "https://i.ytimg.com/vi/vcLBt0vkA2k/mqdefault.jpg",
+   "playerLabel": "Ребёнок · 4 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=vcLBt0vkA2k"
+  },
+  {
+   "title": "5 серия",
+   "titleFooter": "2 ч 18 мин",
+   "image": "https://i.ytimg.com/vi/TSQuuao87G0/mqdefault.jpg",
+   "playerLabel": "Ребёнок · 5 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=TSQuuao87G0"
+  },
+  {
+   "title": "6 серия",
+   "titleFooter": "2 ч 35 мин",
+   "image": "https://i.ytimg.com/vi/RvTB9qNqooo/mqdefault.jpg",
+   "playerLabel": "Ребёнок · 6 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=RvTB9qNqooo"
+  },
+  {
+   "title": "7 серия",
+   "titleFooter": "2 ч 25 мин",
+   "image": "https://i.ytimg.com/vi/CRueZZv1vow/mqdefault.jpg",
+   "playerLabel": "Ребёнок · 7 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=CRueZZv1vow"
+  },
+  {
+   "title": "8 серия",
+   "titleFooter": "2 ч 29 мин",
+   "image": "https://i.ytimg.com/vi/OqvwZuyzEe4/mqdefault.jpg",
+   "playerLabel": "Ребёнок · 8 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=OqvwZuyzEe4"
+  },
+  {
+   "title": "9 серия",
+   "titleFooter": "2 ч 28 мин",
+   "image": "https://i.ytimg.com/vi/jlJt_PQBx38/mqdefault.jpg",
+   "playerLabel": "Ребёнок · 9 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=jlJt_PQBx38"
+  },
+  {
+   "title": "10 серия",
+   "titleFooter": "2 ч 33 мин",
+   "image": "https://i.ytimg.com/vi/x5MkVovkLMs/mqdefault.jpg",
+   "playerLabel": "Ребёнок · 10 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=x5MkVovkLMs"
+  },
+  {
+   "title": "11 серия",
+   "titleFooter": "2 ч 14 мин",
+   "image": "https://i.ytimg.com/vi/xtK0ivoFjhE/mqdefault.jpg",
+   "playerLabel": "Ребёнок · 11 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=xtK0ivoFjhE"
+  },
+  {
+   "title": "12 серия",
+   "titleFooter": "2 ч 30 мин",
+   "image": "https://i.ytimg.com/vi/Lm7rFSUmrnc/mqdefault.jpg",
+   "playerLabel": "Ребёнок · 12 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=Lm7rFSUmrnc"
+  },
+  {
+   "title": "13 серия",
+   "titleFooter": "2 ч 41 мин",
+   "image": "https://i.ytimg.com/vi/70ueli6f43M/mqdefault.jpg",
+   "playerLabel": "Ребёнок · 13 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=70ueli6f43M"
+  },
+  {
+   "title": "14 серия",
+   "titleFooter": "2 ч 23 мин",
+   "image": "https://i.ytimg.com/vi/WDz25Jgp_jQ/mqdefault.jpg",
+   "playerLabel": "Ребёнок · 14 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=WDz25Jgp_jQ"
+  },
+  {
+   "title": "15 серия",
+   "titleFooter": "2 ч 16 мин",
+   "image": "https://i.ytimg.com/vi/M4Udjk5LWt0/mqdefault.jpg",
+   "playerLabel": "Ребёнок · 15 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=M4Udjk5LWt0"
+  },
+  {
+   "title": "16 серия",
+   "titleFooter": "2 ч 44 мин",
+   "image": "https://i.ytimg.com/vi/kWJxGT71jXU/mqdefault.jpg",
+   "playerLabel": "Ребёнок · 16 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=kWJxGT71jXU"
+  },
+  {
+   "title": "17 серия",
+   "titleFooter": "2 ч 16 мин",
+   "image": "https://i.ytimg.com/vi/-2imtJPzNjI/mqdefault.jpg",
+   "playerLabel": "Ребёнок · 17 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=-2imtJPzNjI"
+  },
+  {
+   "title": "18 серия",
+   "titleFooter": "2 ч 39 мин",
+   "image": "https://i.ytimg.com/vi/OQSICzu0jIk/mqdefault.jpg",
+   "playerLabel": "Ребёнок · 18 серия",
+   "action": "video:plugin:https://msx.benzac.de/plugins/youtube.html?id=OQSICzu0jIk"
+  }
+ ]
+}
