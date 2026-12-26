@@ -58,7 +58,7 @@ def main(menu_in, table, guide_dir, menu_out):
             guides[g] = {}
     done = 0
     for cat in menu['menu']:
-        for item in cat.get('data', {}).get('items', []):
+        for item in (cat['data'] if isinstance(cat.get('data'), dict) else {}).get('items', []):
             key = ids.get(item['action'][len('video:'):])
             shows = guides[key[:2]].get(key[3:], []) if key else []
             if not shows or shows[0][0] > now or shows[0][2].casefold() == item['title'].casefold():

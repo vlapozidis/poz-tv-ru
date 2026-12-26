@@ -3,6 +3,8 @@
 A simple TV menu of free Russian-language and Greek channels for Smart TVs. It opens inside the [Media Station X](https://msx.benzac.de/info/) app, with no computer and no server of your own.
 
 - Channels sorted into categories: news, films and series, kids, music, sport and more
+- Turkish series and films dubbed in Russian, played from YouTube
+- Search with an on-screen Russian or Latin keyboard, and a favourites list saved only on your own TV
 - A logo and a short description for every channel, with a flag on channels from Russia and Greece
 - What's on now, for channels that have a programme guide, refreshed automatically about once an hour
 
@@ -21,6 +23,8 @@ To take a look from a computer, open the [browser preview](https://msx.benzac.de
 | File | What it does |
 |---|---|
 | `menu.json` | The categories and channels |
+| `series/` | The episodes of each series |
+| `plugin/` | Search and favourites |
 | `logo/` | The channel images |
 | `tools/guide.json` | Matches each channel to its programme guide |
 | `tools/now.py` | Adds the current and next programme to the menu |
