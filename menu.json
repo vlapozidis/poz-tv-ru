@@ -8,7 +8,7 @@
   {
    "icon": "fiber-new",
    "label": "Новости",
-   "extensionLabel": "29",
+   "extensionLabel": "30",
    "data": {
     "type": "list",
     "headline": "Новости",
@@ -222,6 +222,13 @@
       "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r417a0e1a1d.jpg",
       "playerLabel": "РБК Петербург",
       "action": "video:https://online-video.rbc.ru/spb/rbctv_spb.m3u8"
+     },
+     {
+      "title": "Соловьёв Live",
+      "titleFooter": "Политические ток-шоу",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r2733150f9c.jpg",
+      "playerLabel": "Соловьёв Live",
+      "action": "video:https://stream.smotrim.ru/hls/solovievlive/playlist.m3u8?entity=channel&id=292&sign=83652f1317ad220efe74a7606d9a7f37"
      }
     ]
    }
@@ -971,7 +978,7 @@
   {
    "icon": "place",
    "label": "Региональные",
-   "extensionLabel": "76",
+   "extensionLabel": "77",
    "data": {
     "type": "list",
     "headline": "Региональные",
@@ -1514,6 +1521,13 @@
       "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rd04927e470.jpg",
       "playerLabel": "Первый Ярославский",
       "action": "video:https://yaroslavl.mediacdn.ru/cdn/pervyaroslavsk/playlist.m3u8"
+     },
+     {
+      "title": "Якутия 24",
+      "titleFooter": "Местный канал",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc59c4777c7.jpg",
+      "playerLabel": "Якутия 24",
+      "action": "video:https://live-saha.cdnvideo.ru/saha2/yak24rtmp_live.smil/playlist.m3u8"
      }
     ]
    }
