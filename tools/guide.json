@@ -162,5 +162,17 @@
 "https://s1.tv-nano.com/Magnat_HD_5119705/video.m3u8": "ru:magnat",
 "https://nonmirya7cc.a.trbcdn.net/livemaster/tzrz5_sazlypl5ot.smil/playlist.m3u8": "ru:shopping-live",
 "https://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8": "ru:yuvelirochka",
-"https://tvshops.bonus-tv.ru/cdn/shop24/playlist.m3u8": "ru:shop24"
+"https://tvshops.bonus-tv.ru/cdn/shop24/playlist.m3u8": "ru:shop24",
+"https://live.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8": "ru:rossia-24",
+"https://cdn.ntv.ru/th_hit/playlist.m3u8": "ru:ntv-xit",
+"https://tv.mediacdn.ru/live/solntse/playlist.m3u8": "ru:solnce",
+"https://radm.mediacdn.ru/cdn/radost/playlist.m3u8": "ru:radost-moya",
+"https://bsttv.bonus-tv.ru/cdn/tamyr/playlist.m3u8": "ru:tamyr",
+"https://hls-shansontv.cdnvideo.ru/shansontv/smil:shansontv.smil/playlist.m3u8": "ru:shanson-tv",
+"https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?e=2068731801&s=tenr-yHXUv1wibfka78s2A&scheme=https": "ru:2na2",
+"http://s1.tv-nano.com/Nano_rec/index.m3u8": "ru:nano-tv",
+"https://osir.mediacdn.ru/cdn/osetia/playlist.m3u8": "ru:osetia-iryston",
+"https://souzny.mediacdn.ru/cdn/souzny/playlist.m3u8": "ru:sojuzny",
+"https://stream.smotrim.ru/hls/planeta_rtr_asia/playlist.m3u8?entity=channel&id=511&sign=d1fe06cd922b67e412719536998fa43d": "ru:rtr-planeta-azia",
+"https://stream.smotrim.ru/hls/planeta_rtr_usa/playlist.m3u8?entity=channel&id=513&sign=3ac5d8e2db71ef7fc3d4becbff7512d8": "ru:rtr-planeta-amerika"
 }

@@ -8,7 +8,7 @@
   {
    "icon": "fiber-new",
    "label": "Новости",
-   "extensionLabel": "27",
+   "extensionLabel": "29",
    "data": {
     "type": "list",
     "headline": "Новости",
@@ -20,6 +20,13 @@
      "imageWidth": 1.6
     },
     "items": [
+     {
+      "title": "Россия 24",
+      "titleFooter": "Новости круглые сутки",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24",
+      "action": "video:https://live.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8"
+     },
      {
       "title": "Euronews",
       "titleFooter": "Мировые новости",
@@ -208,6 +215,13 @@
       "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r00dae80a6f.jpg",
       "playerLabel": "RTVi 2",
       "action": "video:https://shift03.isp.bg/RTVi/index.m3u8"
+     },
+     {
+      "title": "РБК Петербург",
+      "titleFooter": "Деловые новости",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r417a0e1a1d.jpg",
+      "playerLabel": "РБК Петербург",
+      "action": "video:https://online-video.rbc.ru/spb/rbctv_spb.m3u8"
      }
     ]
    }
@@ -380,7 +394,7 @@
   {
    "icon": "movie",
    "label": "Кино и сериалы",
-   "extensionLabel": "20",
+   "extensionLabel": "22",
    "data": {
     "type": "list",
     "headline": "Кино и сериалы",
@@ -398,6 +412,13 @@
       "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r61e837ac7e.jpg",
       "playerLabel": "НТВ Сериал",
       "action": "video:https://cdn.ntv.ru/th_serial/playlist.m3u8"
+     },
+     {
+      "title": "НТВ Хит",
+      "titleFooter": "Сериалы НТВ",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc5b3cf1a4d.jpg",
+      "playerLabel": "НТВ Хит",
+      "action": "video:https://cdn.ntv.ru/th_hit/playlist.m3u8"
      },
      {
       "title": "5 минут тишины",
@@ -447,6 +468,13 @@
       "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rf1dd822fb0.jpg",
       "playerLabel": "Скорая помощь",
       "action": "video:https://cdn-dvr.ntv.ru/Skoraja_pomosh/index.m3u8"
+     },
+     {
+      "title": "Следствие вели",
+      "titleFooter": "Криминальные истории",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rb7adfd840e.jpg",
+      "playerLabel": "Следствие вели",
+      "action": "video:https://cdn-dvr.ntv.ru/sledstvie/index.m3u8"
      },
      {
       "title": "Хорошее кино",
@@ -538,7 +566,7 @@
   {
    "icon": "child-care",
    "label": "Детские",
-   "extensionLabel": "5",
+   "extensionLabel": "8",
    "data": {
     "type": "list",
     "headline": "Детские",
@@ -565,6 +593,20 @@
       "action": "video:https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8"
      },
      {
+      "title": "Солнце",
+      "titleFooter": "Мультфильмы",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r7519165966.jpg",
+      "playerLabel": "Солнце",
+      "action": "video:https://tv.mediacdn.ru/live/solntse/playlist.m3u8"
+     },
+     {
+      "title": "Радость моя",
+      "titleFooter": "Семейный канал",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rb14f3eaad1.jpg",
+      "playerLabel": "Радость моя",
+      "action": "video:https://radm.mediacdn.ru/cdn/radost/playlist.m3u8"
+     },
+     {
       "title": "Смайлик",
       "titleFooter": "Мультфильмы",
       "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r9a3152adf0.jpg",
@@ -584,6 +626,13 @@
       "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2f3d19469.jpg",
       "playerLabel": "Tooku",
       "action": "video:http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8"
+     },
+     {
+      "title": "Тамыр",
+      "titleFooter": "Детский канал, Уфа",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re62e4bdb0f.jpg",
+      "playerLabel": "Тамыр",
+      "action": "video:https://bsttv.bonus-tv.ru/cdn/tamyr/playlist.m3u8"
      }
     ]
    }
@@ -591,7 +640,7 @@
   {
    "icon": "music-note",
    "label": "Музыка",
-   "extensionLabel": "11",
+   "extensionLabel": "12",
    "data": {
     "type": "list",
     "headline": "Музыка",
@@ -609,6 +658,13 @@
       "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r561da911a6.jpg",
       "playerLabel": "Страна FM",
       "action": "video:https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8"
+     },
+     {
+      "title": "Шансон ТВ",
+      "titleFooter": "Русский шансон",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rf7d44819e9.jpg",
+      "playerLabel": "Шансон ТВ",
+      "action": "video:https://hls-shansontv.cdnvideo.ru/shansontv/smil:shansontv.smil/playlist.m3u8"
      },
      {
       "title": "Музыка кино",
@@ -739,7 +795,7 @@
   {
    "icon": "theater-comedy",
    "label": "Развлечения",
-   "extensionLabel": "7",
+   "extensionLabel": "10",
    "data": {
     "type": "list",
     "headline": "Развлечения",
@@ -751,6 +807,27 @@
      "imageWidth": 1.6
     },
     "items": [
+     {
+      "title": "2x2",
+      "titleFooter": "Мультфильмы и сериалы",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r8925458f83.jpg",
+      "playerLabel": "2x2",
+      "action": "video:https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?e=2068731801&s=tenr-yHXUv1wibfka78s2A&scheme=https"
+     },
+     {
+      "title": "НТВ Суперстар",
+      "titleFooter": "Музыкальное шоу",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r7f1aee92ea.jpg",
+      "playerLabel": "НТВ Суперстар",
+      "action": "video:https://cdn-dvr.ntv.ru/Super/index.m3u8"
+     },
+     {
+      "title": "Своя игра",
+      "titleFooter": "Телевикторина",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r71e2d146e1.jpg",
+      "playerLabel": "Своя игра",
+      "action": "video:https://cdn-dvr.ntv.ru/svoya_igra/index.m3u8"
+     },
      {
       "title": "Klukva TV",
       "titleFooter": "Развлечения",
@@ -806,7 +883,7 @@
   {
    "icon": "school",
    "label": "Познавательные",
-   "extensionLabel": "9",
+   "extensionLabel": "10",
    "data": {
     "type": "list",
     "headline": "Познавательные",
@@ -880,6 +957,13 @@
       "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rd67032bb0c.jpg",
       "playerLabel": "Конгресс ТВ",
       "action": "video:https://live-3.otcnet.ru/congresstv/index.m3u8"
+     },
+     {
+      "title": "Нано ТВ",
+      "titleFooter": "Наука и техника",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r01df21bb72.jpg",
+      "playerLabel": "Нано ТВ",
+      "action": "video:http://s1.tv-nano.com/Nano_rec/index.m3u8"
      }
     ]
    }
@@ -887,7 +971,7 @@
   {
    "icon": "place",
    "label": "Региональные",
-   "extensionLabel": "72",
+   "extensionLabel": "76",
    "data": {
     "type": "list",
     "headline": "Региональные",
@@ -1402,6 +1486,1211 @@
       "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r770f87092b.jpg",
       "playerLabel": "BST",
       "action": "video:http://bst.bratsk.ru/hls/bst2/index.m3u8"
+     },
+     {
+      "title": "Осетия-Ирыстон",
+      "titleFooter": "Местный канал",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r77aff2fe4b.jpg",
+      "playerLabel": "Осетия-Ирыстон",
+      "action": "video:https://osir.mediacdn.ru/cdn/osetia/playlist.m3u8"
+     },
+     {
+      "title": "Союзный",
+      "titleFooter": "Местный канал",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r57a628eb31.jpg",
+      "playerLabel": "Союзный",
+      "action": "video:https://souzny.mediacdn.ru/cdn/souzny/playlist.m3u8"
+     },
+     {
+      "title": "ТелеДом",
+      "titleFooter": "Местный канал",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r5423ef3f6b.jpg",
+      "playerLabel": "ТелеДом",
+      "action": "video:https://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8"
+     },
+     {
+      "title": "Первый Ярославский",
+      "titleFooter": "Местный канал",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rd04927e470.jpg",
+      "playerLabel": "Первый Ярославский",
+      "action": "video:https://yaroslavl.mediacdn.ru/cdn/pervyaroslavsk/playlist.m3u8"
+     }
+    ]
+   }
+  },
+  {
+   "icon": "location-city",
+   "label": "Россия 1 по городам",
+   "extensionLabel": "82",
+   "data": {
+    "type": "list",
+    "headline": "Россия 1 по городам",
+    "template": {
+     "type": "default",
+     "layout": "0,0,6,1",
+     "color": "msx-glass",
+     "imageFiller": "cover",
+     "imageWidth": 1.6
+    },
+    "items": [
+     {
+      "title": "Абакан",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Абакан",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/abakan/russia1-sd/index.m3u8"
+     },
+     {
+      "title": "Анадырь",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Анадырь",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/anadyr/russia1-sd/index.m3u8"
+     },
+     {
+      "title": "Архангельск",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Архангельск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/arhangelsk/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Астрахань",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Астрахань",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/astrahan/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Барнаул",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Барнаул",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/barnaul/russia1-sd/index.m3u8"
+     },
+     {
+      "title": "Белгород",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Белгород",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/belgorod/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Благовещенск",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Благовещенск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/blagoveshensk/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Брянск",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Брянск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/bryansk/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Великий Новгород",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Великий Новгород",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/velikiy-novgorod/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Владивосток",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Владивосток",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/vladivostok/russia1-sd/index.m3u8"
+     },
+     {
+      "title": "Владикавказ",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Владикавказ",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/vladikavkaz/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Владимир",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Владимир",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/vladimir/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Волгоград",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Волгоград",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/volgograd/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Вологда",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Вологда",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/vologda/russia1-sd/index.m3u8"
+     },
+     {
+      "title": "Воронеж",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Воронеж",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/voroneg/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Горно-Алтайск",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Горно-Алтайск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/gornoaltaysk/russia1-sd/index.m3u8"
+     },
+     {
+      "title": "Грозный",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Грозный",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/grozniy/russia1-sd/index.m3u8"
+     },
+     {
+      "title": "Донецк",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Донецк",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/HO4y0CelYt0/russia1-sd/index.m3u8"
+     },
+     {
+      "title": "Екатеринбург",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Екатеринбург",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/ekaterinburg/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Иваново",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Иваново",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/ivanovo/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Ижевск",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Ижевск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/igevsk/russia1-sd/index.m3u8"
+     },
+     {
+      "title": "Иркутск",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Иркутск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/irkutsk/russia1-sd/index.m3u8"
+     },
+     {
+      "title": "Йошкар-Ола",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Йошкар-Ола",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/yoshkar-ola/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Казань",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Казань",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/kazan/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Калининград",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Калининград",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Калуга",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Калуга",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/kaluga/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Кемерово",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Кемерово",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/kemerovo/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Киров",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Киров",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/kirov/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Кострома",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Кострома",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/kostroma/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Краснодар",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Краснодар",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/krasnodar/russia1-sd/index.m3u8"
+     },
+     {
+      "title": "Красноярск",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Красноярск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/krasnoyarsk/russia1-sd/index.m3u8"
+     },
+     {
+      "title": "Курган",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Курган",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/kurgan/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Курск",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Курск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/kursk/russia1-sd/index.m3u8"
+     },
+     {
+      "title": "Кызыл",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Кызыл",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/kisil/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Липецк",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Липецк",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/lipetsk/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Луганск",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Луганск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/HO3gcQAHbok/russia1-sd/index.m3u8"
+     },
+     {
+      "title": "Магадан",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Магадан",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/magadan/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Майкоп",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Майкоп",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/maykop/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Махачкала",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Махачкала",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/mahachkala/russia1-sd/index.m3u8"
+     },
+     {
+      "title": "Мурманск",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Мурманск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/murmansk/russia1-sd/index.m3u8"
+     },
+     {
+      "title": "Назрань",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Назрань",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/nazran/russia1-sd/index.m3u8"
+     },
+     {
+      "title": "Нальчик",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Нальчик",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/nalchik/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Нижний Новгород",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Нижний Новгород",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/nigniynovgorod/russia1-sd/index.m3u8"
+     },
+     {
+      "title": "Новосибирск",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Новосибирск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/novosibirsk/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Омск",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Омск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/omsk/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Оренбург",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Оренбург",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/orenburg/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Орёл",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Орёл",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/orel/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Пенза",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Пенза",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/penza/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Пермь",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Пермь",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/perm/russia1-sd/index.m3u8"
+     },
+     {
+      "title": "Петрозаводск",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Петрозаводск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/petrozavodsk/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Петропавловск-Камч.",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Петропавловск-Камч.",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/petropavlosk/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Псков",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Псков",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/pskov/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Ростов-на-Дону",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Ростов-на-Дону",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/rostovdon/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Рязань",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Рязань",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/ryazan/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Салехард",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Салехард",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/salehad/russia1-sd/index.m3u8"
+     },
+     {
+      "title": "Самара",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Самара",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/samara/russia1-sd/index.m3u8"
+     },
+     {
+      "title": "Санкт-Петербург",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Санкт-Петербург",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/spb/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Саранск",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Саранск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/saransk/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Саратов",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Саратов",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/saratov/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Симферополь",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Симферополь",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/simferopol/russia1-sd/index.m3u8"
+     },
+     {
+      "title": "Смоленск",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Смоленск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/smolensk/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Сочи",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Сочи",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/sochi/russia1-sd/index.m3u8"
+     },
+     {
+      "title": "Ставрополь",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Ставрополь",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/stavropol/russia1-sd/index.m3u8"
+     },
+     {
+      "title": "Сыктывкар",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Сыктывкар",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/siktivkar/russia1-sd/index.m3u8"
+     },
+     {
+      "title": "Тамбов",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Тамбов",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/tambov/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Тверь",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Тверь",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/tver/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Томск",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Томск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/tomsk/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Тула",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Тула",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/tula/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Тюмень",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Тюмень",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/tumen/russia1-sd/index.m3u8"
+     },
+     {
+      "title": "Улан-Удэ",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Улан-Удэ",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/ulanude/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Ульяновск",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Ульяновск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/ulyanovsk/russia1-sd/index.m3u8"
+     },
+     {
+      "title": "Уфа",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Уфа",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/ufa/russia1-sd/index.m3u8"
+     },
+     {
+      "title": "Хабаровск",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Хабаровск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/habarovsk/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Ханты-Мансийск",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Ханты-Мансийск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/hantimansisk/russia1-sd/index.m3u8"
+     },
+     {
+      "title": "Чебоксары",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Чебоксары",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/cheboksar/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Челябинск",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Челябинск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/chelyabinsk/russia1-sd/index.m3u8"
+     },
+     {
+      "title": "Черкесск",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Черкесск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/cherkessk/russia1-sd/index.m3u8"
+     },
+     {
+      "title": "Чита",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Чита",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/chita/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Элиста",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Элиста",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/elista/russia1-sd/index.m3u8"
+     },
+     {
+      "title": "Южно-Сахалинск",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Южно-Сахалинск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/ugnosahalinsk/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Якутск",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Якутск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/yakutsk/russia1-hd/index.m3u8"
+     },
+     {
+      "title": "Ярославль",
+      "titleFooter": "Россия 1, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rc2620ff590.jpg",
+      "playerLabel": "Россия 1 Ярославль",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/yaroslavl/russia1-sd/index.m3u8"
+     }
+    ]
+   }
+  },
+  {
+   "icon": "location-city",
+   "label": "Россия 24 по городам",
+   "extensionLabel": "81",
+   "data": {
+    "type": "list",
+    "headline": "Россия 24 по городам",
+    "template": {
+     "type": "default",
+     "layout": "0,0,6,1",
+     "color": "msx-glass",
+     "imageFiller": "cover",
+     "imageWidth": 1.6
+    },
+    "items": [
+     {
+      "title": "Абакан",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Абакан",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/abakan/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Анадырь",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Анадырь",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/anadyr/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Архангельск",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Архангельск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/arhangelsk/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Астрахань",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Астрахань",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/astrahan/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Барнаул",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Барнаул",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/barnaul/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Белгород",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Белгород",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/belgorod/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Биробиджан",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Биробиджан",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/birobidgan/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Благовещенск",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Благовещенск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/blagoveshensk/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Брянск",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Брянск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/bryansk/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Великий Новгород",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Великий Новгород",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/velikiy-novgorod/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Владивосток",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Владивосток",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/vladivostok/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Владикавказ",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Владикавказ",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/vladikavkaz/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Владимир",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Владимир",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/vladimir/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Волгоград",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Волгоград",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/volgograd/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Вологда",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Вологда",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/vologda/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Воронеж",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Воронеж",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/voroneg/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Горно-Алтайск",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Горно-Алтайск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/gornoaltaysk/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Грозный",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Грозный",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/grozniy/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Екатеринбург",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Екатеринбург",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/ekaterinburg/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Иваново",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Иваново",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/ivanovo/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Ижевск",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Ижевск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/igevsk/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Иркутск",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Иркутск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/irkutsk/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Йошкар-Ола",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Йошкар-Ола",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/yoshkar-ola/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Казань",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Казань",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/kazan/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Калининград",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Калининград",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Калуга",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Калуга",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/kaluga/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Кемерово",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Кемерово",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/kemerovo/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Киров",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Киров",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/kirov/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Кострома",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Кострома",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/kostroma/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Краснодар",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Краснодар",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/krasnodar/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Красноярск",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Красноярск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/krasnoyarsk/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Курган",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Курган",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/kurgan/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Курск",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Курск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/kursk/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Кызыл",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Кызыл",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/kisil/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Липецк",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Липецк",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/lipetsk/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Магадан",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Магадан",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/magadan/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Майкоп",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Майкоп",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/maykop/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Махачкала",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Махачкала",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/mahachkala/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Мурманск",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Мурманск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/murmansk/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Назрань",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Назрань",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/nazran/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Нальчик",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Нальчик",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/nalchik/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Нижний Новгород",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Нижний Новгород",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/nigniynovgorod/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Новосибирск",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Новосибирск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/novosibirsk/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Омск",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Омск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/omsk/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Оренбург",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Оренбург",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/orenburg/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Орёл",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Орёл",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/orel/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Пенза",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Пенза",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/penza/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Пермь",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Пермь",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/perm/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Петрозаводск",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Петрозаводск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/petrozavodsk/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Петропавловск-Камч.",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Петропавловск-Камч.",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/petropavlosk/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Псков",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Псков",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/pskov/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Ростов-на-Дону",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Ростов-на-Дону",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/rostovdon/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Рязань",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Рязань",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/ryazan/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Салехард",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Салехард",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/salehad/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Самара",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Самара",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/samara/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Санкт-Петербург",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Санкт-Петербург",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/spb/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Саранск",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Саранск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/saransk/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Саратов",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Саратов",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/saratov/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Симферополь",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Симферополь",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/simferopol/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Смоленск",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Смоленск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/smolensk/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Сочи",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Сочи",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/sochi/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Ставрополь",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Ставрополь",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/stavropol/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Сыктывкар",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Сыктывкар",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/siktivkar/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Тамбов",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Тамбов",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/tambov/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Тверь",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Тверь",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/tver/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Томск",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Томск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/tomsk/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Тула",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Тула",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/tula/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Тюмень",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Тюмень",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/tumen/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Улан-Удэ",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Улан-Удэ",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/ulanude/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Ульяновск",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Ульяновск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/ulyanovsk/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Уфа",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Уфа",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/ufa/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Хабаровск",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Хабаровск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/habarovsk/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Ханты-Мансийск",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Ханты-Мансийск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/hantimansisk/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Чебоксары",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Чебоксары",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/cheboksar/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Челябинск",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Челябинск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/chelyabinsk/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Черкесск",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Черкесск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/cherkessk/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Чита",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Чита",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/chita/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Элиста",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Элиста",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/elista/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Южно-Сахалинск",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Южно-Сахалинск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/ugnosahalinsk/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Якутск",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Якутск",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/yakutsk/russia24-sd/index.m3u8"
+     },
+     {
+      "title": "Ярославль",
+      "titleFooter": "Россия 24, местный выпуск",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/re24a0f9f74.jpg",
+      "playerLabel": "Россия 24 Ярославль",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/yaroslavl/russia24-sd/index.m3u8"
      }
     ]
    }
@@ -1409,7 +2698,7 @@
   {
    "icon": "schedule",
    "label": "Другое время",
-   "extensionLabel": "15",
+   "extensionLabel": "18",
    "data": {
     "type": "list",
     "headline": "Другое время",
@@ -1421,6 +2710,13 @@
      "imageWidth": 1.6
     },
     "items": [
+     {
+      "title": "Россия 1 +1",
+      "titleFooter": "Другой часовой пояс",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rf2bda4810c.jpg",
+      "playerLabel": "Россия 1 +1",
+      "action": "video:https://live-gtrk.smotrim.ru/vgtrk/1/russia1-hd/index.m3u8"
+     },
      {
       "title": "NTV (Russia) +2",
       "titleFooter": "Другой часовой пояс",
@@ -1525,6 +2821,20 @@
       "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rf501cce122.jpg",
       "playerLabel": "Россия К +2",
       "action": "video:https://stream.smotrim.ru/hls2/russia_k_dubl1/playlist_5.m3u8"
+     },
+     {
+      "title": "РТР-Планета Азия",
+      "titleFooter": "Другой часовой пояс",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/rca489e0b5c.jpg",
+      "playerLabel": "РТР-Планета Азия",
+      "action": "video:https://stream.smotrim.ru/hls/planeta_rtr_asia/playlist.m3u8?entity=channel&id=511&sign=d1fe06cd922b67e412719536998fa43d"
+     },
+     {
+      "title": "РТР-Планета США",
+      "titleFooter": "Другой часовой пояс",
+      "image": "https://vlapozidis.github.io/poz-tv-ru/logo/r16248e43b2.jpg",
+      "playerLabel": "РТР-Планета США",
+      "action": "video:https://stream.smotrim.ru/hls/planeta_rtr_usa/playlist.m3u8?entity=channel&id=513&sign=3ac5d8e2db71ef7fc3d4becbff7512d8"
      }
     ]
    }
